@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "jsx": "react",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true
+  },
+  "include": ["**/*", ".storybook/**/*"],
+  "exclude": [
+    "node_modules",
+    ".pnpm-store",
+    ".cache",
+    ".vitest",
+    "storybook-static",
+    "index.js",
+    "index.js.map"
+  ]
+}
