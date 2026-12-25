@@ -1,1 +1,44 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage
+.nyc_output
+
+# Dependency directories
 node_modules/
+.pnpm-store/
+
+# Optional caches
+.npm
+.eslintcache
+.cache
+
+# Output of 'npm pack' / 'pnpm pack'
+*.tgz
+
+# dotenv environment variables file
+.env
+
+# Use pnpm's lockfile
+package-lock.json
+
+# Built plugin entry
+index.js
+index.js.map
+
+# Storybook
+storybook-static/
+
+# Vitest browser failure artifacts
+__screenshots__/
+.vitest/
