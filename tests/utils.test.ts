@@ -11,6 +11,7 @@ import {
   getLevelsFromKey,
   int2BoolArray,
 } from '../src/utils'
+import { rgba } from '../src/views/styles'
 
 const identityT = (key: string) => key
 
@@ -149,6 +150,29 @@ describe('buildSearchForms and createIndexedNameMatcher', () => {
     expect(createIndexedNameMatcher('/[invalid/')(gun)).toBe(false)
     expect(createIndexedNameMatcher('/[invalid/')(makeEntry('/[invalid/'))).toBe(
       true,
+    )
+  })
+})
+
+describe('rgba helper', () => {
+  it('converts #rgb, #rrggbb, rgb(), rgba(), and clamps alpha', () => {
+    expect(rgba('#fff', 0.5)).toBe('rgba(255, 255, 255, 0.5)')
+    expect(rgba('#1a2b3c', 0.25)).toBe('rgba(26, 43, 60, 0.25)')
+    expect(rgba('rgb(10, 20, 30)', 0.4)).toBe('rgba(10, 20, 30, 0.4)')
+    expect(rgba('rgba(10, 20, 30, 0.9)', 0.2)).toBe('rgba(10, 20, 30, 0.2)')
+    expect(rgba('#000000', -1)).toBe('rgba(0, 0, 0, 0)')
+    expect(rgba('#000000', 2)).toBe('rgba(0, 0, 0, 1)')
+  })
+
+  it('falls back to CSS color-mix() for oklch(), var(), and invalid hex strings', () => {
+    expect(rgba('oklch(0.6 0.2 250)', 0.3)).toBe(
+      'color-mix(in srgb, oklch(0.6 0.2 250) 30%, transparent)',
+    )
+    expect(rgba('var(--my-color)', 0.125)).toBe(
+      'color-mix(in srgb, var(--my-color) 12.5%, transparent)',
+    )
+    expect(rgba('#1z2z3z', 0.4)).toBe(
+      'color-mix(in srgb, #1z2z3z 40%, transparent)',
     )
   })
 })
