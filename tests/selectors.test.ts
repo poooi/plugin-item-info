@@ -5,7 +5,10 @@ vi.mock('views/utils/selectors', async () => {
   return poiSelectors
 })
 
-import { createEquipmentState } from '../preview/fixtures'
+import {
+  createEquipmentState,
+  createFullKanColleState,
+} from '../preview/fixtures'
 import {
   airbaseSummaryListSelector,
   equipIconMapSelector,
@@ -145,6 +148,19 @@ describe('equipment selectors', () => {
     expect(res3).not.toBe(res1)
     expect(res3[0]).toEqual({ area: '南西海域', name: '第一航空隊' })
     expect(res3[2]).toEqual({ area: '南西海域', name: '第三航空隊' })
+  })
+
+  it('does not assign aircraft proficiency to army ground units in full roster fixture', () => {
+    const rows = rowsSelector(createFullKanColleState())
+    const infantry = rows.find((r) => r.api_id === 496)
+    const tank = rows.find((r) => r.api_id === 498)
+    const nightZuiun = rows.find((r) => r.api_id === 490)
+    expect(infantry?.total).toBeGreaterThan(0)
+    expect(infantry?.hasAlv).toBe(false)
+    expect(tank?.total).toBeGreaterThan(0)
+    expect(tank?.hasAlv).toBe(false)
+    expect(nightZuiun?.total).toBeGreaterThan(0)
+    expect(nightZuiun?.hasAlv).toBe(true)
   })
 
   it('keeps selector references stable across non-equipment ship updates (cond/HP ticks)', () => {

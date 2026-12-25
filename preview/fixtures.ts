@@ -1,3 +1,5 @@
+import fullRosterData from './full-roster-data.json'
+
 export interface FixtureStateOptions {
   pluginConfig?: Record<string, unknown>
 }
@@ -245,5 +247,222 @@ export const createDenseEquipmentState = (count = 240) => {
     ...base,
     const: { ...base.const, $equips },
     info: { ...base.info, equips },
+  }
+}
+
+const AIRCRAFT_ICON_IDS = new Set([
+  6, 7, 8, 9, 10, 21, 22, 33, 37, 38, 39, 40, 43, 44, 45, 46, 47, 48, 49, 50,
+  51, 56,
+])
+
+// Deterministic PRNG (Mulberry32) so full-scale Storybook and browser tests are
+// reproducible across runs.
+const createSeededRandom = (seed: number) => {
+  let state = seed >>> 0
+  return () => {
+    state = (state + 0x6d2b79f5) >>> 0
+    let t = Math.imul(state ^ (state >>> 15), 1 | state)
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296
+  }
+}
+
+// Generates a realistic full-scale KanColle fleet roster backed by real
+// equipment types, equipment entries, stats, and ships from wctf-db.
+export const createFullKanColleState = (
+  options: FixtureStateOptions = {},
+): Record<string, any> => {
+  const rand = createSeededRandom(20261225)
+  const improvableSet = new Set<number>(fullRosterData.improvableIds)
+  const $equips: Record<string, any> = fullRosterData.equips
+  const $equipTypes: Record<string, any> = fullRosterData.equipTypes
+  const $ships: Record<string, any> = fullRosterData.ships
+
+  const allMasterEquips = Object.values($equips) as Array<{
+    api_id: number
+    api_name: string
+    api_type: number[]
+  }>
+  const shipMasters = Object.values($ships) as Array<{
+    api_id: number
+    api_name: string
+    api_slot_num: number
+  }>
+
+  // Keep ~340 distinct owned equipment types (including every icon ID at least
+  // once so the 45+ type popover is richly populated), leaving ~180 unowned.
+  const chosenByIcon = new Set<number>()
+  const ownedMasters: typeof allMasterEquips = []
+  const remaining: typeof allMasterEquips = []
+
+  for (const equip of allMasterEquips) {
+    const iconId = equip.api_type[3] ?? 0
+    if (iconId > 0 && !chosenByIcon.has(iconId)) {
+      chosenByIcon.add(iconId)
+      ownedMasters.push(equip)
+    } else {
+      remaining.push(equip)
+    }
+  }
+
+  for (const equip of remaining) {
+    const isImprovable = improvableSet.has(equip.api_id)
+    const keepProb = isImprovable ? 0.68 : 0.48
+    if (rand() < keepProb && ownedMasters.length < 340) {
+      ownedMasters.push(equip)
+    }
+  }
+
+  const equips: Record<string, any> = {}
+  const equipIdsByAircraft: number[] = []
+  const equipIdsForShips: number[] = []
+  let nextInstanceId = 1
+
+  // Build ~1,400–1,600 owned equipment instances with tall multi-bucket rows
+  // (guns, torpedoes, radars, and aircraft with many ★ levels & owners).
+  ownedMasters.forEach((master, index) => {
+    const iconId = master.api_type[3] ?? 0
+    const isAircraft = AIRCRAFT_ICON_IDS.has(iconId)
+    const isImprovable = improvableSet.has(master.api_id)
+    const isHighVolume =
+      (index < 24 && isImprovable) ||
+      (index % 11 === 0 && (iconId === 1 || iconId === 2 || iconId === 3 || iconId === 5 || iconId === 6 || iconId === 11))
+
+    let copies: number
+    if (isHighVolume) {
+      copies = 14 + Math.floor(rand() * 14) // 14–27 copies -> tall multi-owner rows
+    } else if (isImprovable && rand() < 0.35) {
+      copies = 5 + Math.floor(rand() * 6) // 5–10 copies
+    } else {
+      copies = 1 + Math.floor(rand() * 4) // 1–4 copies
+    }
+
+    const levelPool = isHighVolume
+      ? [10, 9, 8, 7, 6, 4, 2, 1, 0]
+      : isImprovable
+        ? [10, 9, 7, 6, 4, 2, 0]
+        : [0]
+
+    for (let c = 0; c < copies; c += 1) {
+      const id = nextInstanceId++
+      let api_level = 0
+      if (isImprovable) {
+        if (isHighVolume) {
+          api_level = levelPool[c % levelPool.length] ?? 0
+        } else if (rand() < 0.55) {
+          api_level = levelPool[Math.floor(rand() * levelPool.length)] ?? 0
+        }
+      }
+
+      const api_locked = rand() < 0.85 ? 1 : 0
+      const item: Record<string, any> = {
+        api_id: id,
+        api_slotitem_id: master.api_id,
+        api_locked,
+        api_level,
+      }
+      if (isAircraft) {
+        item.api_alv = isHighVolume
+          ? c % 8
+          : rand() < 0.25
+            ? 0
+            : 1 + Math.floor(rand() * 7)
+      }
+      equips[id] = item
+      if (isAircraft && (iconId === 38 || iconId === 44 || iconId === 47 || iconId === 48 || iconId === 49 || iconId === 6 || iconId === 7 || iconId === 8)) {
+        equipIdsByAircraft.push(id)
+      } else {
+        equipIdsForShips.push(id)
+      }
+    }
+  })
+
+  // Shuffle helper so equipped items are spread across real ships naturally.
+  const shuffle = <T,>(arr: T[]) => {
+    for (let i = arr.length - 1; i > 0; i -= 1) {
+      const j = Math.floor(rand() * (i + 1))
+      const tmp = arr[i]!
+      arr[i] = arr[j]!
+      arr[j] = tmp
+    }
+  }
+  shuffle(equipIdsByAircraft)
+  shuffle(equipIdsForShips)
+
+  // Reserve 12 planes for 3 airbase squadrons across 2 map areas.
+  const airbasePlanes = equipIdsByAircraft.splice(0, 12)
+  const airbase = [
+    {
+      api_area_id: 2,
+      api_rid: 1,
+      api_name: '第一航空隊',
+      api_plane_info: airbasePlanes.slice(0, 4).map((api_slotid) => ({ api_slotid })),
+    },
+    {
+      api_area_id: 2,
+      api_rid: 2,
+      api_name: '第二航空隊',
+      api_plane_info: airbasePlanes.slice(4, 8).map((api_slotid) => ({ api_slotid })),
+    },
+    {
+      api_area_id: 6,
+      api_rid: 1,
+      api_name: '第三航空隊',
+      api_plane_info: airbasePlanes.slice(8, 12).map((api_slotid) => ({ api_slotid })),
+    },
+  ]
+
+  // Assign remaining aircraft + ship equipment to ~160 owned ships.
+  const shipPool = [...equipIdsForShips, ...equipIdsByAircraft]
+  shuffle(shipPool)
+  let poolCursor = 0
+  const ships: Record<string, any> = {}
+  const shipCount = Math.min(160, shipMasters.length)
+
+  for (let i = 0; i < shipCount; i += 1) {
+    const master = shipMasters[i]!
+    const slotCount = Math.max(2, Math.min(5, master.api_slot_num))
+    const api_slot = [-1, -1, -1, -1, -1]
+    for (let s = 0; s < slotCount; s += 1) {
+      if (poolCursor < shipPool.length && rand() < 0.88) {
+        api_slot[s] = shipPool[poolCursor++]!
+      }
+    }
+    const api_slot_ex =
+      poolCursor < shipPool.length && rand() < 0.42
+        ? shipPool[poolCursor++]!
+        : -1
+    const api_lv =
+      i < 20
+        ? 120 + Math.floor(rand() * 56) // 120–175
+        : 30 + Math.floor(rand() * 90) // 30–119
+
+    ships[i + 1] = {
+      api_id: i + 1,
+      api_ship_id: master.api_id,
+      api_lv,
+      api_slot,
+      api_slot_ex,
+    }
+  }
+
+  return {
+    config: options.pluginConfig
+      ? { plugin: { ItemInfo: options.pluginConfig } }
+      : {},
+    const: {
+      $equipTypes,
+      $equips,
+      $mapareas: {
+        2: { api_id: 2, api_name: '南西海域' },
+        6: { api_id: 6, api_name: '中部海域' },
+      },
+      $ships,
+    },
+    info: {
+      airbase,
+      equips,
+      ships,
+    },
   }
 }
