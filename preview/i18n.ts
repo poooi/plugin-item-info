@@ -5,6 +5,7 @@ import jaJP from '../i18n/ja-JP.json'
 import koKR from '../i18n/ko-KR.json'
 import zhCN from '../i18n/zh-CN.json'
 import zhTW from '../i18n/zh-TW.json'
+import fullRosterData from './full-roster-data.json'
 
 export const LANGUAGES = ['en-US', 'ja-JP', 'ko-KR', 'zh-CN', 'zh-TW'] as const
 
@@ -13,9 +14,12 @@ export type Language = (typeof LANGUAGES)[number]
 export const isLanguage = (value: unknown): value is Language =>
   typeof value === 'string' && (LANGUAGES as readonly string[]).includes(value)
 
-// Sample poi `resources` translations for fixture equipment, ships, and areas
-// so localized Storybook stories render realistic translated names.
-const resourceEnUS: Record<string, string> = {
+// Real KanColle names from wctf-db plus curated preview overrides so localized
+// Storybook stories render realistic translated names across all 50+ types.
+// Note: wctf-db covers ~454/523 zh-CN equipment names and ~14/523 en-US names
+// (matching poi's fallback behavior where untranslated entries stay Japanese),
+// and zh-TW falls back to zh-CN in preview only.
+const curatedEnUS: Record<string, string> = {
   '12.7cm連装砲': '12.7cm Twin Gun Mount',
   '20.3cm(3号)連装砲': '20.3cm (No.3) Twin Gun Mount',
   '46cm三連装砲': '46cm Triple Gun Mount',
@@ -39,10 +43,13 @@ const resourceEnUS: Record<string, string> = {
   '赤城改二': 'Akagi Kai Ni',
   '北上改二': 'Kitakami Kai Ni',
   '第一航空隊': '1st Air Corps',
+  '第二航空隊': '2nd Air Corps',
+  '第三航空隊': '3rd Air Corps',
   '南西海域': 'Nansei Area',
+  '中部海域': 'Central Sea Area',
 }
 
-const resourceZhCN: Record<string, string> = {
+const curatedZhCN: Record<string, string> = {
   '12.7cm連装砲': '12.7cm连装炮',
   '20.3cm(3号)連装砲': '20.3cm(3号)连装炮',
   '46cm三連装砲': '46cm三连装炮',
@@ -66,7 +73,20 @@ const resourceZhCN: Record<string, string> = {
   '赤城改二': '赤城改二',
   '北上改二': '北上改二',
   '第一航空隊': '第一航空队',
+  '第二航空隊': '第二航空队',
+  '第三航空隊': '第三航空队',
   '南西海域': '南西海域',
+  '中部海域': '中部海域',
+}
+
+const resourceEnUS: Record<string, string> = {
+  ...fullRosterData.translations['en-US'],
+  ...curatedEnUS,
+}
+
+const resourceZhCN: Record<string, string> = {
+  ...fullRosterData.translations['zh-CN'],
+  ...curatedZhCN,
 }
 
 const resourceKoKR: Record<string, string> = {
@@ -93,11 +113,21 @@ const resourceKoKR: Record<string, string> = {
   '赤城改二': '아카기 개2',
   '北上改二': '키타카미 개2',
   '第一航空隊': '제1항공대',
+  '第二航空隊': '제2항공대',
+  '第三航空隊': '제3항공대',
   '南西海域': '남서해역',
+  '中部海域': '중부해역',
 }
 
+const jaKeys = new Set<string>([
+  ...Object.keys(curatedEnUS),
+  ...Object.values(fullRosterData.equipTypes).map((entry) => entry.api_name),
+  ...Object.values(fullRosterData.equips).map((entry) => entry.api_name),
+  ...Object.values(fullRosterData.ships).map((entry) => entry.api_name),
+])
+
 const resourceJaJP: Record<string, string> = Object.fromEntries(
-  Object.keys(resourceEnUS).map((key) => [key, key]),
+  Array.from(jaKeys, (key) => [key, key]),
 )
 
 const resources = {

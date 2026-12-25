@@ -1,0 +1,9876 @@
+{
+  "equipTypes": {
+    "1": {
+      "api_id": 1,
+      "api_name": "小口径高角主砲"
+    },
+    "2": {
+      "api_id": 2,
+      "api_name": "中口径高角主砲(對空強化)"
+    },
+    "3": {
+      "api_id": 3,
+      "api_name": "大口径主砲"
+    },
+    "4": {
+      "api_id": 4,
+      "api_name": "高角副砲(對空強化)"
+    },
+    "5": {
+      "api_id": 5,
+      "api_name": "魚雷"
+    },
+    "6": {
+      "api_id": 6,
+      "api_name": "艦上戦闘機"
+    },
+    "7": {
+      "api_id": 7,
+      "api_name": "艦上爆撃機"
+    },
+    "8": {
+      "api_id": 8,
+      "api_name": "艦上攻撃機(夜間)"
+    },
+    "9": {
+      "api_id": 9,
+      "api_name": "艦上偵察機"
+    },
+    "10": {
+      "api_id": 10,
+      "api_name": "水上偵察機"
+    },
+    "11": {
+      "api_id": 11,
+      "api_name": "水上爆撃機"
+    },
+    "12": {
+      "api_id": 12,
+      "api_name": "小型電探/レーダー"
+    },
+    "13": {
+      "api_id": 13,
+      "api_name": "大型電探/レーダー"
+    },
+    "14": {
+      "api_id": 14,
+      "api_name": "ソナー"
+    },
+    "15": {
+      "api_id": 15,
+      "api_name": "爆雷"
+    },
+    "17": {
+      "api_id": 17,
+      "api_name": "機関部強化"
+    },
+    "18": {
+      "api_id": 18,
+      "api_name": "対空強化弾"
+    },
+    "19": {
+      "api_id": 19,
+      "api_name": "対艦強化弾"
+    },
+    "21": {
+      "api_id": 21,
+      "api_name": "対空機銃"
+    },
+    "22": {
+      "api_id": 22,
+      "api_name": "特殊潜航艇"
+    },
+    "23": {
+      "api_id": 23,
+      "api_name": "応急修理要員"
+    },
+    "24": {
+      "api_id": 24,
+      "api_name": "上陸用舟艇"
+    },
+    "25": {
+      "api_id": 25,
+      "api_name": "オートジャイロ"
+    },
+    "26": {
+      "api_id": 26,
+      "api_name": "対潜哨戒機"
+    },
+    "27": {
+      "api_id": 27,
+      "api_name": "追加装甲(中型)"
+    },
+    "28": {
+      "api_id": 28,
+      "api_name": "追加装甲(大型)"
+    },
+    "29": {
+      "api_id": 29,
+      "api_name": "探照灯"
+    },
+    "30": {
+      "api_id": 30,
+      "api_name": "簡易輸送部材"
+    },
+    "31": {
+      "api_id": 31,
+      "api_name": "艦艇修理施設"
+    },
+    "32": {
+      "api_id": 32,
+      "api_name": "潜水艦魚雷"
+    },
+    "33": {
+      "api_id": 33,
+      "api_name": "照明弾"
+    },
+    "34": {
+      "api_id": 34,
+      "api_name": "司令部施設"
+    },
+    "35": {
+      "api_id": 35,
+      "api_name": "航空要員"
+    },
+    "36": {
+      "api_id": 36,
+      "api_name": "高射装置"
+    },
+    "37": {
+      "api_id": 37,
+      "api_name": "対地装備"
+    },
+    "38": {
+      "api_id": 38,
+      "api_name": "大口径主砲（II）"
+    },
+    "39": {
+      "api_id": 39,
+      "api_name": "水上艦要員"
+    },
+    "40": {
+      "api_id": 40,
+      "api_name": "大型ソナー"
+    },
+    "41": {
+      "api_id": 41,
+      "api_name": "大型飛行艇"
+    },
+    "42": {
+      "api_id": 42,
+      "api_name": "大型探照灯"
+    },
+    "43": {
+      "api_id": 43,
+      "api_name": "戦闘糧食"
+    },
+    "44": {
+      "api_id": 44,
+      "api_name": "補給物資"
+    },
+    "45": {
+      "api_id": 45,
+      "api_name": "水上戦闘機"
+    },
+    "46": {
+      "api_id": 46,
+      "api_name": "特型内火艇"
+    },
+    "47": {
+      "api_id": 47,
+      "api_name": "陸上哨戒機"
+    },
+    "48": {
+      "api_id": 48,
+      "api_name": "新型襲撃機"
+    },
+    "49": {
+      "api_id": 49,
+      "api_name": "大型陸上機"
+    },
+    "50": {
+      "api_id": 50,
+      "api_name": "輸送機材"
+    },
+    "51": {
+      "api_id": 51,
+      "api_name": "潜水艦装備"
+    },
+    "52": {
+      "api_id": 52,
+      "api_name": "陸戦部隊"
+    },
+    "54": {
+      "api_id": 54,
+      "api_name": "艦載発煙装置"
+    },
+    "57": {
+      "api_id": 57,
+      "api_name": "噴式戦闘爆撃機"
+    },
+    "93": {
+      "api_id": 93,
+      "api_name": "大型電探/レーダー(II)"
+    },
+    "94": {
+      "api_id": 94,
+      "api_name": "艦上偵察機（II）"
+    }
+  },
+  "equips": {
+    "1": {
+      "api_id": 1,
+      "api_name": "12cm単装砲",
+      "api_type": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "api_houg": 1,
+      "api_tyku": 1,
+      "api_leng": 1
+    },
+    "2": {
+      "api_id": 2,
+      "api_name": "12.7cm連装砲",
+      "api_type": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "api_houg": 2,
+      "api_tyku": 2,
+      "api_leng": 1
+    },
+    "3": {
+      "api_id": 3,
+      "api_name": "10cm連装高角砲",
+      "api_type": [
+        1,
+        1,
+        1,
+        16,
+        0
+      ],
+      "api_houg": 2,
+      "api_tyku": 7,
+      "api_leng": 1
+    },
+    "4": {
+      "api_id": 4,
+      "api_name": "14cm単装砲",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 2,
+      "api_houm": 1,
+      "api_leng": 2
+    },
+    "5": {
+      "api_id": 5,
+      "api_name": "15.5cm三連装砲",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 7,
+      "api_tyku": 4,
+      "api_houm": 1,
+      "api_leng": 2
+    },
+    "6": {
+      "api_id": 6,
+      "api_name": "20.3cm連装砲",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 8,
+      "api_tyku": 3,
+      "api_leng": 2
+    },
+    "7": {
+      "api_id": 7,
+      "api_name": "35.6cm連装砲",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 15,
+      "api_tyku": 4,
+      "api_leng": 3
+    },
+    "8": {
+      "api_id": 8,
+      "api_name": "41cm連装砲",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 20,
+      "api_tyku": 4,
+      "api_leng": 3
+    },
+    "9": {
+      "api_id": 9,
+      "api_name": "46cm三連装砲",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 26,
+      "api_tyku": 5,
+      "api_leng": 4
+    },
+    "10": {
+      "api_id": 10,
+      "api_name": "12.7cm連装高角砲",
+      "api_type": [
+        1,
+        2,
+        4,
+        16,
+        0
+      ],
+      "api_houg": 2,
+      "api_tyku": 4,
+      "api_houm": 1,
+      "api_leng": 1
+    },
+    "11": {
+      "api_id": 11,
+      "api_name": "15.2cm単装砲",
+      "api_type": [
+        1,
+        2,
+        4,
+        4,
+        0
+      ],
+      "api_houg": 2,
+      "api_houm": 1,
+      "api_leng": 2
+    },
+    "12": {
+      "api_id": 12,
+      "api_name": "15.5cm三連装副砲",
+      "api_type": [
+        1,
+        2,
+        4,
+        4,
+        0
+      ],
+      "api_houg": 7,
+      "api_tyku": 3,
+      "api_houm": 2,
+      "api_leng": 2
+    },
+    "13": {
+      "api_id": 13,
+      "api_name": "61cm三連装魚雷",
+      "api_type": [
+        2,
+        3,
+        5,
+        5,
+        0
+      ],
+      "api_raig": 5,
+      "api_leng": 1
+    },
+    "14": {
+      "api_id": 14,
+      "api_name": "61cm四連装魚雷",
+      "api_type": [
+        2,
+        3,
+        5,
+        5,
+        0
+      ],
+      "api_raig": 7,
+      "api_leng": 1
+    },
+    "15": {
+      "api_id": 15,
+      "api_name": "61cm四連装(酸素)魚雷",
+      "api_type": [
+        2,
+        3,
+        5,
+        5,
+        0
+      ],
+      "api_raig": 10,
+      "api_leng": 1
+    },
+    "16": {
+      "api_id": 16,
+      "api_name": "九七式艦攻",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        1
+      ],
+      "api_raig": 5,
+      "api_tais": 4,
+      "api_saku": 1
+    },
+    "17": {
+      "api_id": 17,
+      "api_name": "天山",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        1
+      ],
+      "api_raig": 7,
+      "api_tais": 3,
+      "api_saku": 1
+    },
+    "18": {
+      "api_id": 18,
+      "api_name": "流星",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        33
+      ],
+      "api_raig": 10,
+      "api_tyku": 1,
+      "api_tais": 4,
+      "api_saku": 1
+    },
+    "19": {
+      "api_id": 19,
+      "api_name": "九六式艦戦",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        11
+      ],
+      "api_tyku": 3,
+      "api_houk": 1
+    },
+    "20": {
+      "api_id": 20,
+      "api_name": "零式艦戦21型",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        11
+      ],
+      "api_tyku": 5
+    },
+    "21": {
+      "api_id": 21,
+      "api_name": "零式艦戦52型",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        12
+      ],
+      "api_tyku": 6
+    },
+    "22": {
+      "api_id": 22,
+      "api_name": "試製烈風 後期型",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        13
+      ],
+      "api_tyku": 10
+    },
+    "23": {
+      "api_id": 23,
+      "api_name": "九九式艦爆",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        15
+      ],
+      "api_tais": 3,
+      "api_baku": 5
+    },
+    "24": {
+      "api_id": 24,
+      "api_name": "彗星",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        16
+      ],
+      "api_tais": 3,
+      "api_baku": 8
+    },
+    "25": {
+      "api_id": 25,
+      "api_name": "零式水上偵察機",
+      "api_type": [
+        5,
+        7,
+        10,
+        10,
+        2
+      ],
+      "api_tyku": 1,
+      "api_tais": 2,
+      "api_baku": 1,
+      "api_houm": 1,
+      "api_saku": 5
+    },
+    "26": {
+      "api_id": 26,
+      "api_name": "瑞雲",
+      "api_type": [
+        5,
+        43,
+        11,
+        10,
+        32
+      ],
+      "api_tyku": 2,
+      "api_tais": 4,
+      "api_baku": 4,
+      "api_houm": 1,
+      "api_saku": 6
+    },
+    "27": {
+      "api_id": 27,
+      "api_name": "13号対空電探",
+      "api_type": [
+        5,
+        8,
+        12,
+        11,
+        0
+      ],
+      "api_tyku": 2,
+      "api_houm": 1,
+      "api_saku": 3
+    },
+    "28": {
+      "api_id": 28,
+      "api_name": "22号対水上電探",
+      "api_type": [
+        5,
+        8,
+        12,
+        11,
+        0
+      ],
+      "api_houm": 3,
+      "api_saku": 5
+    },
+    "29": {
+      "api_id": 29,
+      "api_name": "33号対水上電探",
+      "api_type": [
+        5,
+        8,
+        12,
+        11,
+        0
+      ],
+      "api_houm": 5,
+      "api_saku": 7
+    },
+    "30": {
+      "api_id": 30,
+      "api_name": "21号対空電探",
+      "api_type": [
+        5,
+        8,
+        13,
+        11,
+        0
+      ],
+      "api_tyku": 4,
+      "api_houm": 2,
+      "api_saku": 4
+    },
+    "31": {
+      "api_id": 31,
+      "api_name": "32号対水上電探",
+      "api_type": [
+        5,
+        8,
+        13,
+        11,
+        0
+      ],
+      "api_houm": 8,
+      "api_saku": 10
+    },
+    "32": {
+      "api_id": 32,
+      "api_name": "42号対空電探",
+      "api_type": [
+        5,
+        8,
+        13,
+        11,
+        0
+      ],
+      "api_tyku": 6,
+      "api_houm": 4,
+      "api_saku": 5
+    },
+    "33": {
+      "api_id": 33,
+      "api_name": "改良型艦本式タービン",
+      "api_type": [
+        6,
+        31,
+        17,
+        19,
+        0
+      ],
+      "api_houk": 6
+    },
+    "34": {
+      "api_id": 34,
+      "api_name": "強化型艦本式缶",
+      "api_type": [
+        6,
+        31,
+        17,
+        19,
+        0
+      ],
+      "api_houk": 10
+    },
+    "35": {
+      "api_id": 35,
+      "api_name": "三式弾",
+      "api_type": [
+        4,
+        28,
+        18,
+        12,
+        0
+      ],
+      "api_tyku": 5
+    },
+    "36": {
+      "api_id": 36,
+      "api_name": "九一式徹甲弾",
+      "api_type": [
+        4,
+        25,
+        19,
+        13,
+        0
+      ],
+      "api_houg": 8,
+      "api_houm": 1
+    },
+    "37": {
+      "api_id": 37,
+      "api_name": "7.7mm機銃",
+      "api_type": [
+        4,
+        6,
+        21,
+        15,
+        0
+      ],
+      "api_tyku": 2,
+      "api_houk": 1
+    },
+    "38": {
+      "api_id": 38,
+      "api_name": "12.7mm単装機銃",
+      "api_type": [
+        4,
+        6,
+        21,
+        15,
+        0
+      ],
+      "api_tyku": 3,
+      "api_houk": 1
+    },
+    "39": {
+      "api_id": 39,
+      "api_name": "25mm連装機銃",
+      "api_type": [
+        4,
+        6,
+        21,
+        15,
+        0
+      ],
+      "api_tyku": 5,
+      "api_houk": 1
+    },
+    "40": {
+      "api_id": 40,
+      "api_name": "25mm三連装機銃",
+      "api_type": [
+        4,
+        6,
+        21,
+        15,
+        0
+      ],
+      "api_tyku": 6,
+      "api_houk": 1
+    },
+    "41": {
+      "api_id": 41,
+      "api_name": "甲標的 甲型",
+      "api_type": [
+        2,
+        4,
+        22,
+        5,
+        0
+      ],
+      "api_raig": 12
+    },
+    "42": {
+      "api_id": 42,
+      "api_name": "応急修理要員",
+      "api_type": [
+        6,
+        30,
+        23,
+        14,
+        0
+      ]
+    },
+    "43": {
+      "api_id": 43,
+      "api_name": "応急修理女神",
+      "api_type": [
+        6,
+        30,
+        23,
+        14,
+        0
+      ]
+    },
+    "44": {
+      "api_id": 44,
+      "api_name": "九四式爆雷投射機",
+      "api_type": [
+        7,
+        32,
+        15,
+        17,
+        0
+      ],
+      "api_tais": 5
+    },
+    "45": {
+      "api_id": 45,
+      "api_name": "三式爆雷投射機",
+      "api_type": [
+        7,
+        32,
+        15,
+        17,
+        0
+      ],
+      "api_tais": 8
+    },
+    "46": {
+      "api_id": 46,
+      "api_name": "九三式水中聴音機",
+      "api_type": [
+        7,
+        10,
+        14,
+        18,
+        0
+      ],
+      "api_tais": 6,
+      "api_houm": 1
+    },
+    "47": {
+      "api_id": 47,
+      "api_name": "三式水中探信儀",
+      "api_type": [
+        7,
+        10,
+        14,
+        18,
+        0
+      ],
+      "api_tais": 10,
+      "api_houm": 2
+    },
+    "48": {
+      "api_id": 48,
+      "api_name": "12cm単装高角砲",
+      "api_type": [
+        1,
+        1,
+        1,
+        16,
+        0
+      ],
+      "api_houg": 1,
+      "api_tyku": 3,
+      "api_leng": 1
+    },
+    "49": {
+      "api_id": 49,
+      "api_name": "25mm単装機銃",
+      "api_type": [
+        4,
+        6,
+        21,
+        15,
+        0
+      ],
+      "api_tyku": 4,
+      "api_houk": 1
+    },
+    "50": {
+      "api_id": 50,
+      "api_name": "20.3cm(3号)連装砲",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 10,
+      "api_tyku": 4,
+      "api_houm": 1,
+      "api_leng": 2
+    },
+    "51": {
+      "api_id": 51,
+      "api_name": "12cm30連装噴進砲",
+      "api_type": [
+        4,
+        29,
+        21,
+        15,
+        0
+      ],
+      "api_tyku": 8
+    },
+    "52": {
+      "api_id": 52,
+      "api_name": "流星改",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        33
+      ],
+      "api_raig": 13,
+      "api_tyku": 1,
+      "api_tais": 3,
+      "api_saku": 2
+    },
+    "53": {
+      "api_id": 53,
+      "api_name": "烈風 一一型",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        13
+      ],
+      "api_tyku": 12
+    },
+    "54": {
+      "api_id": 54,
+      "api_name": "彩雲",
+      "api_type": [
+        5,
+        7,
+        9,
+        9,
+        1
+      ],
+      "api_houm": 2,
+      "api_saku": 9
+    },
+    "55": {
+      "api_id": 55,
+      "api_name": "紫電改二",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        12
+      ],
+      "api_tyku": 9,
+      "api_houk": 3
+    },
+    "56": {
+      "api_id": 56,
+      "api_name": "震電改",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        20
+      ],
+      "api_tyku": 15
+    },
+    "57": {
+      "api_id": 57,
+      "api_name": "彗星一二型甲",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        16
+      ],
+      "api_tais": 3,
+      "api_baku": 10,
+      "api_saku": 1
+    },
+    "58": {
+      "api_id": 58,
+      "api_name": "61cm五連装(酸素)魚雷",
+      "api_type": [
+        2,
+        3,
+        5,
+        5,
+        0
+      ],
+      "api_raig": 12,
+      "api_houm": 1,
+      "api_leng": 1
+    },
+    "59": {
+      "api_id": 59,
+      "api_name": "零式水上観測機",
+      "api_type": [
+        5,
+        7,
+        10,
+        10,
+        2
+      ],
+      "api_tyku": 2,
+      "api_tais": 4,
+      "api_baku": 1,
+      "api_houm": 2,
+      "api_saku": 6
+    },
+    "60": {
+      "api_id": 60,
+      "api_name": "零式艦戦62型(爆戦)",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        12
+      ],
+      "api_tyku": 4,
+      "api_tais": 3,
+      "api_baku": 4
+    },
+    "61": {
+      "api_id": 61,
+      "api_name": "二式艦上偵察機",
+      "api_type": [
+        5,
+        7,
+        9,
+        9,
+        1
+      ],
+      "api_tyku": 1,
+      "api_houm": 3,
+      "api_saku": 7
+    },
+    "62": {
+      "api_id": 62,
+      "api_name": "試製晴嵐",
+      "api_type": [
+        5,
+        43,
+        11,
+        10,
+        2
+      ],
+      "api_tais": 6,
+      "api_baku": 11,
+      "api_houm": 1,
+      "api_saku": 6
+    },
+    "63": {
+      "api_id": 63,
+      "api_name": "12.7cm連装砲B型改二",
+      "api_type": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "api_houg": 3,
+      "api_tyku": 2,
+      "api_leng": 1
+    },
+    "64": {
+      "api_id": 64,
+      "api_name": "Ju87C改",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        14
+      ],
+      "api_tais": 5,
+      "api_baku": 9,
+      "api_houm": 1
+    },
+    "65": {
+      "api_id": 65,
+      "api_name": "15.2cm連装砲",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 5,
+      "api_tyku": 3,
+      "api_houm": 3,
+      "api_leng": 2
+    },
+    "66": {
+      "api_id": 66,
+      "api_name": "8cm高角砲",
+      "api_type": [
+        1,
+        2,
+        4,
+        16,
+        0
+      ],
+      "api_houg": 1,
+      "api_tyku": 6,
+      "api_houm": 2,
+      "api_leng": 1
+    },
+    "67": {
+      "api_id": 67,
+      "api_name": "53cm艦首(酸素)魚雷",
+      "api_type": [
+        2,
+        3,
+        5,
+        5,
+        0
+      ],
+      "api_raig": 15,
+      "api_houm": 2,
+      "api_leng": 1
+    },
+    "68": {
+      "api_id": 68,
+      "api_name": "大発動艇",
+      "api_type": [
+        8,
+        14,
+        24,
+        20,
+        0
+      ]
+    },
+    "69": {
+      "api_id": 69,
+      "api_name": "カ号観測機",
+      "api_type": [
+        3,
+        15,
+        25,
+        21,
+        53
+      ],
+      "api_tais": 9,
+      "api_houm": 1
+    },
+    "70": {
+      "api_id": 70,
+      "api_name": "三式指揮連絡機(対潜)",
+      "api_type": [
+        3,
+        16,
+        26,
+        22,
+        54
+      ],
+      "api_tais": 7,
+      "api_houm": 2,
+      "api_saku": 1
+    },
+    "71": {
+      "api_id": 71,
+      "api_name": "10cm連装高角砲(砲架)",
+      "api_type": [
+        1,
+        2,
+        4,
+        16,
+        0
+      ],
+      "api_houg": 1,
+      "api_tyku": 7,
+      "api_houm": 1,
+      "api_leng": 1
+    },
+    "72": {
+      "api_id": 72,
+      "api_name": "増設バルジ(中型艦)",
+      "api_type": [
+        6,
+        17,
+        27,
+        23,
+        0
+      ],
+      "api_souk": 7,
+      "api_houk": -2
+    },
+    "73": {
+      "api_id": 73,
+      "api_name": "増設バルジ(大型艦)",
+      "api_type": [
+        6,
+        17,
+        28,
+        23,
+        0
+      ],
+      "api_souk": 9,
+      "api_houk": -3
+    },
+    "74": {
+      "api_id": 74,
+      "api_name": "探照灯",
+      "api_type": [
+        8,
+        18,
+        29,
+        24,
+        0
+      ],
+      "api_saku": 2
+    },
+    "75": {
+      "api_id": 75,
+      "api_name": "ドラム缶(輸送用)",
+      "api_type": [
+        9,
+        19,
+        30,
+        25,
+        0
+      ]
+    },
+    "76": {
+      "api_id": 76,
+      "api_name": "38cm連装砲",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 16,
+      "api_tyku": 1,
+      "api_houm": 1,
+      "api_leng": 3
+    },
+    "77": {
+      "api_id": 77,
+      "api_name": "15cm連装副砲",
+      "api_type": [
+        1,
+        2,
+        4,
+        4,
+        0
+      ],
+      "api_houg": 4,
+      "api_tyku": 2,
+      "api_houm": 2,
+      "api_leng": 2
+    },
+    "78": {
+      "api_id": 78,
+      "api_name": "12.7cm単装砲",
+      "api_type": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "api_houg": 2,
+      "api_houm": 1,
+      "api_leng": 1
+    },
+    "79": {
+      "api_id": 79,
+      "api_name": "瑞雲(六三四空)",
+      "api_type": [
+        5,
+        43,
+        11,
+        10,
+        32
+      ],
+      "api_tyku": 2,
+      "api_tais": 5,
+      "api_baku": 6,
+      "api_houm": 1,
+      "api_saku": 6
+    },
+    "80": {
+      "api_id": 80,
+      "api_name": "瑞雲12型",
+      "api_type": [
+        5,
+        43,
+        11,
+        10,
+        32
+      ],
+      "api_tyku": 3,
+      "api_tais": 5,
+      "api_baku": 7,
+      "api_houm": 1,
+      "api_saku": 6
+    },
+    "81": {
+      "api_id": 81,
+      "api_name": "瑞雲12型(六三四空)",
+      "api_type": [
+        5,
+        43,
+        11,
+        10,
+        32
+      ],
+      "api_tyku": 3,
+      "api_tais": 6,
+      "api_baku": 9,
+      "api_houm": 1,
+      "api_saku": 7
+    },
+    "82": {
+      "api_id": 82,
+      "api_name": "九七式艦攻(九三一空)",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        1
+      ],
+      "api_raig": 6,
+      "api_tais": 7,
+      "api_saku": 2
+    },
+    "83": {
+      "api_id": 83,
+      "api_name": "天山(九三一空)",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        1
+      ],
+      "api_raig": 9,
+      "api_tais": 8,
+      "api_saku": 2
+    },
+    "84": {
+      "api_id": 84,
+      "api_name": "2cm 四連装FlaK 38",
+      "api_type": [
+        4,
+        6,
+        21,
+        15,
+        0
+      ],
+      "api_tyku": 7,
+      "api_houm": 1
+    },
+    "85": {
+      "api_id": 85,
+      "api_name": "3.7cm FlaK M42",
+      "api_type": [
+        4,
+        6,
+        21,
+        15,
+        0
+      ],
+      "api_houg": 1,
+      "api_tyku": 8,
+      "api_houm": 1
+    },
+    "86": {
+      "api_id": 86,
+      "api_name": "艦艇修理施設",
+      "api_type": [
+        10,
+        20,
+        31,
+        26,
+        0
+      ]
+    },
+    "87": {
+      "api_id": 87,
+      "api_name": "新型高温高圧缶",
+      "api_type": [
+        6,
+        31,
+        17,
+        19,
+        0
+      ],
+      "api_houk": 13
+    },
+    "88": {
+      "api_id": 88,
+      "api_name": "22号対水上電探改四",
+      "api_type": [
+        5,
+        8,
+        12,
+        11,
+        0
+      ],
+      "api_tais": 2,
+      "api_houm": 8,
+      "api_saku": 5
+    },
+    "89": {
+      "api_id": 89,
+      "api_name": "21号対空電探改",
+      "api_type": [
+        5,
+        8,
+        13,
+        11,
+        0
+      ],
+      "api_tyku": 5,
+      "api_houm": 3,
+      "api_houk": 1,
+      "api_saku": 6
+    },
+    "90": {
+      "api_id": 90,
+      "api_name": "20.3cm(2号)連装砲",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 9,
+      "api_tyku": 3,
+      "api_houm": 1,
+      "api_leng": 2
+    },
+    "91": {
+      "api_id": 91,
+      "api_name": "12.7cm連装高角砲(後期型)",
+      "api_type": [
+        1,
+        2,
+        1,
+        16,
+        0
+      ],
+      "api_houg": 2,
+      "api_tyku": 5,
+      "api_tais": 1,
+      "api_houm": 1,
+      "api_houk": 1,
+      "api_leng": 1
+    },
+    "92": {
+      "api_id": 92,
+      "api_name": "毘式40mm連装機銃",
+      "api_type": [
+        4,
+        6,
+        21,
+        15,
+        0
+      ],
+      "api_tyku": 6,
+      "api_houk": 1
+    },
+    "93": {
+      "api_id": 93,
+      "api_name": "九七式艦攻(友永隊)",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        1
+      ],
+      "api_raig": 11,
+      "api_tyku": 1,
+      "api_tais": 5,
+      "api_houm": 3,
+      "api_saku": 4
+    },
+    "94": {
+      "api_id": 94,
+      "api_name": "天山一二型(友永隊)",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        1
+      ],
+      "api_raig": 14,
+      "api_tyku": 1,
+      "api_tais": 6,
+      "api_houm": 3,
+      "api_saku": 5
+    },
+    "95": {
+      "api_id": 95,
+      "api_name": "潜水艦53cm艦首魚雷(8門)",
+      "api_type": [
+        2,
+        3,
+        32,
+        5,
+        0
+      ],
+      "api_raig": 16,
+      "api_houm": 3,
+      "api_leng": 1
+    },
+    "96": {
+      "api_id": 96,
+      "api_name": "零式艦戦21型(熟練)",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        11
+      ],
+      "api_tyku": 8,
+      "api_houm": 2,
+      "api_houk": 2,
+      "api_saku": 1
+    },
+    "97": {
+      "api_id": 97,
+      "api_name": "九九式艦爆(熟練)",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        15
+      ],
+      "api_tyku": 1,
+      "api_tais": 4,
+      "api_baku": 7,
+      "api_houm": 2,
+      "api_saku": 2
+    },
+    "98": {
+      "api_id": 98,
+      "api_name": "九七式艦攻(熟練)",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        1
+      ],
+      "api_raig": 8,
+      "api_tais": 5,
+      "api_houm": 2,
+      "api_saku": 2
+    },
+    "99": {
+      "api_id": 99,
+      "api_name": "九九式艦爆(江草隊)",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        40
+      ],
+      "api_tais": 5,
+      "api_baku": 10,
+      "api_houm": 4,
+      "api_saku": 3
+    },
+    "100": {
+      "api_id": 100,
+      "api_name": "彗星(江草隊)",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        16
+      ],
+      "api_tyku": 1,
+      "api_tais": 5,
+      "api_baku": 13,
+      "api_houm": 4,
+      "api_saku": 4
+    },
+    "101": {
+      "api_id": 101,
+      "api_name": "照明弾",
+      "api_type": [
+        11,
+        21,
+        33,
+        27,
+        0
+      ]
+    },
+    "102": {
+      "api_id": 102,
+      "api_name": "九八式水上偵察機(夜偵)",
+      "api_type": [
+        5,
+        7,
+        10,
+        50,
+        2
+      ],
+      "api_tais": 1,
+      "api_houm": 1,
+      "api_saku": 3
+    },
+    "103": {
+      "api_id": 103,
+      "api_name": "試製35.6cm三連装砲",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 18,
+      "api_tyku": 5,
+      "api_houm": 2,
+      "api_leng": 3
+    },
+    "104": {
+      "api_id": 104,
+      "api_name": "35.6cm連装砲(ダズル迷彩)",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 15,
+      "api_tyku": 5,
+      "api_houm": 1,
+      "api_houk": 1,
+      "api_leng": 3
+    },
+    "105": {
+      "api_id": 105,
+      "api_name": "試製41cm三連装砲",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 22,
+      "api_tyku": 5,
+      "api_houm": 2,
+      "api_leng": 3
+    },
+    "106": {
+      "api_id": 106,
+      "api_name": "13号対空電探改",
+      "api_type": [
+        5,
+        8,
+        12,
+        11,
+        0
+      ],
+      "api_tyku": 4,
+      "api_houm": 2,
+      "api_houk": 1,
+      "api_saku": 4
+    },
+    "107": {
+      "api_id": 107,
+      "api_name": "艦隊司令部施設",
+      "api_type": [
+        12,
+        22,
+        34,
+        28,
+        0
+      ],
+      "api_tyku": 1,
+      "api_houm": 1,
+      "api_houk": 1,
+      "api_saku": 1
+    },
+    "108": {
+      "api_id": 108,
+      "api_name": "熟練艦載機整備員",
+      "api_type": [
+        13,
+        23,
+        35,
+        29,
+        0
+      ],
+      "api_houg": 10,
+      "api_tyku": 1,
+      "api_houm": 1,
+      "api_saku": 1,
+      "api_leng": 3
+    },
+    "109": {
+      "api_id": 109,
+      "api_name": "零戦52型丙(六〇一空)",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        13
+      ],
+      "api_tyku": 9,
+      "api_houm": 1,
+      "api_houk": 1
+    },
+    "110": {
+      "api_id": 110,
+      "api_name": "烈風(六〇一空)",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        13
+      ],
+      "api_tyku": 11,
+      "api_houm": 1,
+      "api_houk": 2
+    },
+    "111": {
+      "api_id": 111,
+      "api_name": "彗星(六〇一空)",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        16
+      ],
+      "api_tais": 4,
+      "api_baku": 11,
+      "api_houm": 1,
+      "api_saku": 1
+    },
+    "112": {
+      "api_id": 112,
+      "api_name": "天山(六〇一空)",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        1
+      ],
+      "api_raig": 10,
+      "api_tais": 4,
+      "api_houm": 1,
+      "api_saku": 2
+    },
+    "113": {
+      "api_id": 113,
+      "api_name": "流星(六〇一空)",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        17
+      ],
+      "api_raig": 13,
+      "api_tais": 5,
+      "api_houm": 1,
+      "api_saku": 3
+    },
+    "114": {
+      "api_id": 114,
+      "api_name": "38cm連装砲改",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 17,
+      "api_tyku": 2,
+      "api_houm": 3,
+      "api_leng": 3
+    },
+    "115": {
+      "api_id": 115,
+      "api_name": "Ar196改",
+      "api_type": [
+        5,
+        7,
+        10,
+        10,
+        2
+      ],
+      "api_tyku": 1,
+      "api_tais": 5,
+      "api_baku": 1,
+      "api_houm": 2,
+      "api_saku": 5
+    },
+    "116": {
+      "api_id": 116,
+      "api_name": "一式徹甲弾",
+      "api_type": [
+        4,
+        25,
+        19,
+        13,
+        0
+      ],
+      "api_houg": 9,
+      "api_houm": 2
+    },
+    "117": {
+      "api_id": 117,
+      "api_name": "試製46cm連装砲",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 23,
+      "api_tyku": 4,
+      "api_houm": 1,
+      "api_leng": 4
+    },
+    "118": {
+      "api_id": 118,
+      "api_name": "紫雲",
+      "api_type": [
+        5,
+        7,
+        10,
+        10,
+        2
+      ],
+      "api_tais": 2,
+      "api_baku": 1,
+      "api_houm": 1,
+      "api_saku": 8
+    },
+    "119": {
+      "api_id": 119,
+      "api_name": "14cm連装砲",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 4,
+      "api_houm": 2,
+      "api_leng": 2
+    },
+    "120": {
+      "api_id": 120,
+      "api_name": "91式高射装置",
+      "api_type": [
+        14,
+        24,
+        36,
+        30,
+        0
+      ],
+      "api_tyku": 2,
+      "api_houk": 1
+    },
+    "121": {
+      "api_id": 121,
+      "api_name": "94式高射装置",
+      "api_type": [
+        14,
+        24,
+        36,
+        30,
+        0
+      ],
+      "api_tyku": 3,
+      "api_houk": 1
+    },
+    "122": {
+      "api_id": 122,
+      "api_name": "10cm連装高角砲+高射装置",
+      "api_type": [
+        1,
+        1,
+        1,
+        16,
+        0
+      ],
+      "api_houg": 3,
+      "api_tyku": 10,
+      "api_houm": 1,
+      "api_houk": 1,
+      "api_leng": 1
+    },
+    "123": {
+      "api_id": 123,
+      "api_name": "SKC34 20.3cm連装砲",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 10,
+      "api_tyku": 2,
+      "api_houm": 3,
+      "api_leng": 2
+    },
+    "124": {
+      "api_id": 124,
+      "api_name": "FuMO25 レーダー",
+      "api_type": [
+        5,
+        8,
+        13,
+        11,
+        0
+      ],
+      "api_houg": 3,
+      "api_tyku": 7,
+      "api_houm": 10,
+      "api_saku": 9
+    },
+    "125": {
+      "api_id": 125,
+      "api_name": "61cm三連装(酸素)魚雷",
+      "api_type": [
+        2,
+        3,
+        5,
+        5,
+        0
+      ],
+      "api_raig": 8,
+      "api_souk": 1,
+      "api_houk": 1,
+      "api_leng": 1
+    },
+    "126": {
+      "api_id": 126,
+      "api_name": "WG42 (Wurfgerät 42)",
+      "api_type": [
+        15,
+        26,
+        37,
+        31,
+        0
+      ],
+      "api_houg": 1,
+      "api_souk": -1,
+      "api_leng": 1
+    },
+    "127": {
+      "api_id": 127,
+      "api_name": "試製FaT仕様九五式酸素魚雷改",
+      "api_type": [
+        2,
+        3,
+        32,
+        5,
+        0
+      ],
+      "api_raig": 14,
+      "api_houm": 7,
+      "api_houk": 2,
+      "api_leng": 1
+    },
+    "128": {
+      "api_id": 128,
+      "api_name": "試製51cm連装砲",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 30,
+      "api_tyku": 5,
+      "api_houm": 1,
+      "api_houk": -1,
+      "api_leng": 4
+    },
+    "129": {
+      "api_id": 129,
+      "api_name": "熟練見張員",
+      "api_type": [
+        16,
+        27,
+        39,
+        32,
+        0
+      ],
+      "api_tyku": 1,
+      "api_houm": 2,
+      "api_houk": 3,
+      "api_saku": 2
+    },
+    "130": {
+      "api_id": 130,
+      "api_name": "12.7cm高角砲+高射装置",
+      "api_type": [
+        1,
+        2,
+        4,
+        16,
+        0
+      ],
+      "api_houg": 1,
+      "api_tyku": 8,
+      "api_houm": 1,
+      "api_houk": 1,
+      "api_leng": 1
+    },
+    "131": {
+      "api_id": 131,
+      "api_name": "25mm三連装機銃 集中配備",
+      "api_type": [
+        4,
+        6,
+        21,
+        15,
+        0
+      ],
+      "api_tyku": 9,
+      "api_houk": 1
+    },
+    "132": {
+      "api_id": 132,
+      "api_name": "零式水中聴音機",
+      "api_type": [
+        7,
+        10,
+        40,
+        18,
+        0
+      ],
+      "api_tais": 11,
+      "api_houm": 1,
+      "api_houk": 1,
+      "api_saku": 1
+    },
+    "133": {
+      "api_id": 133,
+      "api_name": "381mm/50 三連装砲",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 20,
+      "api_tyku": 2,
+      "api_houm": -3,
+      "api_houk": -1,
+      "api_leng": 4
+    },
+    "134": {
+      "api_id": 134,
+      "api_name": "OTO 152mm三連装速射砲",
+      "api_type": [
+        1,
+        2,
+        4,
+        4,
+        0
+      ],
+      "api_houg": 8,
+      "api_tyku": 2,
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_leng": 2
+    },
+    "135": {
+      "api_id": 135,
+      "api_name": "90mm単装高角砲",
+      "api_type": [
+        1,
+        2,
+        4,
+        16,
+        0
+      ],
+      "api_houg": 1,
+      "api_tyku": 8,
+      "api_houm": 1,
+      "api_leng": 1
+    },
+    "136": {
+      "api_id": 136,
+      "api_name": "プリエーゼ式水中防御隔壁",
+      "api_type": [
+        6,
+        17,
+        28,
+        23,
+        0
+      ],
+      "api_souk": 7,
+      "api_houk": -1
+    },
+    "137": {
+      "api_id": 137,
+      "api_name": "381mm/50 三連装砲改",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 21,
+      "api_tyku": 4,
+      "api_houm": -1,
+      "api_houk": -1,
+      "api_leng": 4
+    },
+    "138": {
+      "api_id": 138,
+      "api_name": "二式大艇",
+      "api_type": [
+        17,
+        33,
+        41,
+        33,
+        19
+      ],
+      "api_tais": 1,
+      "api_houm": 1,
+      "api_saku": 12
+    },
+    "139": {
+      "api_id": 139,
+      "api_name": "15.2cm連装砲改",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 6,
+      "api_tyku": 3,
+      "api_houm": 4,
+      "api_leng": 2
+    },
+    "140": {
+      "api_id": 140,
+      "api_name": "96式150cm探照灯",
+      "api_type": [
+        8,
+        18,
+        42,
+        24,
+        0
+      ],
+      "api_tyku": 1,
+      "api_saku": 3
+    },
+    "141": {
+      "api_id": 141,
+      "api_name": "32号対水上電探改",
+      "api_type": [
+        5,
+        8,
+        13,
+        11,
+        0
+      ],
+      "api_houm": 9,
+      "api_saku": 11
+    },
+    "142": {
+      "api_id": 142,
+      "api_name": "15m二重測距儀+21号電探改二",
+      "api_type": [
+        5,
+        8,
+        13,
+        11,
+        0
+      ],
+      "api_houg": 1,
+      "api_tyku": 8,
+      "api_souk": 1,
+      "api_houm": 9,
+      "api_houk": 1,
+      "api_saku": 7
+    },
+    "143": {
+      "api_id": 143,
+      "api_name": "九七式艦攻(村田隊)",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        1
+      ],
+      "api_raig": 12,
+      "api_tyku": 1,
+      "api_tais": 5,
+      "api_houm": 2,
+      "api_saku": 4
+    },
+    "144": {
+      "api_id": 144,
+      "api_name": "天山一二型(村田隊)",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        1
+      ],
+      "api_raig": 15,
+      "api_tyku": 1,
+      "api_tais": 6,
+      "api_houm": 2,
+      "api_saku": 4
+    },
+    "145": {
+      "api_id": 145,
+      "api_name": "戦闘糧食",
+      "api_type": [
+        18,
+        34,
+        43,
+        34,
+        0
+      ]
+    },
+    "146": {
+      "api_id": 146,
+      "api_name": "洋上補給",
+      "api_type": [
+        19,
+        35,
+        44,
+        35,
+        0
+      ],
+      "api_souk": -2
+    },
+    "147": {
+      "api_id": 147,
+      "api_name": "120mm/50 連装砲",
+      "api_type": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "api_houg": 3,
+      "api_tyku": 2,
+      "api_houm": 1,
+      "api_leng": 1
+    },
+    "148": {
+      "api_id": 148,
+      "api_name": "試製南山",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        24
+      ],
+      "api_tyku": 1,
+      "api_tais": 4,
+      "api_baku": 11,
+      "api_saku": 2
+    },
+    "149": {
+      "api_id": 149,
+      "api_name": "四式水中聴音機",
+      "api_type": [
+        7,
+        10,
+        14,
+        18,
+        0
+      ],
+      "api_tais": 12,
+      "api_souk": 1,
+      "api_houm": 1
+    },
+    "150": {
+      "api_id": 150,
+      "api_name": "秋刀魚の缶詰",
+      "api_type": [
+        18,
+        34,
+        43,
+        34,
+        0
+      ]
+    },
+    "151": {
+      "api_id": 151,
+      "api_name": "試製景雲(艦偵型)",
+      "api_type": [
+        5,
+        7,
+        9,
+        9,
+        1
+      ],
+      "api_houg": 2,
+      "api_houm": 2,
+      "api_saku": 11
+    },
+    "152": {
+      "api_id": 152,
+      "api_name": "零式艦戦52型(熟練)",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        12
+      ],
+      "api_tyku": 9,
+      "api_houm": 1,
+      "api_houk": 2,
+      "api_saku": 1
+    },
+    "153": {
+      "api_id": 153,
+      "api_name": "零戦52型丙(付岩井小隊)",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        12
+      ],
+      "api_tyku": 10,
+      "api_houm": 1,
+      "api_houk": 2,
+      "api_saku": 1
+    },
+    "154": {
+      "api_id": 154,
+      "api_name": "零戦62型(爆戦/岩井隊)",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        12
+      ],
+      "api_tyku": 7,
+      "api_tais": 3,
+      "api_baku": 4,
+      "api_houm": 1,
+      "api_houk": 2,
+      "api_saku": 1
+    },
+    "155": {
+      "api_id": 155,
+      "api_name": "零戦21型(付岩本小隊)",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        11
+      ],
+      "api_tyku": 9,
+      "api_houm": 1,
+      "api_houk": 3,
+      "api_saku": 1
+    },
+    "156": {
+      "api_id": 156,
+      "api_name": "零戦52型甲(付岩本小隊)",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        12
+      ],
+      "api_tyku": 11,
+      "api_houm": 1,
+      "api_houk": 3,
+      "api_saku": 1
+    },
+    "157": {
+      "api_id": 157,
+      "api_name": "零式艦戦53型(岩本隊)",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        12
+      ],
+      "api_tyku": 12,
+      "api_houm": 2,
+      "api_houk": 4,
+      "api_saku": 3
+    },
+    "158": {
+      "api_id": 158,
+      "api_name": "Bf109T改",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        14
+      ],
+      "api_houg": 1,
+      "api_tyku": 8,
+      "api_houk": 4
+    },
+    "159": {
+      "api_id": 159,
+      "api_name": "Fw190T改",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        37
+      ],
+      "api_houg": 2,
+      "api_tyku": 10,
+      "api_houk": 2
+    },
+    "160": {
+      "api_id": 160,
+      "api_name": "10.5cm連装砲",
+      "api_type": [
+        1,
+        2,
+        4,
+        16,
+        0
+      ],
+      "api_houg": 3,
+      "api_tyku": 6,
+      "api_houm": 2,
+      "api_houk": 1,
+      "api_leng": 1
+    },
+    "161": {
+      "api_id": 161,
+      "api_name": "16inch三連装砲 Mk.7",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 24,
+      "api_tyku": 3,
+      "api_souk": 1,
+      "api_houm": 4,
+      "api_leng": 3
+    },
+    "162": {
+      "api_id": 162,
+      "api_name": "203mm/53 連装砲",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 9,
+      "api_tyku": 1,
+      "api_houm": -2,
+      "api_leng": 3
+    },
+    "163": {
+      "api_id": 163,
+      "api_name": "Ro.43水偵",
+      "api_type": [
+        5,
+        7,
+        10,
+        10,
+        25
+      ],
+      "api_houg": 1,
+      "api_tyku": 1,
+      "api_tais": 2,
+      "api_houm": 2,
+      "api_houk": 1,
+      "api_saku": 4
+    },
+    "164": {
+      "api_id": 164,
+      "api_name": "Ro.44水上戦闘機",
+      "api_type": [
+        5,
+        36,
+        45,
+        43,
+        25
+      ],
+      "api_tyku": 2,
+      "api_tais": 1,
+      "api_houm": 1,
+      "api_houk": 2,
+      "api_saku": 2
+    },
+    "165": {
+      "api_id": 165,
+      "api_name": "二式水戦改",
+      "api_type": [
+        5,
+        36,
+        45,
+        43,
+        3
+      ],
+      "api_tyku": 3,
+      "api_tais": 1,
+      "api_houm": 1,
+      "api_houk": 2,
+      "api_saku": 1
+    },
+    "166": {
+      "api_id": 166,
+      "api_name": "大発動艇(八九式中戦車&陸戦隊)",
+      "api_type": [
+        8,
+        14,
+        24,
+        20,
+        0
+      ]
+    },
+    "167": {
+      "api_id": 167,
+      "api_name": "特二式内火艇",
+      "api_type": [
+        20,
+        37,
+        46,
+        36,
+        0
+      ]
+    },
+    "168": {
+      "api_id": 168,
+      "api_name": "九六式陸攻",
+      "api_type": [
+        21,
+        38,
+        47,
+        37,
+        4
+      ],
+      "api_raig": 8,
+      "api_tyku": 1,
+      "api_tais": 2,
+      "api_baku": 10,
+      "api_saku": 2
+    },
+    "169": {
+      "api_id": 169,
+      "api_name": "一式陸攻",
+      "api_type": [
+        21,
+        38,
+        47,
+        37,
+        4
+      ],
+      "api_raig": 10,
+      "api_tyku": 2,
+      "api_tais": 2,
+      "api_baku": 12,
+      "api_saku": 3
+    },
+    "170": {
+      "api_id": 170,
+      "api_name": "一式陸攻(野中隊)",
+      "api_type": [
+        21,
+        38,
+        47,
+        37,
+        4
+      ],
+      "api_raig": 12,
+      "api_tyku": 3,
+      "api_tais": 2,
+      "api_baku": 13,
+      "api_houm": 1,
+      "api_saku": 4
+    },
+    "171": {
+      "api_id": 171,
+      "api_name": "OS2U",
+      "api_type": [
+        5,
+        7,
+        10,
+        10,
+        43
+      ],
+      "api_tyku": 1,
+      "api_tais": 1,
+      "api_baku": 1,
+      "api_houm": 2,
+      "api_houk": 1,
+      "api_saku": 6
+    },
+    "172": {
+      "api_id": 172,
+      "api_name": "5inch連装砲 Mk.28 mod.2",
+      "api_type": [
+        1,
+        2,
+        4,
+        16,
+        0
+      ],
+      "api_houg": 4,
+      "api_tyku": 9,
+      "api_souk": 1,
+      "api_houm": 2,
+      "api_houk": 1,
+      "api_leng": 1
+    },
+    "173": {
+      "api_id": 173,
+      "api_name": "Bofors 40mm四連装機関砲",
+      "api_type": [
+        4,
+        6,
+        21,
+        15,
+        0
+      ],
+      "api_houg": 1,
+      "api_tyku": 11,
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_houk": 2
+    },
+    "174": {
+      "api_id": 174,
+      "api_name": "53cm連装魚雷",
+      "api_type": [
+        2,
+        3,
+        5,
+        5,
+        0
+      ],
+      "api_raig": 3,
+      "api_houk": 2,
+      "api_leng": 1
+    },
+    "175": {
+      "api_id": 175,
+      "api_name": "雷電",
+      "api_type": [
+        22,
+        39,
+        48,
+        38,
+        18
+      ],
+      "api_tyku": 6,
+      "api_houm": 5,
+      "api_houk": 2
+    },
+    "176": {
+      "api_id": 176,
+      "api_name": "三式戦 飛燕",
+      "api_type": [
+        22,
+        39,
+        48,
+        44,
+        18
+      ],
+      "api_tyku": 8,
+      "api_houm": 1,
+      "api_houk": 3
+    },
+    "177": {
+      "api_id": 177,
+      "api_name": "三式戦 飛燕(飛行第244戦隊)",
+      "api_type": [
+        22,
+        39,
+        48,
+        44,
+        18
+      ],
+      "api_tyku": 9,
+      "api_houm": 3,
+      "api_houk": 4
+    },
+    "178": {
+      "api_id": 178,
+      "api_name": "PBY-5A Catalina",
+      "api_type": [
+        17,
+        33,
+        41,
+        33,
+        19
+      ],
+      "api_tais": 2,
+      "api_houm": 2,
+      "api_saku": 9
+    },
+    "179": {
+      "api_id": 179,
+      "api_name": "試製61cm六連装(酸素)魚雷",
+      "api_type": [
+        2,
+        3,
+        5,
+        5,
+        0
+      ],
+      "api_raig": 14,
+      "api_houm": 2,
+      "api_leng": 1
+    },
+    "180": {
+      "api_id": 180,
+      "api_name": "一式陸攻 二二型甲",
+      "api_type": [
+        21,
+        38,
+        47,
+        37,
+        4
+      ],
+      "api_raig": 11,
+      "api_tyku": 3,
+      "api_tais": 2,
+      "api_baku": 12,
+      "api_saku": 4
+    },
+    "181": {
+      "api_id": 181,
+      "api_name": "零式艦戦32型",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        11
+      ],
+      "api_tyku": 5,
+      "api_houk": 2
+    },
+    "182": {
+      "api_id": 182,
+      "api_name": "零式艦戦32型(熟練)",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        11
+      ],
+      "api_tyku": 8,
+      "api_houm": 1,
+      "api_houk": 4
+    },
+    "183": {
+      "api_id": 183,
+      "api_name": "16inch三連装砲 Mk.7+GFCS",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 24,
+      "api_tyku": 3,
+      "api_souk": 1,
+      "api_houm": 7,
+      "api_houk": 1,
+      "api_leng": 3
+    },
+    "184": {
+      "api_id": 184,
+      "api_name": "Re.2001 OR改",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        14
+      ],
+      "api_houg": 3,
+      "api_tyku": 6,
+      "api_houk": 2
+    },
+    "185": {
+      "api_id": 185,
+      "api_name": "三式戦 飛燕一型丁",
+      "api_type": [
+        22,
+        39,
+        48,
+        44,
+        18
+      ],
+      "api_tyku": 9,
+      "api_houm": 2,
+      "api_houk": 3
+    },
+    "186": {
+      "api_id": 186,
+      "api_name": "一式陸攻 三四型",
+      "api_type": [
+        21,
+        38,
+        47,
+        37,
+        4
+      ],
+      "api_raig": 11,
+      "api_tyku": 4,
+      "api_tais": 2,
+      "api_baku": 12,
+      "api_houm": 1,
+      "api_saku": 4
+    },
+    "187": {
+      "api_id": 187,
+      "api_name": "銀河",
+      "api_type": [
+        21,
+        38,
+        47,
+        37,
+        4
+      ],
+      "api_raig": 14,
+      "api_tyku": 3,
+      "api_tais": 3,
+      "api_baku": 14,
+      "api_houm": 1,
+      "api_saku": 3
+    },
+    "188": {
+      "api_id": 188,
+      "api_name": "Re.2001 G改",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        14
+      ],
+      "api_houg": 3,
+      "api_raig": 4,
+      "api_tyku": 4,
+      "api_houk": 2
+    },
+    "189": {
+      "api_id": 189,
+      "api_name": "Re.2005 改",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        14
+      ],
+      "api_houg": 1,
+      "api_tyku": 11,
+      "api_houk": 3
+    },
+    "190": {
+      "api_id": 190,
+      "api_name": "38.1cm Mk.I連装砲",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 18,
+      "api_tyku": 1,
+      "api_houm": 1,
+      "api_leng": 3
+    },
+    "191": {
+      "api_id": 191,
+      "api_name": "QF 2ポンド8連装ポンポン砲",
+      "api_type": [
+        4,
+        6,
+        21,
+        15,
+        0
+      ],
+      "api_houg": 1,
+      "api_tyku": 10
+    },
+    "192": {
+      "api_id": 192,
+      "api_name": "38.1cm Mk.I/N連装砲改",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 19,
+      "api_tyku": 3,
+      "api_houm": 2,
+      "api_leng": 3
+    },
+    "193": {
+      "api_id": 193,
+      "api_name": "特大発動艇",
+      "api_type": [
+        8,
+        14,
+        24,
+        20,
+        0
+      ]
+    },
+    "194": {
+      "api_id": 194,
+      "api_name": "Laté 298B",
+      "api_type": [
+        5,
+        43,
+        11,
+        10,
+        14
+      ],
+      "api_houg": 2,
+      "api_raig": 4,
+      "api_tyku": 1,
+      "api_tais": 2,
+      "api_baku": 5,
+      "api_houk": 1,
+      "api_saku": 4
+    },
+    "195": {
+      "api_id": 195,
+      "api_name": "SBD",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        21
+      ],
+      "api_houg": 1,
+      "api_tyku": 2,
+      "api_tais": 3,
+      "api_baku": 6,
+      "api_houm": 1,
+      "api_houk": 2,
+      "api_saku": 2
+    },
+    "196": {
+      "api_id": 196,
+      "api_name": "TBD",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        21
+      ],
+      "api_houg": 1,
+      "api_raig": 5,
+      "api_tais": 4,
+      "api_saku": 2
+    },
+    "197": {
+      "api_id": 197,
+      "api_name": "F4F-3",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        21
+      ],
+      "api_houg": 1,
+      "api_tyku": 4,
+      "api_houk": 2
+    },
+    "198": {
+      "api_id": 198,
+      "api_name": "F4F-4",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        21
+      ],
+      "api_houg": 1,
+      "api_tyku": 5,
+      "api_houm": 1,
+      "api_houk": 2,
+      "api_saku": 1
+    },
+    "199": {
+      "api_id": 199,
+      "api_name": "噴式景雲改",
+      "api_type": [
+        3,
+        40,
+        57,
+        39,
+        22
+      ],
+      "api_tyku": 6,
+      "api_baku": 15,
+      "api_houm": 1,
+      "api_saku": 3,
+      "api_leng": 3
+    },
+    "200": {
+      "api_id": 200,
+      "api_name": "橘花改",
+      "api_type": [
+        3,
+        40,
+        57,
+        40,
+        23
+      ],
+      "api_tyku": 12,
+      "api_baku": 11,
+      "api_houk": 1,
+      "api_leng": 3
+    },
+    "201": {
+      "api_id": 201,
+      "api_name": "紫電一一型",
+      "api_type": [
+        22,
+        39,
+        48,
+        38,
+        12
+      ],
+      "api_tyku": 8,
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_houk": 1
+    },
+    "202": {
+      "api_id": 202,
+      "api_name": "紫電二一型 紫電改",
+      "api_type": [
+        22,
+        39,
+        48,
+        38,
+        12
+      ],
+      "api_tyku": 9,
+      "api_souk": 2,
+      "api_houm": 1,
+      "api_houk": 3
+    },
+    "203": {
+      "api_id": 203,
+      "api_name": "艦本新設計 増設バルジ(中型艦)",
+      "api_type": [
+        6,
+        17,
+        27,
+        23,
+        0
+      ],
+      "api_souk": 8,
+      "api_houk": -1
+    },
+    "204": {
+      "api_id": 204,
+      "api_name": "艦本新設計 増設バルジ(大型艦)",
+      "api_type": [
+        6,
+        17,
+        28,
+        23,
+        0
+      ],
+      "api_souk": 10,
+      "api_houk": -2
+    },
+    "205": {
+      "api_id": 205,
+      "api_name": "F6F-3",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        21
+      ],
+      "api_houg": 1,
+      "api_tyku": 8,
+      "api_houm": 1,
+      "api_houk": 2,
+      "api_saku": 1
+    },
+    "206": {
+      "api_id": 206,
+      "api_name": "F6F-5",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        21
+      ],
+      "api_houg": 1,
+      "api_tyku": 10,
+      "api_houm": 1,
+      "api_houk": 3,
+      "api_saku": 1
+    },
+    "207": {
+      "api_id": 207,
+      "api_name": "瑞雲(六三一空)",
+      "api_type": [
+        5,
+        43,
+        11,
+        10,
+        24
+      ],
+      "api_tyku": 1,
+      "api_tais": 2,
+      "api_baku": 7,
+      "api_houm": 2,
+      "api_saku": 4
+    },
+    "208": {
+      "api_id": 208,
+      "api_name": "晴嵐(六三一空)",
+      "api_type": [
+        5,
+        43,
+        11,
+        10,
+        2
+      ],
+      "api_tais": 3,
+      "api_baku": 12,
+      "api_houm": 2,
+      "api_saku": 6
+    },
+    "209": {
+      "api_id": 209,
+      "api_name": "彩雲(輸送用分解済)",
+      "api_type": [
+        23,
+        41,
+        50,
+        41,
+        0
+      ]
+    },
+    "210": {
+      "api_id": 210,
+      "api_name": "潜水艦搭載電探&水防式望遠鏡",
+      "api_type": [
+        24,
+        42,
+        51,
+        42,
+        0
+      ],
+      "api_houg": 1,
+      "api_tyku": 1,
+      "api_houm": 2,
+      "api_houk": 8,
+      "api_saku": 4
+    },
+    "211": {
+      "api_id": 211,
+      "api_name": "潜水艦搭載電探&逆探(E27)",
+      "api_type": [
+        24,
+        42,
+        51,
+        42,
+        0
+      ],
+      "api_houg": 1,
+      "api_tyku": 1,
+      "api_houm": 3,
+      "api_houk": 11,
+      "api_saku": 5
+    },
+    "212": {
+      "api_id": 212,
+      "api_name": "彩雲(東カロリン空)",
+      "api_type": [
+        5,
+        7,
+        9,
+        9,
+        1
+      ],
+      "api_houg": 1,
+      "api_houm": 2,
+      "api_saku": 10
+    },
+    "213": {
+      "api_id": 213,
+      "api_name": "後期型艦首魚雷(6門)",
+      "api_type": [
+        2,
+        3,
+        32,
+        5,
+        0
+      ],
+      "api_raig": 15,
+      "api_houm": 3,
+      "api_houk": 1,
+      "api_leng": 1
+    },
+    "214": {
+      "api_id": 214,
+      "api_name": "熟練聴音員+後期型艦首魚雷(6門)",
+      "api_type": [
+        2,
+        3,
+        32,
+        5,
+        0
+      ],
+      "api_raig": 15,
+      "api_houm": 5,
+      "api_houk": 4,
+      "api_saku": 1,
+      "api_leng": 1
+    },
+    "215": {
+      "api_id": 215,
+      "api_name": "Ro.44水上戦闘機bis",
+      "api_type": [
+        5,
+        36,
+        45,
+        43,
+        25
+      ],
+      "api_tyku": 3,
+      "api_tais": 1,
+      "api_houm": 2,
+      "api_houk": 2,
+      "api_saku": 3
+    },
+    "216": {
+      "api_id": 216,
+      "api_name": "二式水戦改(熟練)",
+      "api_type": [
+        5,
+        36,
+        45,
+        43,
+        3
+      ],
+      "api_tyku": 5,
+      "api_tais": 1,
+      "api_houm": 1,
+      "api_houk": 2,
+      "api_saku": 1
+    },
+    "217": {
+      "api_id": 217,
+      "api_name": "強風改",
+      "api_type": [
+        5,
+        36,
+        45,
+        43,
+        26
+      ],
+      "api_tyku": 5,
+      "api_houk": 3,
+      "api_saku": 1
+    },
+    "218": {
+      "api_id": 218,
+      "api_name": "四式戦 疾風",
+      "api_type": [
+        22,
+        39,
+        48,
+        44,
+        27
+      ],
+      "api_tyku": 10,
+      "api_houm": 1,
+      "api_houk": 1
+    },
+    "219": {
+      "api_id": 219,
+      "api_name": "零式艦戦63型(爆戦)",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        12
+      ],
+      "api_tyku": 5,
+      "api_tais": 2,
+      "api_baku": 5
+    },
+    "220": {
+      "api_id": 220,
+      "api_name": "8cm高角砲改+増設機銃",
+      "api_type": [
+        1,
+        2,
+        4,
+        16,
+        0
+      ],
+      "api_houg": 1,
+      "api_tyku": 7,
+      "api_houm": 2,
+      "api_houk": 1,
+      "api_leng": 1
+    },
+    "221": {
+      "api_id": 221,
+      "api_name": "一式戦 隼II型",
+      "api_type": [
+        22,
+        39,
+        48,
+        44,
+        18
+      ],
+      "api_tyku": 6,
+      "api_houk": 2
+    },
+    "222": {
+      "api_id": 222,
+      "api_name": "一式戦 隼III型甲",
+      "api_type": [
+        22,
+        39,
+        48,
+        44,
+        27
+      ],
+      "api_houg": 1,
+      "api_tyku": 7,
+      "api_houm": 1,
+      "api_houk": 3
+    },
+    "223": {
+      "api_id": 223,
+      "api_name": "一式戦 隼III型甲(54戦隊)",
+      "api_type": [
+        22,
+        39,
+        48,
+        44,
+        27
+      ],
+      "api_houg": 2,
+      "api_tyku": 8,
+      "api_houm": 1,
+      "api_houk": 3,
+      "api_saku": 1
+    },
+    "224": {
+      "api_id": 224,
+      "api_name": "爆装一式戦 隼III型改(65戦隊)",
+      "api_type": [
+        22,
+        39,
+        47,
+        44,
+        27
+      ],
+      "api_houg": 3,
+      "api_tyku": 6,
+      "api_baku": 9,
+      "api_houm": 4,
+      "api_houk": 2,
+      "api_saku": 1
+    },
+    "225": {
+      "api_id": 225,
+      "api_name": "一式戦 隼II型(64戦隊)",
+      "api_type": [
+        22,
+        39,
+        48,
+        44,
+        27
+      ],
+      "api_houg": 1,
+      "api_tyku": 11,
+      "api_houm": 1,
+      "api_houk": 5,
+      "api_saku": 1
+    },
+    "226": {
+      "api_id": 226,
+      "api_name": "九五式爆雷",
+      "api_type": [
+        7,
+        32,
+        15,
+        17,
+        0
+      ],
+      "api_tais": 4
+    },
+    "227": {
+      "api_id": 227,
+      "api_name": "二式爆雷",
+      "api_type": [
+        7,
+        32,
+        15,
+        17,
+        0
+      ],
+      "api_tais": 7
+    },
+    "228": {
+      "api_id": 228,
+      "api_name": "九六式艦戦改",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        1
+      ],
+      "api_tyku": 4,
+      "api_houk": 2
+    },
+    "229": {
+      "api_id": 229,
+      "api_name": "12.7cm単装高角砲(後期型)",
+      "api_type": [
+        1,
+        1,
+        1,
+        16,
+        0
+      ],
+      "api_houg": 1,
+      "api_tyku": 4,
+      "api_tais": 1,
+      "api_houm": 1,
+      "api_houk": 1,
+      "api_leng": 1
+    },
+    "230": {
+      "api_id": 230,
+      "api_name": "特大発動艇+戦車第11連隊",
+      "api_type": [
+        8,
+        14,
+        24,
+        20,
+        0
+      ]
+    },
+    "231": {
+      "api_id": 231,
+      "api_name": "30.5cm三連装砲",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 16,
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_leng": 3
+    },
+    "232": {
+      "api_id": 232,
+      "api_name": "30.5cm三連装砲改",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 17,
+      "api_tyku": 3,
+      "api_souk": 1,
+      "api_houm": 3,
+      "api_houk": 1,
+      "api_leng": 3
+    },
+    "233": {
+      "api_id": 233,
+      "api_name": "F4U-1D",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        46
+      ],
+      "api_houg": 1,
+      "api_tyku": 7,
+      "api_tais": 1,
+      "api_baku": 7,
+      "api_houk": 1,
+      "api_saku": 1
+    },
+    "234": {
+      "api_id": 234,
+      "api_name": "15.5cm三連装副砲改",
+      "api_type": [
+        1,
+        2,
+        4,
+        4,
+        0
+      ],
+      "api_houg": 7,
+      "api_tyku": 5,
+      "api_houm": 4,
+      "api_houk": 1,
+      "api_leng": 2
+    },
+    "235": {
+      "api_id": 235,
+      "api_name": "15.5cm三連装砲改",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 7,
+      "api_tyku": 5,
+      "api_souk": 1,
+      "api_houm": 3,
+      "api_houk": 1,
+      "api_leng": 2
+    },
+    "236": {
+      "api_id": 236,
+      "api_name": "41cm三連装砲改",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 22,
+      "api_tyku": 6,
+      "api_souk": 1,
+      "api_houm": 4,
+      "api_leng": 3
+    },
+    "237": {
+      "api_id": 237,
+      "api_name": "瑞雲(六三四空/熟練)",
+      "api_type": [
+        5,
+        43,
+        11,
+        10,
+        32
+      ],
+      "api_tyku": 4,
+      "api_tais": 6,
+      "api_baku": 9,
+      "api_houm": 1,
+      "api_houk": 1,
+      "api_saku": 7
+    },
+    "238": {
+      "api_id": 238,
+      "api_name": "零式水上偵察機11型乙",
+      "api_type": [
+        5,
+        7,
+        10,
+        10,
+        2
+      ],
+      "api_houg": 1,
+      "api_tyku": 1,
+      "api_tais": 7,
+      "api_houm": 2,
+      "api_saku": 6
+    },
+    "239": {
+      "api_id": 239,
+      "api_name": "零式水上偵察機11型乙(熟練)",
+      "api_type": [
+        5,
+        7,
+        10,
+        10,
+        2
+      ],
+      "api_houg": 2,
+      "api_tyku": 1,
+      "api_tais": 8,
+      "api_houm": 3,
+      "api_saku": 8
+    },
+    "240": {
+      "api_id": 240,
+      "api_name": "22号対水上電探改四(後期調整型)",
+      "api_type": [
+        5,
+        8,
+        12,
+        11,
+        0
+      ],
+      "api_houg": 1,
+      "api_tais": 2,
+      "api_houm": 9,
+      "api_saku": 7
+    },
+    "241": {
+      "api_id": 241,
+      "api_name": "戦闘糧食(特別なおにぎり)",
+      "api_type": [
+        18,
+        34,
+        43,
+        34,
+        0
+      ]
+    },
+    "242": {
+      "api_id": 242,
+      "api_name": "Swordfish",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        28
+      ],
+      "api_houg": 2,
+      "api_raig": 3,
+      "api_tais": 4,
+      "api_houm": 1,
+      "api_saku": 1
+    },
+    "243": {
+      "api_id": 243,
+      "api_name": "Swordfish Mk.II(熟練)",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        28
+      ],
+      "api_houg": 3,
+      "api_raig": 5,
+      "api_tais": 6,
+      "api_houm": 3,
+      "api_saku": 2
+    },
+    "244": {
+      "api_id": 244,
+      "api_name": "Swordfish Mk.III(熟練)",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        28
+      ],
+      "api_houg": 4,
+      "api_raig": 8,
+      "api_tais": 10,
+      "api_houm": 4,
+      "api_saku": 5
+    },
+    "245": {
+      "api_id": 245,
+      "api_name": "38cm四連装砲",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 21,
+      "api_tyku": 1,
+      "api_houm": 1,
+      "api_leng": 3
+    },
+    "246": {
+      "api_id": 246,
+      "api_name": "38cm四連装砲改",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 22,
+      "api_tyku": 2,
+      "api_souk": 1,
+      "api_houm": 3,
+      "api_leng": 2
+    },
+    "247": {
+      "api_id": 247,
+      "api_name": "15.2cm三連装砲",
+      "api_type": [
+        1,
+        2,
+        4,
+        4,
+        0
+      ],
+      "api_houg": 6,
+      "api_tyku": 1,
+      "api_houm": 3,
+      "api_leng": 2
+    },
+    "248": {
+      "api_id": 248,
+      "api_name": "Skua",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        14
+      ],
+      "api_tyku": 2,
+      "api_tais": 2,
+      "api_baku": 4,
+      "api_houk": 2
+    },
+    "249": {
+      "api_id": 249,
+      "api_name": "Fulmar",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        14
+      ],
+      "api_houg": 1,
+      "api_tyku": 3,
+      "api_tais": 2,
+      "api_houm": 2,
+      "api_houk": 1,
+      "api_saku": 1
+    },
+    "250": {
+      "api_id": 250,
+      "api_name": "Spitfire Mk.I",
+      "api_type": [
+        22,
+        39,
+        48,
+        44,
+        29
+      ],
+      "api_houg": 1,
+      "api_tyku": 7,
+      "api_houm": 2,
+      "api_houk": 1
+    },
+    "251": {
+      "api_id": 251,
+      "api_name": "Spitfire Mk.V",
+      "api_type": [
+        22,
+        39,
+        48,
+        44,
+        29
+      ],
+      "api_houg": 1,
+      "api_tyku": 9,
+      "api_houm": 3,
+      "api_houk": 2
+    },
+    "252": {
+      "api_id": 252,
+      "api_name": "Seafire Mk.III改",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        29
+      ],
+      "api_houg": 1,
+      "api_tyku": 9,
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_houk": 2
+    },
+    "253": {
+      "api_id": 253,
+      "api_name": "Spitfire Mk.IX(熟練)",
+      "api_type": [
+        22,
+        39,
+        48,
+        44,
+        29
+      ],
+      "api_houg": 1,
+      "api_tyku": 10,
+      "api_houm": 2,
+      "api_houk": 4
+    },
+    "254": {
+      "api_id": 254,
+      "api_name": "F6F-3N",
+      "api_type": [
+        3,
+        5,
+        6,
+        45,
+        21
+      ],
+      "api_tyku": 8,
+      "api_tais": 4,
+      "api_houm": 2,
+      "api_houk": 3,
+      "api_saku": 2
+    },
+    "255": {
+      "api_id": 255,
+      "api_name": "F6F-5N",
+      "api_type": [
+        3,
+        5,
+        6,
+        45,
+        21
+      ],
+      "api_tyku": 10,
+      "api_tais": 5,
+      "api_houm": 3,
+      "api_houk": 3,
+      "api_saku": 3
+    },
+    "256": {
+      "api_id": 256,
+      "api_name": "TBF",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        21
+      ],
+      "api_houg": 2,
+      "api_raig": 9,
+      "api_tyku": 1,
+      "api_tais": 6,
+      "api_saku": 2
+    },
+    "257": {
+      "api_id": 257,
+      "api_name": "TBM-3D",
+      "api_type": [
+        3,
+        5,
+        8,
+        46,
+        21
+      ],
+      "api_houg": 2,
+      "api_raig": 9,
+      "api_tyku": 1,
+      "api_tais": 8,
+      "api_houm": 2,
+      "api_saku": 4
+    },
+    "258": {
+      "api_id": 258,
+      "api_name": "夜間作戦航空要員",
+      "api_type": [
+        13,
+        23,
+        35,
+        29,
+        0
+      ],
+      "api_houg": 1,
+      "api_souk": 1,
+      "api_leng": 2
+    },
+    "259": {
+      "api_id": 259,
+      "api_name": "夜間作戦航空要員+熟練甲板員",
+      "api_type": [
+        13,
+        23,
+        35,
+        29,
+        0
+      ],
+      "api_houg": 3,
+      "api_souk": 1,
+      "api_houm": 2,
+      "api_houk": 1,
+      "api_leng": 3
+    },
+    "260": {
+      "api_id": 260,
+      "api_name": "Type124 ASDIC",
+      "api_type": [
+        7,
+        10,
+        14,
+        18,
+        0
+      ],
+      "api_tais": 11,
+      "api_houm": 2,
+      "api_houk": 1
+    },
+    "261": {
+      "api_id": 261,
+      "api_name": "Type144/147 ASDIC",
+      "api_type": [
+        7,
+        10,
+        14,
+        18,
+        0
+      ],
+      "api_tais": 13,
+      "api_houm": 3,
+      "api_houk": 1
+    },
+    "262": {
+      "api_id": 262,
+      "api_name": "HF/DF + Type144/147 ASDIC",
+      "api_type": [
+        7,
+        10,
+        14,
+        18,
+        0
+      ],
+      "api_tais": 15,
+      "api_houm": 3,
+      "api_houk": 2,
+      "api_saku": 2
+    },
+    "263": {
+      "api_id": 263,
+      "api_name": "紫電改(三四三空) 戦闘301",
+      "api_type": [
+        22,
+        39,
+        48,
+        38,
+        12
+      ],
+      "api_tyku": 11,
+      "api_souk": 2,
+      "api_houm": 2,
+      "api_houk": 4
+    },
+    "264": {
+      "api_id": 264,
+      "api_name": "紫電改(三四三空) 戦闘701",
+      "api_type": [
+        22,
+        39,
+        48,
+        38,
+        12
+      ],
+      "api_tyku": 11,
+      "api_souk": 2,
+      "api_houm": 2,
+      "api_houk": 4
+    },
+    "265": {
+      "api_id": 265,
+      "api_name": "紫電改(三四三空) 戦闘407",
+      "api_type": [
+        22,
+        39,
+        48,
+        38,
+        12
+      ],
+      "api_tyku": 11,
+      "api_souk": 2,
+      "api_houm": 2,
+      "api_houk": 4
+    },
+    "266": {
+      "api_id": 266,
+      "api_name": "12.7cm連装砲C型改二",
+      "api_type": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "api_houg": 3,
+      "api_tyku": 2,
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_leng": 1
+    },
+    "267": {
+      "api_id": 267,
+      "api_name": "12.7cm連装砲D型改二",
+      "api_type": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "api_houg": 3,
+      "api_tyku": 4,
+      "api_souk": 1,
+      "api_houm": 2,
+      "api_houk": 1,
+      "api_leng": 1
+    },
+    "268": {
+      "api_id": 268,
+      "api_name": "北方迷彩(+北方装備)",
+      "api_type": [
+        6,
+        17,
+        27,
+        23,
+        0
+      ],
+      "api_souk": 2,
+      "api_houk": 2
+    },
+    "269": {
+      "api_id": 269,
+      "api_name": "試製東海",
+      "api_type": [
+        21,
+        38,
+        47,
+        47,
+        30
+      ],
+      "api_tais": 10,
+      "api_baku": 2,
+      "api_saku": 5
+    },
+    "270": {
+      "api_id": 270,
+      "api_name": "東海(九〇一空)",
+      "api_type": [
+        21,
+        38,
+        47,
+        47,
+        30
+      ],
+      "api_tais": 11,
+      "api_baku": 2,
+      "api_houm": 1,
+      "api_saku": 6
+    },
+    "271": {
+      "api_id": 271,
+      "api_name": "紫電改四",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        12
+      ],
+      "api_tyku": 10,
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_houk": 3
+    },
+    "272": {
+      "api_id": 272,
+      "api_name": "遊撃部隊 艦隊司令部",
+      "api_type": [
+        12,
+        22,
+        34,
+        28,
+        0
+      ],
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_houk": 1,
+      "api_saku": 1
+    },
+    "273": {
+      "api_id": 273,
+      "api_name": "彩雲(偵四)",
+      "api_type": [
+        5,
+        7,
+        9,
+        9,
+        1
+      ],
+      "api_tyku": 2,
+      "api_houm": 2,
+      "api_saku": 10
+    },
+    "274": {
+      "api_id": 274,
+      "api_name": "12cm30連装噴進砲改二",
+      "api_type": [
+        4,
+        29,
+        21,
+        15,
+        0
+      ],
+      "api_tyku": 8,
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_houk": 3
+    },
+    "275": {
+      "api_id": 275,
+      "api_name": "10cm連装高角砲改+増設機銃",
+      "api_type": [
+        1,
+        2,
+        4,
+        16,
+        0
+      ],
+      "api_houg": 2,
+      "api_tyku": 9,
+      "api_souk": 1,
+      "api_houm": 2,
+      "api_houk": 1,
+      "api_leng": 1
+    },
+    "276": {
+      "api_id": 276,
+      "api_name": "46cm三連装砲改",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 27,
+      "api_tyku": 6,
+      "api_souk": 2,
+      "api_houm": 2,
+      "api_leng": 4
+    },
+    "277": {
+      "api_id": 277,
+      "api_name": "FM-2",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        21
+      ],
+      "api_houg": 2,
+      "api_tyku": 6,
+      "api_tais": 1,
+      "api_baku": 2,
+      "api_houm": 2,
+      "api_houk": 2
+    },
+    "278": {
+      "api_id": 278,
+      "api_name": "SK レーダー",
+      "api_type": [
+        5,
+        8,
+        13,
+        11,
+        0
+      ],
+      "api_tyku": 8,
+      "api_houm": 1,
+      "api_houk": 2,
+      "api_saku": 10
+    },
+    "279": {
+      "api_id": 279,
+      "api_name": "SK+SG レーダー",
+      "api_type": [
+        5,
+        8,
+        13,
+        11,
+        0
+      ],
+      "api_houg": 1,
+      "api_tyku": 9,
+      "api_houm": 4,
+      "api_houk": 4,
+      "api_saku": 12,
+      "api_leng": 2
+    },
+    "280": {
+      "api_id": 280,
+      "api_name": "QF 4.7inch砲 Mk.XII改",
+      "api_type": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "api_houg": 3,
+      "api_tyku": 3,
+      "api_tais": 1,
+      "api_houm": 1,
+      "api_houk": 1,
+      "api_leng": 1
+    },
+    "281": {
+      "api_id": 281,
+      "api_name": "51cm連装砲",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 32,
+      "api_tyku": 5,
+      "api_souk": 2,
+      "api_houm": 1,
+      "api_houk": -1,
+      "api_leng": 4
+    },
+    "282": {
+      "api_id": 282,
+      "api_name": "130mm B-13連装砲",
+      "api_type": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "api_houg": 4,
+      "api_tyku": 1,
+      "api_souk": 1,
+      "api_leng": 1
+    },
+    "283": {
+      "api_id": 283,
+      "api_name": "533mm 三連装魚雷",
+      "api_type": [
+        2,
+        3,
+        5,
+        5,
+        0
+      ],
+      "api_houg": 1,
+      "api_raig": 5,
+      "api_houk": 1,
+      "api_leng": 1
+    },
+    "284": {
+      "api_id": 284,
+      "api_name": "5inch単装砲 Mk.30",
+      "api_type": [
+        1,
+        1,
+        1,
+        16,
+        0
+      ],
+      "api_houg": 2,
+      "api_tyku": 6,
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_houk": 2,
+      "api_leng": 1
+    },
+    "285": {
+      "api_id": 285,
+      "api_name": "61cm三連装(酸素)魚雷後期型",
+      "api_type": [
+        2,
+        3,
+        5,
+        5,
+        0
+      ],
+      "api_raig": 9,
+      "api_souk": 1,
+      "api_houm": 2,
+      "api_houk": 2,
+      "api_leng": 1
+    },
+    "286": {
+      "api_id": 286,
+      "api_name": "61cm四連装(酸素)魚雷後期型",
+      "api_type": [
+        2,
+        3,
+        5,
+        5,
+        0
+      ],
+      "api_raig": 11,
+      "api_souk": 1,
+      "api_houm": 2,
+      "api_leng": 1
+    },
+    "287": {
+      "api_id": 287,
+      "api_name": "三式爆雷投射機 集中配備",
+      "api_type": [
+        7,
+        32,
+        15,
+        17,
+        0
+      ],
+      "api_tais": 12
+    },
+    "288": {
+      "api_id": 288,
+      "api_name": "試製15cm9連装対潜噴進砲",
+      "api_type": [
+        7,
+        32,
+        15,
+        17,
+        0
+      ],
+      "api_tais": 15,
+      "api_houm": 1
+    },
+    "289": {
+      "api_id": 289,
+      "api_name": "35.6cm三連装砲改(ダズル迷彩仕様)",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 19,
+      "api_tyku": 5,
+      "api_houm": 3,
+      "api_houk": 2,
+      "api_leng": 3
+    },
+    "290": {
+      "api_id": 290,
+      "api_name": "41cm三連装砲改二",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 23,
+      "api_tyku": 6,
+      "api_houm": 5,
+      "api_leng": 3
+    },
+    "291": {
+      "api_id": 291,
+      "api_name": "彗星二二型(六三四空)",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        16
+      ],
+      "api_tyku": 1,
+      "api_tais": 4,
+      "api_baku": 11,
+      "api_houm": 2,
+      "api_leng": 3
+    },
+    "292": {
+      "api_id": 292,
+      "api_name": "彗星二二型(六三四空/熟練)",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        16
+      ],
+      "api_tyku": 2,
+      "api_tais": 5,
+      "api_baku": 12,
+      "api_houm": 3,
+      "api_saku": 2,
+      "api_leng": 3
+    },
+    "293": {
+      "api_id": 293,
+      "api_name": "12cm単装砲改二",
+      "api_type": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "api_houg": 1,
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_houk": 1,
+      "api_leng": 1
+    },
+    "294": {
+      "api_id": 294,
+      "api_name": "12.7cm連装砲A型改二",
+      "api_type": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "api_houg": 2,
+      "api_tyku": 1,
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_leng": 1
+    },
+    "295": {
+      "api_id": 295,
+      "api_name": "12.7cm連装砲A型改三(戦時改修)+高射装置",
+      "api_type": [
+        1,
+        1,
+        1,
+        16,
+        0
+      ],
+      "api_houg": 2,
+      "api_tyku": 8,
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_leng": 1
+    },
+    "296": {
+      "api_id": 296,
+      "api_name": "12.7cm連装砲B型改四(戦時改修)+高射装置",
+      "api_type": [
+        1,
+        1,
+        1,
+        16,
+        0
+      ],
+      "api_houg": 3,
+      "api_tyku": 9,
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_leng": 1
+    },
+    "297": {
+      "api_id": 297,
+      "api_name": "12.7cm連装砲A型",
+      "api_type": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "api_houg": 2,
+      "api_tyku": 1,
+      "api_leng": 1
+    },
+    "298": {
+      "api_id": 298,
+      "api_name": "16inch Mk.I三連装砲",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 21,
+      "api_souk": 1,
+      "api_houm": 2,
+      "api_leng": 3
+    },
+    "299": {
+      "api_id": 299,
+      "api_name": "16inch Mk.I三連装砲+AFCT改",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 22,
+      "api_souk": 1,
+      "api_houm": 4,
+      "api_leng": 3
+    },
+    "300": {
+      "api_id": 300,
+      "api_name": "16inch Mk.I三連装砲改+FCR type284",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 23,
+      "api_tyku": 7,
+      "api_souk": 1,
+      "api_houm": 6,
+      "api_houk": 2,
+      "api_leng": 3
+    },
+    "301": {
+      "api_id": 301,
+      "api_name": "20連装7inch UP Rocket Launchers",
+      "api_type": [
+        4,
+        29,
+        21,
+        15,
+        0
+      ],
+      "api_tyku": 7,
+      "api_houk": 2
+    },
+    "302": {
+      "api_id": 302,
+      "api_name": "九七式艦攻(九三一空/熟練)",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        1
+      ],
+      "api_raig": 8,
+      "api_tais": 9,
+      "api_houm": 2,
+      "api_houk": 1,
+      "api_saku": 3
+    },
+    "303": {
+      "api_id": 303,
+      "api_name": "Bofors 15.2cm連装砲 Model 1930",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 5,
+      "api_tyku": 4,
+      "api_houm": 3,
+      "api_houk": 1,
+      "api_leng": 2
+    },
+    "304": {
+      "api_id": 304,
+      "api_name": "S9 Osprey",
+      "api_type": [
+        5,
+        7,
+        10,
+        10,
+        28
+      ],
+      "api_tyku": 1,
+      "api_tais": 2,
+      "api_houm": 2,
+      "api_saku": 4
+    },
+    "305": {
+      "api_id": 305,
+      "api_name": "Ju87C改二(KMX搭載機)",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        14
+      ],
+      "api_tais": 9,
+      "api_baku": 9,
+      "api_houm": 2,
+      "api_houk": 1,
+      "api_saku": 2
+    },
+    "306": {
+      "api_id": 306,
+      "api_name": "Ju87C改二(KMX搭載機/熟練)",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        14
+      ],
+      "api_tais": 10,
+      "api_baku": 10,
+      "api_houm": 3,
+      "api_houk": 1,
+      "api_saku": 2,
+      "api_leng": 3
+    },
+    "307": {
+      "api_id": 307,
+      "api_name": "GFCS Mk.37",
+      "api_type": [
+        5,
+        8,
+        12,
+        11,
+        0
+      ],
+      "api_houg": 2,
+      "api_tyku": 7,
+      "api_souk": 1,
+      "api_houm": 9,
+      "api_houk": 2,
+      "api_saku": 6,
+      "api_leng": 2
+    },
+    "308": {
+      "api_id": 308,
+      "api_name": "5inch単装砲 Mk.30改+GFCS Mk.37",
+      "api_type": [
+        1,
+        1,
+        1,
+        16,
+        0
+      ],
+      "api_houg": 3,
+      "api_tyku": 11,
+      "api_souk": 1,
+      "api_houm": 6,
+      "api_houk": 2,
+      "api_saku": 3,
+      "api_leng": 2
+    },
+    "309": {
+      "api_id": 309,
+      "api_name": "甲標的 丙型",
+      "api_type": [
+        2,
+        4,
+        22,
+        5,
+        0
+      ],
+      "api_raig": 14,
+      "api_houm": 1,
+      "api_houk": 1
+    },
+    "310": {
+      "api_id": 310,
+      "api_name": "14cm連装砲改",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 5,
+      "api_souk": 1,
+      "api_houm": 3,
+      "api_leng": 2
+    },
+    "311": {
+      "api_id": 311,
+      "api_name": "二式陸上偵察機",
+      "api_type": [
+        25,
+        7,
+        49,
+        9,
+        31
+      ],
+      "api_tyku": 3,
+      "api_houm": 2,
+      "api_saku": 8
+    },
+    "312": {
+      "api_id": 312,
+      "api_name": "二式陸上偵察機(熟練)",
+      "api_type": [
+        25,
+        7,
+        49,
+        9,
+        31
+      ],
+      "api_tyku": 3,
+      "api_souk": 1,
+      "api_houm": 3,
+      "api_saku": 9
+    },
+    "313": {
+      "api_id": 313,
+      "api_name": "5inch単装砲 Mk.30改",
+      "api_type": [
+        1,
+        1,
+        1,
+        16,
+        0
+      ],
+      "api_houg": 3,
+      "api_tyku": 7,
+      "api_souk": 1,
+      "api_houm": 2,
+      "api_houk": 2,
+      "api_leng": 1
+    },
+    "314": {
+      "api_id": 314,
+      "api_name": "533mm五連装魚雷(初期型)",
+      "api_type": [
+        2,
+        3,
+        5,
+        5,
+        0
+      ],
+      "api_houg": 1,
+      "api_raig": 8,
+      "api_souk": 1,
+      "api_houk": 1,
+      "api_leng": 1
+    },
+    "315": {
+      "api_id": 315,
+      "api_name": "SG レーダー(初期型)",
+      "api_type": [
+        5,
+        8,
+        12,
+        11,
+        0
+      ],
+      "api_houg": 1,
+      "api_tyku": 3,
+      "api_tais": 3,
+      "api_houm": 8,
+      "api_houk": 6,
+      "api_saku": 8,
+      "api_leng": 2
+    },
+    "316": {
+      "api_id": 316,
+      "api_name": "Re.2001 CB改",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        14
+      ],
+      "api_houg": 3,
+      "api_tyku": 4,
+      "api_tais": 3,
+      "api_baku": 6,
+      "api_houm": 1,
+      "api_houk": 2
+    },
+    "317": {
+      "api_id": 317,
+      "api_name": "三式弾改",
+      "api_type": [
+        4,
+        28,
+        18,
+        12,
+        0
+      ],
+      "api_houg": 3,
+      "api_tyku": 6,
+      "api_houm": 1
+    },
+    "318": {
+      "api_id": 318,
+      "api_name": "41cm連装砲改二",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 21,
+      "api_tyku": 5,
+      "api_souk": 2,
+      "api_houm": 5,
+      "api_houk": 1,
+      "api_leng": 3
+    },
+    "319": {
+      "api_id": 319,
+      "api_name": "彗星一二型(六三四空/三号爆弾搭載機)",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        16
+      ],
+      "api_tyku": 3,
+      "api_tais": 2,
+      "api_baku": 12,
+      "api_houm": 1,
+      "api_houk": 1
+    },
+    "320": {
+      "api_id": 320,
+      "api_name": "彗星一二型(三一号光電管爆弾搭載機)",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        16
+      ],
+      "api_baku": 11,
+      "api_houm": 5
+    },
+    "322": {
+      "api_id": 322,
+      "api_name": "瑞雲改二(六三四空)",
+      "api_type": [
+        5,
+        43,
+        11,
+        10,
+        32
+      ],
+      "api_houg": 2,
+      "api_tyku": 4,
+      "api_tais": 6,
+      "api_baku": 10,
+      "api_houm": 2,
+      "api_houk": 1,
+      "api_saku": 7
+    },
+    "323": {
+      "api_id": 323,
+      "api_name": "瑞雲改二(六三四空/熟練)",
+      "api_type": [
+        5,
+        43,
+        11,
+        10,
+        32
+      ],
+      "api_houg": 2,
+      "api_tyku": 5,
+      "api_tais": 7,
+      "api_baku": 11,
+      "api_houm": 3,
+      "api_houk": 3,
+      "api_saku": 8
+    },
+    "324": {
+      "api_id": 324,
+      "api_name": "オ号観測機改",
+      "api_type": [
+        3,
+        15,
+        25,
+        21,
+        53
+      ],
+      "api_houg": 1,
+      "api_tais": 10,
+      "api_houm": 1
+    },
+    "325": {
+      "api_id": 325,
+      "api_name": "オ号観測機改二",
+      "api_type": [
+        3,
+        15,
+        25,
+        21,
+        53
+      ],
+      "api_houg": 1,
+      "api_tais": 11,
+      "api_houm": 1,
+      "api_saku": 1
+    },
+    "326": {
+      "api_id": 326,
+      "api_name": "S-51J",
+      "api_type": [
+        3,
+        44,
+        25,
+        21,
+        53
+      ],
+      "api_houg": 2,
+      "api_tais": 12,
+      "api_houm": 2,
+      "api_saku": 3
+    },
+    "327": {
+      "api_id": 327,
+      "api_name": "S-51J改",
+      "api_type": [
+        3,
+        44,
+        25,
+        21,
+        53
+      ],
+      "api_houg": 2,
+      "api_tais": 13,
+      "api_houm": 3,
+      "api_saku": 4
+    },
+    "328": {
+      "api_id": 328,
+      "api_name": "35.6cm連装砲改",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 16,
+      "api_tyku": 4,
+      "api_souk": 2,
+      "api_houm": 3,
+      "api_houk": 2,
+      "api_leng": 3
+    },
+    "329": {
+      "api_id": 329,
+      "api_name": "35.6cm連装砲改二",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 17,
+      "api_tyku": 5,
+      "api_souk": 2,
+      "api_houm": 5,
+      "api_houk": 2,
+      "api_leng": 3
+    },
+    "330": {
+      "api_id": 330,
+      "api_name": "16inch Mk.I連装砲",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 20,
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_houk": 1,
+      "api_leng": 3
+    },
+    "331": {
+      "api_id": 331,
+      "api_name": "16inch Mk.V連装砲",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 21,
+      "api_tyku": 2,
+      "api_souk": 2,
+      "api_houm": 2,
+      "api_houk": 1,
+      "api_leng": 3
+    },
+    "332": {
+      "api_id": 332,
+      "api_name": "16inch Mk.VIII連装砲改",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 21,
+      "api_tyku": 6,
+      "api_souk": 2,
+      "api_houm": 4,
+      "api_houk": 2,
+      "api_leng": 3
+    },
+    "333": {
+      "api_id": 333,
+      "api_name": "烈風改",
+      "api_type": [
+        22,
+        39,
+        48,
+        38,
+        34
+      ],
+      "api_tyku": 10,
+      "api_souk": 1,
+      "api_houm": 6,
+      "api_houk": 2
+    },
+    "334": {
+      "api_id": 334,
+      "api_name": "烈風改(三五二空/熟練)",
+      "api_type": [
+        22,
+        39,
+        48,
+        38,
+        34
+      ],
+      "api_tyku": 11,
+      "api_souk": 1,
+      "api_houm": 7,
+      "api_houk": 3
+    },
+    "335": {
+      "api_id": 335,
+      "api_name": "烈風改(試製艦載型)",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        34
+      ],
+      "api_houg": 1,
+      "api_tyku": 10,
+      "api_souk": 1,
+      "api_houm": 2,
+      "api_houk": 3
+    },
+    "336": {
+      "api_id": 336,
+      "api_name": "烈風改二",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        34
+      ],
+      "api_houg": 1,
+      "api_tyku": 13,
+      "api_houm": 2,
+      "api_houk": 1
+    },
+    "337": {
+      "api_id": 337,
+      "api_name": "烈風改二(一航戦/熟練)",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        34
+      ],
+      "api_houg": 2,
+      "api_tyku": 14,
+      "api_houm": 2,
+      "api_houk": 1
+    },
+    "338": {
+      "api_id": 338,
+      "api_name": "烈風改二戊型",
+      "api_type": [
+        3,
+        5,
+        6,
+        45,
+        34
+      ],
+      "api_houg": 2,
+      "api_tyku": 11,
+      "api_houk": 2,
+      "api_saku": 1
+    },
+    "339": {
+      "api_id": 339,
+      "api_name": "烈風改二戊型(一航戦/熟練)",
+      "api_type": [
+        3,
+        5,
+        6,
+        45,
+        34
+      ],
+      "api_houg": 2,
+      "api_tyku": 12,
+      "api_houk": 3,
+      "api_saku": 1
+    },
+    "340": {
+      "api_id": 340,
+      "api_name": "152mm/55 三連装速射砲",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 8,
+      "api_tyku": 2,
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_leng": 2
+    },
+    "341": {
+      "api_id": 341,
+      "api_name": "152mm/55 三連装速射砲改",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 9,
+      "api_tyku": 3,
+      "api_souk": 1,
+      "api_houm": 2,
+      "api_houk": 1,
+      "api_leng": 2
+    },
+    "342": {
+      "api_id": 342,
+      "api_name": "流星改(一航戦)",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        33
+      ],
+      "api_raig": 14,
+      "api_tyku": 2,
+      "api_tais": 6,
+      "api_houm": 1,
+      "api_saku": 4
+    },
+    "343": {
+      "api_id": 343,
+      "api_name": "流星改(一航戦/熟練)",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        33
+      ],
+      "api_raig": 15,
+      "api_tyku": 3,
+      "api_tais": 7,
+      "api_houm": 2,
+      "api_saku": 6
+    },
+    "344": {
+      "api_id": 344,
+      "api_name": "九七式艦攻改 試製三号戊型(空六号電探改装備機)",
+      "api_type": [
+        3,
+        5,
+        8,
+        46,
+        11
+      ],
+      "api_raig": 7,
+      "api_tais": 6,
+      "api_houm": 1,
+      "api_saku": 4
+    },
+    "345": {
+      "api_id": 345,
+      "api_name": "九七式艦攻改(熟練) 試製三号戊型(空六号電探改装備機)",
+      "api_type": [
+        3,
+        5,
+        8,
+        46,
+        11
+      ],
+      "api_raig": 9,
+      "api_tais": 7,
+      "api_houm": 2,
+      "api_saku": 5
+    },
+    "346": {
+      "api_id": 346,
+      "api_name": "二式12cm迫撃砲改",
+      "api_type": [
+        7,
+        32,
+        15,
+        17,
+        0
+      ],
+      "api_tais": 3,
+      "api_houk": 1
+    },
+    "347": {
+      "api_id": 347,
+      "api_name": "二式12cm迫撃砲改 集中配備",
+      "api_type": [
+        7,
+        32,
+        15,
+        17,
+        0
+      ],
+      "api_tais": 7,
+      "api_souk": -1,
+      "api_houk": 1
+    },
+    "348": {
+      "api_id": 348,
+      "api_name": "艦載型 四式20cm対地噴進砲",
+      "api_type": [
+        15,
+        26,
+        37,
+        31,
+        0
+      ],
+      "api_souk": -2
+    },
+    "349": {
+      "api_id": 349,
+      "api_name": "四式20cm対地噴進砲 集中配備",
+      "api_type": [
+        15,
+        26,
+        37,
+        31,
+        0
+      ],
+      "api_houg": 1,
+      "api_souk": -4
+    },
+    "350": {
+      "api_id": 350,
+      "api_name": "Me163B",
+      "api_type": [
+        22,
+        39,
+        48,
+        38,
+        36
+      ],
+      "api_tyku": 2,
+      "api_houm": 9
+    },
+    "351": {
+      "api_id": 351,
+      "api_name": "試製 秋水",
+      "api_type": [
+        22,
+        39,
+        48,
+        38,
+        35
+      ],
+      "api_tyku": 2,
+      "api_houm": 8
+    },
+    "352": {
+      "api_id": 352,
+      "api_name": "秋水",
+      "api_type": [
+        22,
+        39,
+        48,
+        38,
+        36
+      ],
+      "api_tyku": 3,
+      "api_houm": 9
+    },
+    "353": {
+      "api_id": 353,
+      "api_name": "Fw190 A-5改(熟練)",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        37
+      ],
+      "api_houg": 2,
+      "api_tyku": 11,
+      "api_houm": 1,
+      "api_houk": 3
+    },
+    "354": {
+      "api_id": 354,
+      "api_name": "Fw190 D-9",
+      "api_type": [
+        22,
+        39,
+        48,
+        38,
+        37
+      ],
+      "api_houg": 2,
+      "api_tyku": 12,
+      "api_houm": 3,
+      "api_houk": 3
+    },
+    "355": {
+      "api_id": 355,
+      "api_name": "M4A1 DD",
+      "api_type": [
+        8,
+        45,
+        24,
+        20,
+        0
+      ],
+      "api_houg": 2,
+      "api_houk": -1
+    },
+    "356": {
+      "api_id": 356,
+      "api_name": "8inch三連装砲 Mk.9",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 11,
+      "api_tyku": 1,
+      "api_houk": -1,
+      "api_leng": 2
+    },
+    "357": {
+      "api_id": 357,
+      "api_name": "8inch三連装砲 Mk.9 mod.2",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 12,
+      "api_tyku": 2,
+      "api_houm": 1,
+      "api_houk": -1,
+      "api_leng": 2
+    },
+    "358": {
+      "api_id": 358,
+      "api_name": "5inch 単装高角砲群",
+      "api_type": [
+        1,
+        2,
+        4,
+        16,
+        0
+      ],
+      "api_houg": 2,
+      "api_tyku": 6,
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_houk": 1,
+      "api_leng": 1
+    },
+    "359": {
+      "api_id": 359,
+      "api_name": "6inch 連装速射砲 Mk.XXI",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 5,
+      "api_tyku": 3,
+      "api_souk": 1,
+      "api_houm": 2,
+      "api_houk": 1,
+      "api_leng": 2
+    },
+    "360": {
+      "api_id": 360,
+      "api_name": "Bofors 15cm連装速射砲 Mk.9 Model 1938",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 6,
+      "api_tyku": 5,
+      "api_houm": 3,
+      "api_houk": 2,
+      "api_leng": 2
+    },
+    "361": {
+      "api_id": 361,
+      "api_name": "Bofors 15cm連装速射砲 Mk.9改+単装速射砲 Mk.10改 Model 1938",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 7,
+      "api_tyku": 6,
+      "api_souk": -1,
+      "api_houm": 3,
+      "api_houk": 3,
+      "api_leng": 2
+    },
+    "362": {
+      "api_id": 362,
+      "api_name": "5inch連装両用砲(集中配備)",
+      "api_type": [
+        1,
+        1,
+        2,
+        16,
+        0
+      ],
+      "api_houg": 5,
+      "api_tyku": 11,
+      "api_houm": 2,
+      "api_houk": 2,
+      "api_leng": 2
+    },
+    "363": {
+      "api_id": 363,
+      "api_name": "GFCS Mk.37+5inch連装両用砲(集中配備)",
+      "api_type": [
+        1,
+        1,
+        2,
+        16,
+        0
+      ],
+      "api_houg": 6,
+      "api_tyku": 14,
+      "api_houm": 6,
+      "api_houk": 3,
+      "api_saku": 3,
+      "api_leng": 2
+    },
+    "364": {
+      "api_id": 364,
+      "api_name": "甲標的 丁型改(蛟龍改)",
+      "api_type": [
+        2,
+        4,
+        22,
+        5,
+        0
+      ],
+      "api_raig": 17,
+      "api_houm": 2,
+      "api_saku": 2
+    },
+    "365": {
+      "api_id": 365,
+      "api_name": "一式徹甲弾改",
+      "api_type": [
+        4,
+        25,
+        19,
+        13,
+        0
+      ],
+      "api_houg": 11,
+      "api_houm": 2
+    },
+    "366": {
+      "api_id": 366,
+      "api_name": "12.7cm連装砲D型改三",
+      "api_type": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "api_houg": 3,
+      "api_tyku": 4,
+      "api_tais": 2,
+      "api_souk": 1,
+      "api_houm": 2,
+      "api_houk": 2,
+      "api_leng": 1
+    },
+    "367": {
+      "api_id": 367,
+      "api_name": "Swordfish(水上機型)",
+      "api_type": [
+        5,
+        43,
+        11,
+        10,
+        28
+      ],
+      "api_houg": 2,
+      "api_raig": 5,
+      "api_tais": 4,
+      "api_baku": 5,
+      "api_houm": 1,
+      "api_saku": 2
+    },
+    "368": {
+      "api_id": 368,
+      "api_name": "Swordfish Mk.III改(水上機型)",
+      "api_type": [
+        5,
+        43,
+        11,
+        10,
+        28
+      ],
+      "api_houg": 4,
+      "api_raig": 6,
+      "api_tais": 7,
+      "api_baku": 7,
+      "api_houm": 2,
+      "api_saku": 3
+    },
+    "369": {
+      "api_id": 369,
+      "api_name": "Swordfish Mk.III改(水上機型/熟練)",
+      "api_type": [
+        5,
+        43,
+        11,
+        10,
+        28
+      ],
+      "api_houg": 4,
+      "api_raig": 7,
+      "api_tais": 8,
+      "api_baku": 8,
+      "api_houm": 3,
+      "api_saku": 4
+    },
+    "370": {
+      "api_id": 370,
+      "api_name": "Swordfish Mk.II改(水偵型)",
+      "api_type": [
+        5,
+        7,
+        10,
+        10,
+        28
+      ],
+      "api_houg": 1,
+      "api_tais": 6,
+      "api_houm": 2,
+      "api_saku": 5
+    },
+    "371": {
+      "api_id": 371,
+      "api_name": "Fairey Seafox改",
+      "api_type": [
+        5,
+        7,
+        10,
+        10,
+        28
+      ],
+      "api_houg": 2,
+      "api_tyku": 1,
+      "api_tais": 3,
+      "api_houm": 2,
+      "api_houk": 1,
+      "api_saku": 6
+    },
+    "372": {
+      "api_id": 372,
+      "api_name": "天山一二型甲",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        1
+      ],
+      "api_raig": 9,
+      "api_tyku": 1,
+      "api_tais": 4,
+      "api_saku": 2
+    },
+    "373": {
+      "api_id": 373,
+      "api_name": "天山一二型甲改(空六号電探改装備機)",
+      "api_type": [
+        3,
+        5,
+        8,
+        46,
+        1
+      ],
+      "api_raig": 11,
+      "api_tyku": 1,
+      "api_tais": 6,
+      "api_houm": 1,
+      "api_saku": 5
+    },
+    "374": {
+      "api_id": 374,
+      "api_name": "天山一二型甲改(熟練/空六号電探改装備機)",
+      "api_type": [
+        3,
+        5,
+        8,
+        46,
+        1
+      ],
+      "api_raig": 13,
+      "api_tyku": 1,
+      "api_tais": 7,
+      "api_houm": 2,
+      "api_saku": 6
+    },
+    "375": {
+      "api_id": 375,
+      "api_name": "XF5U",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        38
+      ],
+      "api_tyku": 12,
+      "api_houk": 2,
+      "api_saku": 1
+    },
+    "376": {
+      "api_id": 376,
+      "api_name": "533mm五連装魚雷(後期型)",
+      "api_type": [
+        2,
+        3,
+        5,
+        5,
+        0
+      ],
+      "api_houg": 1,
+      "api_raig": 11,
+      "api_souk": 1,
+      "api_houk": 1,
+      "api_leng": 1
+    },
+    "377": {
+      "api_id": 377,
+      "api_name": "RUR-4A Weapon Alpha改",
+      "api_type": [
+        7,
+        32,
+        15,
+        17,
+        0
+      ],
+      "api_tais": 17,
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_houk": 1
+    },
+    "378": {
+      "api_id": 378,
+      "api_name": "対潜短魚雷(試作初期型)",
+      "api_type": [
+        7,
+        32,
+        15,
+        17,
+        0
+      ],
+      "api_raig": 2,
+      "api_tais": 20
+    },
+    "379": {
+      "api_id": 379,
+      "api_name": "12.7cm単装高角砲改二",
+      "api_type": [
+        1,
+        1,
+        1,
+        16,
+        0
+      ],
+      "api_houg": 1,
+      "api_tyku": 5,
+      "api_tais": 2,
+      "api_houm": 1,
+      "api_houk": 3,
+      "api_leng": 1
+    },
+    "380": {
+      "api_id": 380,
+      "api_name": "12.7cm連装高角砲改二",
+      "api_type": [
+        1,
+        1,
+        1,
+        16,
+        0
+      ],
+      "api_houg": 2,
+      "api_tyku": 6,
+      "api_tais": 2,
+      "api_houm": 1,
+      "api_houk": 2,
+      "api_leng": 1
+    },
+    "381": {
+      "api_id": 381,
+      "api_name": "16inch三連装砲 Mk.6",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 22,
+      "api_tyku": 2,
+      "api_souk": 1,
+      "api_houm": 2,
+      "api_leng": 3
+    },
+    "382": {
+      "api_id": 382,
+      "api_name": "12cm単装高角砲E型",
+      "api_type": [
+        1,
+        1,
+        1,
+        16,
+        0
+      ],
+      "api_houg": 1,
+      "api_tyku": 3,
+      "api_tais": 1,
+      "api_houk": 2,
+      "api_leng": 1
+    },
+    "383": {
+      "api_id": 383,
+      "api_name": "後期型53cm艦首魚雷(8門)",
+      "api_type": [
+        2,
+        3,
+        32,
+        5,
+        0
+      ],
+      "api_raig": 19,
+      "api_houm": 3,
+      "api_houk": 1,
+      "api_leng": 1
+    },
+    "384": {
+      "api_id": 384,
+      "api_name": "後期型潜水艦搭載電探&逆探",
+      "api_type": [
+        24,
+        42,
+        51,
+        42,
+        0
+      ],
+      "api_houg": 2,
+      "api_raig": 4,
+      "api_souk": 1,
+      "api_houm": 4,
+      "api_houk": 13,
+      "api_saku": 7
+    },
+    "385": {
+      "api_id": 385,
+      "api_name": "16inch三連装砲 Mk.6 mod.2",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 23,
+      "api_tyku": 2,
+      "api_souk": 2,
+      "api_houm": 3,
+      "api_leng": 3
+    },
+    "386": {
+      "api_id": 386,
+      "api_name": "6inch三連装速射砲 Mk.16",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 7,
+      "api_tyku": 2,
+      "api_souk": 1,
+      "api_houm": 2,
+      "api_leng": 2
+    },
+    "387": {
+      "api_id": 387,
+      "api_name": "6inch三連装速射砲 Mk.16 mod.2",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 8,
+      "api_tyku": 3,
+      "api_souk": 1,
+      "api_houm": 4,
+      "api_houk": 1,
+      "api_leng": 2
+    },
+    "388": {
+      "api_id": 388,
+      "api_name": "銀河(江草隊)",
+      "api_type": [
+        21,
+        38,
+        47,
+        37,
+        4
+      ],
+      "api_raig": 15,
+      "api_tyku": 3,
+      "api_tais": 4,
+      "api_baku": 15,
+      "api_houm": 3,
+      "api_saku": 4
+    },
+    "389": {
+      "api_id": 389,
+      "api_name": "TBM-3W+3S",
+      "api_type": [
+        3,
+        5,
+        8,
+        46,
+        39
+      ],
+      "api_houg": 3,
+      "api_raig": 10,
+      "api_tais": 13,
+      "api_baku": 7,
+      "api_houm": 3,
+      "api_saku": 10
+    },
+    "390": {
+      "api_id": 390,
+      "api_name": "16inch三連装砲 Mk.6+GFCS",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 23,
+      "api_tyku": 3,
+      "api_souk": 2,
+      "api_houm": 6,
+      "api_houk": 1,
+      "api_leng": 3
+    },
+    "391": {
+      "api_id": 391,
+      "api_name": "九九式艦爆二二型",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        40
+      ],
+      "api_tais": 3,
+      "api_baku": 6,
+      "api_houm": 1,
+      "api_saku": 2
+    },
+    "392": {
+      "api_id": 392,
+      "api_name": "九九式艦爆二二型(熟練)",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        40
+      ],
+      "api_tyku": 1,
+      "api_tais": 4,
+      "api_baku": 8,
+      "api_houm": 3,
+      "api_saku": 3
+    },
+    "393": {
+      "api_id": 393,
+      "api_name": "120mm/50 連装砲 mod.1936",
+      "api_type": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "api_houg": 3,
+      "api_tyku": 3,
+      "api_houm": 2,
+      "api_leng": 1
+    },
+    "394": {
+      "api_id": 394,
+      "api_name": "120mm/50 連装砲改 A.mod.1937",
+      "api_type": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "api_houg": 3,
+      "api_tyku": 4,
+      "api_houm": 3,
+      "api_leng": 1
+    },
+    "395": {
+      "api_id": 395,
+      "api_name": "深山",
+      "api_type": [
+        26,
+        46,
+        53,
+        49,
+        41
+      ],
+      "api_raig": 16,
+      "api_tyku": 1,
+      "api_baku": 17
+    },
+    "396": {
+      "api_id": 396,
+      "api_name": "深山改",
+      "api_type": [
+        26,
+        46,
+        53,
+        49,
+        41
+      ],
+      "api_raig": 17,
+      "api_tyku": 2,
+      "api_baku": 19
+    },
+    "397": {
+      "api_id": 397,
+      "api_name": "現地改装12.7cm連装高角砲",
+      "api_type": [
+        1,
+        1,
+        1,
+        16,
+        0
+      ],
+      "api_houg": 3,
+      "api_tyku": 6,
+      "api_souk": 1,
+      "api_houm": 2,
+      "api_leng": 1
+    },
+    "398": {
+      "api_id": 398,
+      "api_name": "現地改装10cm連装高角砲",
+      "api_type": [
+        1,
+        1,
+        1,
+        16,
+        0
+      ],
+      "api_houg": 2,
+      "api_tyku": 8,
+      "api_houm": 1,
+      "api_houk": 2,
+      "api_leng": 1
+    },
+    "399": {
+      "api_id": 399,
+      "api_name": "6inch Mk.XXIII三連装砲",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 7,
+      "api_tyku": 2,
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_houk": 1,
+      "api_leng": 2
+    },
+    "400": {
+      "api_id": 400,
+      "api_name": "533mm 三連装魚雷(53-39型)",
+      "api_type": [
+        2,
+        3,
+        5,
+        5,
+        0
+      ],
+      "api_houg": 1,
+      "api_raig": 6,
+      "api_houm": 1,
+      "api_houk": 2,
+      "api_leng": 1
+    },
+    "401": {
+      "api_id": 401,
+      "api_name": "Do 17 Z-2",
+      "api_type": [
+        21,
+        38,
+        47,
+        37,
+        42
+      ],
+      "api_tyku": 2,
+      "api_tais": 5,
+      "api_baku": 11,
+      "api_saku": 2
+    },
+    "402": {
+      "api_id": 402,
+      "api_name": "寒冷地装備&甲板要員",
+      "api_type": [
+        13,
+        23,
+        35,
+        29,
+        0
+      ]
+    },
+    "403": {
+      "api_id": 403,
+      "api_name": "四式重爆 飛龍",
+      "api_type": [
+        21,
+        38,
+        47,
+        37,
+        4
+      ],
+      "api_raig": 14,
+      "api_tyku": 5,
+      "api_tais": 4,
+      "api_baku": 15,
+      "api_houm": 1,
+      "api_saku": 4
+    },
+    "404": {
+      "api_id": 404,
+      "api_name": "四式重爆 飛龍(熟練)",
+      "api_type": [
+        21,
+        38,
+        47,
+        37,
+        4
+      ],
+      "api_raig": 14,
+      "api_tyku": 5,
+      "api_tais": 5,
+      "api_baku": 16,
+      "api_houm": 2,
+      "api_saku": 5
+    },
+    "405": {
+      "api_id": 405,
+      "api_name": "Do 217 E-5+Hs293初期型",
+      "api_type": [
+        21,
+        38,
+        47,
+        37,
+        42
+      ],
+      "api_raig": 13,
+      "api_tyku": 4,
+      "api_baku": 22,
+      "api_houm": 2,
+      "api_saku": 3
+    },
+    "406": {
+      "api_id": 406,
+      "api_name": "Do 217 K-2+Fritz-X",
+      "api_type": [
+        21,
+        38,
+        47,
+        37,
+        42
+      ],
+      "api_raig": 16,
+      "api_tyku": 4,
+      "api_baku": 24,
+      "api_houm": 2,
+      "api_saku": 3
+    },
+    "407": {
+      "api_id": 407,
+      "api_name": "15.2cm連装砲改二",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 6,
+      "api_tyku": 4,
+      "api_souk": 1,
+      "api_houm": 4,
+      "api_leng": 2
+    },
+    "408": {
+      "api_id": 408,
+      "api_name": "装甲艇(AB艇)",
+      "api_type": [
+        8,
+        47,
+        24,
+        20,
+        0
+      ],
+      "api_houg": 1,
+      "api_souk": 1,
+      "api_saku": 1
+    },
+    "409": {
+      "api_id": 409,
+      "api_name": "武装大発",
+      "api_type": [
+        8,
+        47,
+        24,
+        20,
+        0
+      ],
+      "api_houg": 1,
+      "api_tyku": 1,
+      "api_houm": 1
+    },
+    "410": {
+      "api_id": 410,
+      "api_name": "21号対空電探改二",
+      "api_type": [
+        5,
+        8,
+        13,
+        11,
+        0
+      ],
+      "api_tyku": 7,
+      "api_houm": 4,
+      "api_houk": 4,
+      "api_saku": 7
+    },
+    "411": {
+      "api_id": 411,
+      "api_name": "42号対空電探改二",
+      "api_type": [
+        5,
+        8,
+        13,
+        11,
+        0
+      ],
+      "api_tyku": 7,
+      "api_houm": 8,
+      "api_houk": -1,
+      "api_saku": 6
+    },
+    "412": {
+      "api_id": 412,
+      "api_name": "水雷戦隊 熟練見張員",
+      "api_type": [
+        16,
+        27,
+        39,
+        32,
+        0
+      ],
+      "api_raig": 3,
+      "api_tyku": 1,
+      "api_houm": 2,
+      "api_houk": 3,
+      "api_saku": 2,
+      "api_leng": 2
+    },
+    "413": {
+      "api_id": 413,
+      "api_name": "精鋭水雷戦隊 司令部",
+      "api_type": [
+        12,
+        22,
+        34,
+        28,
+        0
+      ],
+      "api_raig": 3,
+      "api_houm": 2,
+      "api_saku": 1
+    },
+    "414": {
+      "api_id": 414,
+      "api_name": "SOC Seagull",
+      "api_type": [
+        5,
+        7,
+        10,
+        10,
+        43
+      ],
+      "api_tais": 1,
+      "api_baku": 1,
+      "api_houm": 2,
+      "api_houk": 1,
+      "api_saku": 4
+    },
+    "415": {
+      "api_id": 415,
+      "api_name": "SO3C Seamew改",
+      "api_type": [
+        5,
+        7,
+        10,
+        10,
+        43
+      ],
+      "api_tyku": 1,
+      "api_tais": 2,
+      "api_houm": 3,
+      "api_saku": 7
+    },
+    "416": {
+      "api_id": 416,
+      "api_name": "零式艦戦21型(台南空)",
+      "api_type": [
+        22,
+        39,
+        48,
+        38,
+        11
+      ],
+      "api_tyku": 11,
+      "api_houm": 1,
+      "api_houk": 3,
+      "api_saku": 1
+    },
+    "417": {
+      "api_id": 417,
+      "api_name": "零式艦戦32型(台南空)",
+      "api_type": [
+        22,
+        39,
+        48,
+        38,
+        12
+      ],
+      "api_tyku": 12,
+      "api_houm": 1,
+      "api_houk": 4,
+      "api_saku": 1
+    },
+    "418": {
+      "api_id": 418,
+      "api_name": "零式艦戦22型(251空)",
+      "api_type": [
+        22,
+        39,
+        48,
+        38,
+        12
+      ],
+      "api_tyku": 12,
+      "api_houm": 1,
+      "api_houk": 3,
+      "api_saku": 1
+    },
+    "419": {
+      "api_id": 419,
+      "api_name": "SBD-5",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        21
+      ],
+      "api_houg": 1,
+      "api_tyku": 2,
+      "api_tais": 4,
+      "api_baku": 7,
+      "api_houm": 2,
+      "api_houk": 3,
+      "api_saku": 3
+    },
+    "420": {
+      "api_id": 420,
+      "api_name": "SB2C-3",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        21
+      ],
+      "api_houg": 1,
+      "api_tyku": 2,
+      "api_tais": 5,
+      "api_baku": 11,
+      "api_houm": 1,
+      "api_houk": 1,
+      "api_saku": 3
+    },
+    "421": {
+      "api_id": 421,
+      "api_name": "SB2C-5",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        21
+      ],
+      "api_houg": 2,
+      "api_tyku": 2,
+      "api_tais": 6,
+      "api_baku": 12,
+      "api_houm": 2,
+      "api_houk": 2,
+      "api_saku": 4
+    },
+    "422": {
+      "api_id": 422,
+      "api_name": "FR-1 Fireball",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        21
+      ],
+      "api_houg": 2,
+      "api_tyku": 11,
+      "api_houm": 1,
+      "api_houk": 3
+    },
+    "423": {
+      "api_id": 423,
+      "api_name": "Fulmar(戦闘偵察/熟練)",
+      "api_type": [
+        5,
+        7,
+        9,
+        9,
+        14
+      ],
+      "api_houg": 2,
+      "api_tyku": 4,
+      "api_tais": 3,
+      "api_houm": 3,
+      "api_houk": 3,
+      "api_saku": 4
+    },
+    "424": {
+      "api_id": 424,
+      "api_name": "Barracuda Mk.II",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        44
+      ],
+      "api_raig": 7,
+      "api_tais": 5,
+      "api_houm": 1,
+      "api_saku": 2
+    },
+    "425": {
+      "api_id": 425,
+      "api_name": "Barracuda Mk.III",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        44
+      ],
+      "api_raig": 6,
+      "api_tais": 9,
+      "api_houm": 1,
+      "api_saku": 3
+    },
+    "426": {
+      "api_id": 426,
+      "api_name": "305mm/46 連装砲",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 13,
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_houk": 2,
+      "api_leng": 3
+    },
+    "427": {
+      "api_id": 427,
+      "api_name": "305mm/46 三連装砲",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 14,
+      "api_souk": 1,
+      "api_houm": 2,
+      "api_houk": 1,
+      "api_leng": 3
+    },
+    "428": {
+      "api_id": 428,
+      "api_name": "320mm/44 連装砲",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 15,
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_houk": 2,
+      "api_leng": 3
+    },
+    "429": {
+      "api_id": 429,
+      "api_name": "320mm/44 三連装砲",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 16,
+      "api_souk": 1,
+      "api_houm": 2,
+      "api_houk": 1,
+      "api_leng": 3
+    },
+    "430": {
+      "api_id": 430,
+      "api_name": "65mm/64 単装速射砲改",
+      "api_type": [
+        1,
+        2,
+        4,
+        16,
+        0
+      ],
+      "api_houg": 1,
+      "api_tyku": 9,
+      "api_houk": 1,
+      "api_leng": 1
+    },
+    "431": {
+      "api_id": 431,
+      "api_name": "SM.79",
+      "api_type": [
+        21,
+        38,
+        47,
+        37,
+        45
+      ],
+      "api_raig": 9,
+      "api_tyku": 2,
+      "api_tais": 3,
+      "api_baku": 13,
+      "api_saku": 2
+    },
+    "432": {
+      "api_id": 432,
+      "api_name": "SM.79 bis",
+      "api_type": [
+        21,
+        38,
+        47,
+        37,
+        45
+      ],
+      "api_raig": 12,
+      "api_tyku": 3,
+      "api_tais": 4,
+      "api_baku": 14,
+      "api_saku": 3
+    },
+    "433": {
+      "api_id": 433,
+      "api_name": "SM.79 bis(熟練)",
+      "api_type": [
+        21,
+        38,
+        47,
+        37,
+        45
+      ],
+      "api_raig": 13,
+      "api_tyku": 3,
+      "api_tais": 4,
+      "api_baku": 14,
+      "api_houm": 2,
+      "api_saku": 3
+    },
+    "434": {
+      "api_id": 434,
+      "api_name": "Corsair Mk.II",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        46
+      ],
+      "api_houg": 1,
+      "api_tyku": 10,
+      "api_houk": 1,
+      "api_saku": 1
+    },
+    "435": {
+      "api_id": 435,
+      "api_name": "Corsair Mk.II(Ace)",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        46
+      ],
+      "api_houg": 2,
+      "api_tyku": 11,
+      "api_houm": 2,
+      "api_houk": 2,
+      "api_saku": 2
+    },
+    "436": {
+      "api_id": 436,
+      "api_name": "大発動艇(II号戦車/北アフリカ仕様)",
+      "api_type": [
+        8,
+        14,
+        24,
+        20,
+        0
+      ],
+      "api_houg": 1,
+      "api_houm": 1
+    },
+    "437": {
+      "api_id": 437,
+      "api_name": "試製 陣風",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        34
+      ],
+      "api_tyku": 13,
+      "api_houm": 1,
+      "api_houk": 1
+    },
+    "438": {
+      "api_id": 438,
+      "api_name": "三式水中探信儀改",
+      "api_type": [
+        7,
+        10,
+        14,
+        18,
+        0
+      ],
+      "api_tais": 11,
+      "api_souk": 1,
+      "api_houm": 2,
+      "api_houk": 1
+    },
+    "439": {
+      "api_id": 439,
+      "api_name": "Hedgehog(初期型)",
+      "api_type": [
+        7,
+        32,
+        15,
+        17,
+        0
+      ],
+      "api_tais": 18,
+      "api_souk": -1,
+      "api_houm": 3
+    },
+    "440": {
+      "api_id": 440,
+      "api_name": "21inch艦首魚雷発射管6門(初期型)",
+      "api_type": [
+        2,
+        3,
+        32,
+        5,
+        0
+      ],
+      "api_raig": 10,
+      "api_houk": 2,
+      "api_leng": 1
+    },
+    "441": {
+      "api_id": 441,
+      "api_name": "21inch艦首魚雷発射管6門(後期型)",
+      "api_type": [
+        2,
+        3,
+        32,
+        5,
+        0
+      ],
+      "api_raig": 14,
+      "api_houm": 3,
+      "api_houk": 3,
+      "api_leng": 1
+    },
+    "442": {
+      "api_id": 442,
+      "api_name": "潜水艦後部魚雷発射管4門(初期型)",
+      "api_type": [
+        2,
+        3,
+        32,
+        5,
+        0
+      ],
+      "api_raig": 6,
+      "api_houm": 1,
+      "api_houk": 1,
+      "api_leng": 1
+    },
+    "443": {
+      "api_id": 443,
+      "api_name": "潜水艦後部魚雷発射管4門(後期型)",
+      "api_type": [
+        2,
+        3,
+        32,
+        5,
+        0
+      ],
+      "api_raig": 9,
+      "api_houm": 2,
+      "api_houk": 2,
+      "api_leng": 1
+    },
+    "444": {
+      "api_id": 444,
+      "api_name": "四式重爆 飛龍+イ号一型甲 誘導弾",
+      "api_type": [
+        21,
+        38,
+        47,
+        37,
+        4
+      ],
+      "api_raig": 15,
+      "api_tyku": 5,
+      "api_tais": 3,
+      "api_baku": 20,
+      "api_houm": 1,
+      "api_saku": 4
+    },
+    "445": {
+      "api_id": 445,
+      "api_name": "二式複戦 屠龍",
+      "api_type": [
+        22,
+        39,
+        48,
+        44,
+        47
+      ],
+      "api_tyku": 3,
+      "api_souk": 1,
+      "api_houm": 4,
+      "api_houk": 1
+    },
+    "446": {
+      "api_id": 446,
+      "api_name": "二式複戦 屠龍 丙型",
+      "api_type": [
+        22,
+        39,
+        48,
+        44,
+        47
+      ],
+      "api_tyku": 3,
+      "api_souk": 2,
+      "api_houm": 6,
+      "api_houk": 2
+    },
+    "447": {
+      "api_id": 447,
+      "api_name": "零式艦戦64型(複座KMX搭載機)",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        12
+      ],
+      "api_tyku": 4,
+      "api_tais": 8,
+      "api_baku": 3,
+      "api_saku": 3
+    },
+    "449": {
+      "api_id": 449,
+      "api_name": "特大発動艇+一式砲戦車",
+      "api_type": [
+        8,
+        14,
+        24,
+        20,
+        0
+      ],
+      "api_houg": 2
+    },
+    "450": {
+      "api_id": 450,
+      "api_name": "13号対空電探改(後期型)",
+      "api_type": [
+        5,
+        8,
+        12,
+        11,
+        0
+      ],
+      "api_tyku": 6,
+      "api_houm": 2,
+      "api_houk": 3,
+      "api_saku": 5
+    },
+    "451": {
+      "api_id": 451,
+      "api_name": "三式指揮連絡機改",
+      "api_type": [
+        3,
+        16,
+        26,
+        22,
+        54
+      ],
+      "api_houg": 1,
+      "api_tais": 9,
+      "api_houm": 2,
+      "api_saku": 2
+    },
+    "452": {
+      "api_id": 452,
+      "api_name": "キ96",
+      "api_type": [
+        22,
+        39,
+        48,
+        44,
+        47
+      ],
+      "api_tyku": 5,
+      "api_souk": 2,
+      "api_houm": 5,
+      "api_houk": 4
+    },
+    "453": {
+      "api_id": 453,
+      "api_name": "キ102乙",
+      "api_type": [
+        22,
+        38,
+        47,
+        48,
+        47
+      ],
+      "api_houg": 4,
+      "api_raig": 11,
+      "api_tyku": 4,
+      "api_tais": 4,
+      "api_baku": 19,
+      "api_houm": 4
+    },
+    "454": {
+      "api_id": 454,
+      "api_name": "キ102乙改+イ号一型乙 誘導弾",
+      "api_type": [
+        22,
+        38,
+        47,
+        48,
+        47
+      ],
+      "api_houg": 4,
+      "api_raig": 14,
+      "api_tyku": 3,
+      "api_tais": 4,
+      "api_baku": 20,
+      "api_houm": 3
+    },
+    "455": {
+      "api_id": 455,
+      "api_name": "試製 長12.7cm連装砲A型改四",
+      "api_type": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "api_houg": 4,
+      "api_tyku": 3,
+      "api_souk": 1,
+      "api_houm": 2,
+      "api_leng": 1
+    },
+    "456": {
+      "api_id": 456,
+      "api_name": "SG レーダー(後期型)",
+      "api_type": [
+        5,
+        8,
+        12,
+        11,
+        0
+      ],
+      "api_houg": 2,
+      "api_tyku": 3,
+      "api_tais": 4,
+      "api_houm": 10,
+      "api_houk": 6,
+      "api_saku": 9,
+      "api_leng": 2
+    },
+    "457": {
+      "api_id": 457,
+      "api_name": "後期型艦首魚雷(4門)",
+      "api_type": [
+        2,
+        3,
+        32,
+        5,
+        0
+      ],
+      "api_raig": 12,
+      "api_souk": 1,
+      "api_houm": 3,
+      "api_houk": 3,
+      "api_leng": 1
+    },
+    "458": {
+      "api_id": 458,
+      "api_name": "後期型電探&逆探+シュノーケル装備",
+      "api_type": [
+        24,
+        42,
+        51,
+        42,
+        0
+      ],
+      "api_raig": 4,
+      "api_souk": 2,
+      "api_houm": 4,
+      "api_houk": 15,
+      "api_saku": 6
+    },
+    "459": {
+      "api_id": 459,
+      "api_name": "B-25",
+      "api_type": [
+        21,
+        38,
+        47,
+        37,
+        48
+      ],
+      "api_houg": 3,
+      "api_raig": 8,
+      "api_tyku": 4,
+      "api_baku": 16,
+      "api_saku": 4
+    },
+    "460": {
+      "api_id": 460,
+      "api_name": "15m二重測距儀改+21号電探改二+熟練射撃指揮所",
+      "api_type": [
+        5,
+        8,
+        13,
+        11,
+        0
+      ],
+      "api_houg": 4,
+      "api_tyku": 8,
+      "api_souk": 1,
+      "api_houm": 10,
+      "api_houk": 2,
+      "api_saku": 8
+    },
+    "461": {
+      "api_id": 461,
+      "api_name": "熟練聴音員+後期型艦首魚雷(4門)",
+      "api_type": [
+        2,
+        3,
+        32,
+        5,
+        0
+      ],
+      "api_raig": 13,
+      "api_souk": 1,
+      "api_houm": 5,
+      "api_houk": 5,
+      "api_leng": 1
+    },
+    "463": {
+      "api_id": 463,
+      "api_name": "15.5cm三連装副砲改二",
+      "api_type": [
+        1,
+        2,
+        4,
+        4,
+        0
+      ],
+      "api_houg": 9,
+      "api_tyku": 5,
+      "api_souk": 1,
+      "api_houm": 5,
+      "api_houk": 1,
+      "api_leng": 2
+    },
+    "464": {
+      "api_id": 464,
+      "api_name": "10cm連装高角砲群 集中配備",
+      "api_type": [
+        1,
+        2,
+        4,
+        16,
+        0
+      ],
+      "api_houg": 3,
+      "api_tyku": 12,
+      "api_souk": 2,
+      "api_houm": 2,
+      "api_houk": 2,
+      "api_leng": 1
+    },
+    "465": {
+      "api_id": 465,
+      "api_name": "試製51cm三連装砲",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 36,
+      "api_tyku": 5,
+      "api_souk": 2,
+      "api_houm": -2,
+      "api_houk": -10,
+      "api_leng": 4
+    },
+    "466": {
+      "api_id": 466,
+      "api_name": "流星改(熟練)",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        33
+      ],
+      "api_raig": 13,
+      "api_tyku": 3,
+      "api_tais": 6,
+      "api_houm": 1,
+      "api_saku": 5
+    },
+    "467": {
+      "api_id": 467,
+      "api_name": "5inch連装砲(副砲配置) 集中配備",
+      "api_type": [
+        1,
+        2,
+        4,
+        16,
+        0
+      ],
+      "api_houg": 5,
+      "api_tyku": 11,
+      "api_souk": 1,
+      "api_houm": 4,
+      "api_houk": 3,
+      "api_leng": 1
+    },
+    "468": {
+      "api_id": 468,
+      "api_name": "38cm四連装砲改 deux",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 24,
+      "api_tyku": 5,
+      "api_souk": 1,
+      "api_houm": 4,
+      "api_leng": 2
+    },
+    "469": {
+      "api_id": 469,
+      "api_name": "零式水上偵察機11型乙改(夜偵)",
+      "api_type": [
+        5,
+        7,
+        10,
+        50,
+        2
+      ],
+      "api_houg": 1,
+      "api_tyku": 1,
+      "api_tais": 6,
+      "api_houm": 2,
+      "api_saku": 5
+    },
+    "470": {
+      "api_id": 470,
+      "api_name": "12.7cm連装砲C型改三",
+      "api_type": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "api_houg": 3,
+      "api_tyku": 2,
+      "api_tais": 3,
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_houk": 1,
+      "api_leng": 1
+    },
+    "471": {
+      "api_id": 471,
+      "api_name": "Loire 130M",
+      "api_type": [
+        5,
+        7,
+        10,
+        50,
+        49
+      ],
+      "api_tais": 3,
+      "api_houm": 2,
+      "api_saku": 3
+    },
+    "472": {
+      "api_id": 472,
+      "api_name": "Mk.32 対潜魚雷(Mk.2落射機)",
+      "api_type": [
+        7,
+        32,
+        15,
+        17,
+        0
+      ],
+      "api_raig": 1,
+      "api_tais": 19,
+      "api_houm": 1
+    },
+    "473": {
+      "api_id": 473,
+      "api_name": "F4U-2 Night Corsair",
+      "api_type": [
+        3,
+        5,
+        6,
+        45,
+        50
+      ],
+      "api_houg": 1,
+      "api_tyku": 9,
+      "api_tais": 5,
+      "api_houm": 1,
+      "api_houk": 2,
+      "api_saku": 2
+    },
+    "474": {
+      "api_id": 474,
+      "api_name": "F4U-4",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        50
+      ],
+      "api_houg": 2,
+      "api_tyku": 10,
+      "api_tais": 3,
+      "api_baku": 6,
+      "api_houk": 1,
+      "api_saku": 2
+    },
+    "475": {
+      "api_id": 475,
+      "api_name": "AU-1",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        50
+      ],
+      "api_houg": 3,
+      "api_raig": 6,
+      "api_tyku": 9,
+      "api_tais": 5,
+      "api_baku": 12,
+      "api_houk": 1,
+      "api_saku": 2
+    },
+    "476": {
+      "api_id": 476,
+      "api_name": "F4U-7",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        50
+      ],
+      "api_houg": 3,
+      "api_raig": 8,
+      "api_tyku": 10,
+      "api_tais": 4,
+      "api_baku": 11,
+      "api_houk": 2,
+      "api_saku": 2
+    },
+    "477": {
+      "api_id": 477,
+      "api_name": "熟練甲板要員",
+      "api_type": [
+        13,
+        23,
+        35,
+        29,
+        0
+      ],
+      "api_houg": 2,
+      "api_tyku": 1,
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_houk": 1,
+      "api_saku": 1
+    },
+    "478": {
+      "api_id": 478,
+      "api_name": "熟練甲板要員+航空整備員",
+      "api_type": [
+        13,
+        23,
+        35,
+        29,
+        0
+      ],
+      "api_houg": 7,
+      "api_raig": 1,
+      "api_tyku": 1,
+      "api_tais": 1,
+      "api_baku": 1,
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_houk": 1,
+      "api_saku": 1,
+      "api_leng": 4
+    },
+    "479": {
+      "api_id": 479,
+      "api_name": "Mosquito FB Mk.VI",
+      "api_type": [
+        21,
+        38,
+        47,
+        37,
+        51
+      ],
+      "api_raig": 5,
+      "api_tyku": 5,
+      "api_tais": 4,
+      "api_baku": 18,
+      "api_houm": 1,
+      "api_saku": 5
+    },
+    "480": {
+      "api_id": 480,
+      "api_name": "Mosquito PR Mk.IV",
+      "api_type": [
+        25,
+        7,
+        49,
+        9,
+        51
+      ],
+      "api_souk": 2,
+      "api_houm": 2,
+      "api_saku": 9
+    },
+    "481": {
+      "api_id": 481,
+      "api_name": "Mosquito TR Mk.33",
+      "api_type": [
+        3,
+        5,
+        8,
+        8,
+        51
+      ],
+      "api_raig": 8,
+      "api_tyku": 5,
+      "api_tais": 6,
+      "api_houm": 1,
+      "api_saku": 6
+    },
+    "482": {
+      "api_id": 482,
+      "api_name": "特大発動艇+Ⅲ号戦車(北アフリカ仕様)",
+      "api_type": [
+        8,
+        14,
+        24,
+        20,
+        0
+      ],
+      "api_houg": 1,
+      "api_tyku": 1
+    },
+    "483": {
+      "api_id": 483,
+      "api_name": "三式弾改二",
+      "api_type": [
+        4,
+        28,
+        18,
+        12,
+        0
+      ],
+      "api_houg": 5,
+      "api_tyku": 7,
+      "api_houm": 1,
+      "api_houk": 1
+    },
+    "484": {
+      "api_id": 484,
+      "api_name": "四式重爆 飛龍(熟練)+イ号一型甲 誘導弾",
+      "api_type": [
+        21,
+        38,
+        47,
+        37,
+        4
+      ],
+      "api_raig": 17,
+      "api_tyku": 5,
+      "api_tais": 4,
+      "api_baku": 21,
+      "api_houm": 3,
+      "api_saku": 5
+    },
+    "485": {
+      "api_id": 485,
+      "api_name": "強風改二",
+      "api_type": [
+        5,
+        36,
+        45,
+        43,
+        26
+      ],
+      "api_tyku": 6,
+      "api_houm": 1,
+      "api_houk": 4,
+      "api_saku": 2
+    },
+    "486": {
+      "api_id": 486,
+      "api_name": "零式艦戦64型(制空戦闘機仕様)",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        12
+      ],
+      "api_houg": 1,
+      "api_tyku": 9,
+      "api_houm": 1,
+      "api_houk": 3,
+      "api_saku": 1
+    },
+    "487": {
+      "api_id": 487,
+      "api_name": "零式艦戦64型(熟練爆戦)",
+      "api_type": [
+        3,
+        5,
+        7,
+        7,
+        12
+      ],
+      "api_houg": 1,
+      "api_tyku": 7,
+      "api_tais": 3,
+      "api_baku": 6,
+      "api_houm": 2,
+      "api_saku": 2
+    },
+    "488": {
+      "api_id": 488,
+      "api_name": "二式爆雷改二",
+      "api_type": [
+        7,
+        32,
+        15,
+        17,
+        0
+      ],
+      "api_tais": 8,
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_houk": 1
+    },
+    "489": {
+      "api_id": 489,
+      "api_name": "一式戦 隼II型改(20戦隊)",
+      "api_type": [
+        3,
+        16,
+        26,
+        22,
+        52
+      ],
+      "api_houg": 2,
+      "api_tyku": 6,
+      "api_tais": 8,
+      "api_baku": 4,
+      "api_houk": 3
+    },
+    "490": {
+      "api_id": 490,
+      "api_name": "試製 夜間瑞雲(攻撃装備)",
+      "api_type": [
+        5,
+        43,
+        11,
+        51,
+        32
+      ],
+      "api_houg": 3,
+      "api_tyku": 4,
+      "api_tais": 6,
+      "api_baku": 10,
+      "api_houm": 2,
+      "api_saku": 7
+    },
+    "491": {
+      "api_id": 491,
+      "api_name": "一式戦 隼III型改(熟練/20戦隊)",
+      "api_type": [
+        3,
+        16,
+        26,
+        22,
+        52
+      ],
+      "api_houg": 2,
+      "api_tyku": 7,
+      "api_tais": 8,
+      "api_baku": 5,
+      "api_houm": 1,
+      "api_houk": 3
+    },
+    "492": {
+      "api_id": 492,
+      "api_name": "零戦52型丙(八幡部隊)",
+      "api_type": [
+        3,
+        5,
+        6,
+        6,
+        12
+      ],
+      "api_houg": 1,
+      "api_tyku": 10,
+      "api_houm": 1,
+      "api_houk": 1
+    },
+    "493": {
+      "api_id": 493,
+      "api_name": "一式陸攻(八幡部隊)",
+      "api_type": [
+        21,
+        38,
+        47,
+        37,
+        4
+      ],
+      "api_raig": 11,
+      "api_tyku": 3,
+      "api_tais": 2,
+      "api_baku": 12,
+      "api_houm": 1,
+      "api_saku": 4
+    },
+    "494": {
+      "api_id": 494,
+      "api_name": "特大発動艇+チハ",
+      "api_type": [
+        8,
+        14,
+        24,
+        20,
+        0
+      ]
+    },
+    "495": {
+      "api_id": 495,
+      "api_name": "特大発動艇+チハ改",
+      "api_type": [
+        8,
+        14,
+        24,
+        20,
+        0
+      ],
+      "api_houg": 1
+    },
+    "496": {
+      "api_id": 496,
+      "api_name": "陸軍歩兵部隊",
+      "api_type": [
+        27,
+        48,
+        52,
+        52,
+        0
+      ]
+    },
+    "497": {
+      "api_id": 497,
+      "api_name": "九七式中戦車(チハ)",
+      "api_type": [
+        27,
+        48,
+        52,
+        52,
+        0
+      ]
+    },
+    "498": {
+      "api_id": 498,
+      "api_name": "九七式中戦車 新砲塔(チハ改)",
+      "api_type": [
+        27,
+        48,
+        52,
+        52,
+        0
+      ]
+    },
+    "499": {
+      "api_id": 499,
+      "api_name": "陸軍歩兵部隊+チハ改",
+      "api_type": [
+        27,
+        48,
+        52,
+        52,
+        0
+      ]
+    },
+    "500": {
+      "api_id": 500,
+      "api_name": "発煙装置(煙幕)",
+      "api_type": [
+        28,
+        49,
+        54,
+        54,
+        0
+      ],
+      "api_houk": 1
+    },
+    "501": {
+      "api_id": 501,
+      "api_name": "発煙装置改(煙幕)",
+      "api_type": [
+        28,
+        49,
+        54,
+        54,
+        0
+      ],
+      "api_houk": 3
+    },
+    "502": {
+      "api_id": 502,
+      "api_name": "35.6cm連装砲改三(ダズル迷彩仕様)",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 20,
+      "api_tyku": 6,
+      "api_souk": 2,
+      "api_houm": 4,
+      "api_houk": 3,
+      "api_leng": 3
+    },
+    "503": {
+      "api_id": 503,
+      "api_name": "35.6cm連装砲改四",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 22,
+      "api_tyku": 5,
+      "api_souk": 2,
+      "api_houm": 4,
+      "api_houk": 1,
+      "api_leng": 3
+    },
+    "504": {
+      "api_id": 504,
+      "api_name": "銀河(熟練)",
+      "api_type": [
+        21,
+        38,
+        47,
+        37,
+        4
+      ],
+      "api_raig": 14,
+      "api_tyku": 3,
+      "api_tais": 3,
+      "api_baku": 15,
+      "api_houm": 2,
+      "api_saku": 3
+    },
+    "505": {
+      "api_id": 505,
+      "api_name": "25mm対空機銃増備",
+      "api_type": [
+        4,
+        6,
+        21,
+        15,
+        0
+      ],
+      "api_tyku": 7,
+      "api_houk": 2
+    },
+    "506": {
+      "api_id": 506,
+      "api_name": "電探装備マスト(13号改+22号電探改四)",
+      "api_type": [
+        5,
+        8,
+        12,
+        11,
+        0
+      ],
+      "api_tyku": 4,
+      "api_tais": 2,
+      "api_houm": 6,
+      "api_houk": 2,
+      "api_saku": 5
+    },
+    "507": {
+      "api_id": 507,
+      "api_name": "14inch/45 連装砲",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 16,
+      "api_souk": 1,
+      "api_houk": 1,
+      "api_leng": 3
+    },
+    "508": {
+      "api_id": 508,
+      "api_name": "14inch/45 三連装砲",
+      "api_type": [
+        1,
+        1,
+        3,
+        3,
+        0
+      ],
+      "api_houg": 19,
+      "api_souk": 1,
+      "api_leng": 3
+    },
+    "509": {
+      "api_id": 509,
+      "api_name": "12cm単装高角砲E型改",
+      "api_type": [
+        1,
+        1,
+        1,
+        16,
+        0
+      ],
+      "api_houg": 1,
+      "api_tyku": 4,
+      "api_tais": 2,
+      "api_souk": 1,
+      "api_houm": 1,
+      "api_houk": 3,
+      "api_leng": 1
+    },
+    "510": {
+      "api_id": 510,
+      "api_name": "Walrus",
+      "api_type": [
+        5,
+        7,
+        10,
+        50,
+        49
+      ],
+      "api_tais": 4,
+      "api_houm": 1,
+      "api_saku": 4
+    },
+    "511": {
+      "api_id": 511,
+      "api_name": "21inch艦首魚雷発射管4門(初期型)",
+      "api_type": [
+        2,
+        3,
+        32,
+        5,
+        0
+      ],
+      "api_raig": 8,
+      "api_houk": 4,
+      "api_leng": 1
+    },
+    "512": {
+      "api_id": 512,
+      "api_name": "21inch艦首魚雷発射管4門(後期型)",
+      "api_type": [
+        2,
+        3,
+        32,
+        5,
+        0
+      ],
+      "api_raig": 12,
+      "api_houm": 3,
+      "api_houk": 5,
+      "api_leng": 1
+    },
+    "513": {
+      "api_id": 513,
+      "api_name": "阻塞気球",
+      "api_type": [
+        29,
+        50,
+        54,
+        55,
+        0
+      ],
+      "api_houk": 1
+    },
+    "514": {
+      "api_id": 514,
+      "api_name": "特大発動艇+Ⅲ号戦車J型",
+      "api_type": [
+        8,
+        14,
+        24,
+        20,
+        0
+      ],
+      "api_houg": 2,
+      "api_tyku": 1,
+      "api_houm": 1
+    },
+    "515": {
+      "api_id": 515,
+      "api_name": "Sea Otter",
+      "api_type": [
+        5,
+        7,
+        10,
+        50,
+        49
+      ],
+      "api_tais": 6,
+      "api_houm": 2,
+      "api_saku": 5
+    },
+    "516": {
+      "api_id": 516,
+      "api_name": "Me 262 A-1a/R1",
+      "api_type": [
+        22,
+        39,
+        48,
+        56,
+        55
+      ],
+      "api_tyku": 15,
+      "api_baku": 3,
+      "api_houm": 6,
+      "api_houk": 1
+    },
+    "517": {
+      "api_id": 517,
+      "api_name": "逆探(E27)+22号対水上電探改四(後期調整型)",
+      "api_type": [
+        5,
+        8,
+        12,
+        11,
+        0
+      ],
+      "api_houg": 2,
+      "api_tais": 4,
+      "api_houm": 9,
+      "api_houk": 5,
+      "api_saku": 8
+    },
+    "518": {
+      "api_id": 518,
+      "api_name": "14cm連装砲改二",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 5,
+      "api_tais": 3,
+      "api_souk": 2,
+      "api_houm": 4,
+      "api_leng": 2
+    },
+    "519": {
+      "api_id": 519,
+      "api_name": "SJレーダー+潜水艦司令塔装備",
+      "api_type": [
+        24,
+        42,
+        51,
+        42,
+        0
+      ],
+      "api_raig": 5,
+      "api_houm": 5,
+      "api_houk": 6,
+      "api_saku": 7
+    },
+    "520": {
+      "api_id": 520,
+      "api_name": "試製20.3cm(4号)連装砲",
+      "api_type": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "api_houg": 11,
+      "api_tyku": 4,
+      "api_souk": 1,
+      "api_houm": 2,
+      "api_leng": 2
+    },
+    "521": {
+      "api_id": 521,
+      "api_name": "紫雲(熟練)",
+      "api_type": [
+        5,
+        7,
+        10,
+        10,
+        2
+      ],
+      "api_tais": 4,
+      "api_baku": 1,
+      "api_houm": 2,
+      "api_houk": 2,
+      "api_saku": 9
+    },
+    "522": {
+      "api_id": 522,
+      "api_name": "零式小型水上機",
+      "api_type": [
+        5,
+        7,
+        10,
+        10,
+        2
+      ],
+      "api_tais": 1,
+      "api_baku": 1,
+      "api_houk": 1,
+      "api_saku": 3
+    },
+    "523": {
+      "api_id": 523,
+      "api_name": "零式小型水上機(熟練)",
+      "api_type": [
+        5,
+        7,
+        10,
+        10,
+        2
+      ],
+      "api_tais": 2,
+      "api_baku": 1,
+      "api_houm": 1,
+      "api_houk": 2,
+      "api_saku": 4
+    },
+    "524": {
+      "api_id": 524,
+      "api_name": "12cm単装高角砲+25mm機銃増備",
+      "api_type": [
+        1,
+        2,
+        4,
+        16,
+        0
+      ],
+      "api_houg": 1,
+      "api_tyku": 5,
+      "api_tais": 1,
+      "api_houk": 2,
+      "api_leng": 1
+    },
+    "525": {
+      "api_id": 525,
+      "api_name": "特四式内火艇",
+      "api_type": [
+        20,
+        37,
+        46,
+        36,
+        0
+      ],
+      "api_raig": 1,
+      "api_tyku": 1
+    },
+    "526": {
+      "api_id": 526,
+      "api_name": "特四式内火艇改",
+      "api_type": [
+        20,
+        37,
+        46,
+        36,
+        0
+      ],
+      "api_raig": 3,
+      "api_tyku": 2,
+      "api_houm": 1
+    }
+  },
+  "ships": {
+    "26": {
+      "api_id": 26,
+      "api_name": "扶桑",
+      "api_slot_num": 4
+    },
+    "27": {
+      "api_id": 27,
+      "api_name": "山城",
+      "api_slot_num": 4
+    },
+    "73": {
+      "api_id": 73,
+      "api_name": "最上",
+      "api_slot_num": 4
+    },
+    "75": {
+      "api_id": 75,
+      "api_name": "飛鷹",
+      "api_slot_num": 4
+    },
+    "77": {
+      "api_id": 77,
+      "api_name": "伊勢",
+      "api_slot_num": 4
+    },
+    "80": {
+      "api_id": 80,
+      "api_name": "長門",
+      "api_slot_num": 4
+    },
+    "81": {
+      "api_id": 81,
+      "api_name": "陸奥",
+      "api_slot_num": 4
+    },
+    "82": {
+      "api_id": 82,
+      "api_name": "伊勢",
+      "api_slot_num": 4
+    },
+    "83": {
+      "api_id": 83,
+      "api_name": "赤城",
+      "api_slot_num": 4
+    },
+    "84": {
+      "api_id": 84,
+      "api_name": "加賀",
+      "api_slot_num": 4
+    },
+    "87": {
+      "api_id": 87,
+      "api_name": "日向",
+      "api_slot_num": 4
+    },
+    "88": {
+      "api_id": 88,
+      "api_name": "日向",
+      "api_slot_num": 4
+    },
+    "90": {
+      "api_id": 90,
+      "api_name": "蒼龍",
+      "api_slot_num": 4
+    },
+    "91": {
+      "api_id": 91,
+      "api_name": "飛龍",
+      "api_slot_num": 4
+    },
+    "92": {
+      "api_id": 92,
+      "api_name": "隼鷹",
+      "api_slot_num": 4
+    },
+    "110": {
+      "api_id": 110,
+      "api_name": "翔鶴",
+      "api_slot_num": 4
+    },
+    "111": {
+      "api_id": 111,
+      "api_name": "瑞鶴",
+      "api_slot_num": 4
+    },
+    "112": {
+      "api_id": 112,
+      "api_name": "瑞鶴",
+      "api_slot_num": 4
+    },
+    "117": {
+      "api_id": 117,
+      "api_name": "瑞鳳",
+      "api_slot_num": 4
+    },
+    "121": {
+      "api_id": 121,
+      "api_name": "三隈",
+      "api_slot_num": 4
+    },
+    "129": {
+      "api_id": 129,
+      "api_name": "鈴谷",
+      "api_slot_num": 4
+    },
+    "130": {
+      "api_id": 130,
+      "api_name": "熊野",
+      "api_slot_num": 4
+    },
+    "131": {
+      "api_id": 131,
+      "api_name": "大和",
+      "api_slot_num": 4
+    },
+    "136": {
+      "api_id": 136,
+      "api_name": "大和",
+      "api_slot_num": 4
+    },
+    "142": {
+      "api_id": 142,
+      "api_name": "衣笠",
+      "api_slot_num": 4
+    },
+    "143": {
+      "api_id": 143,
+      "api_name": "武蔵",
+      "api_slot_num": 4
+    },
+    "148": {
+      "api_id": 148,
+      "api_name": "武蔵",
+      "api_slot_num": 4
+    },
+    "149": {
+      "api_id": 149,
+      "api_name": "金剛",
+      "api_slot_num": 4
+    },
+    "150": {
+      "api_id": 150,
+      "api_name": "比叡",
+      "api_slot_num": 4
+    },
+    "151": {
+      "api_id": 151,
+      "api_name": "榛名",
+      "api_slot_num": 4
+    },
+    "152": {
+      "api_id": 152,
+      "api_name": "霧島",
+      "api_slot_num": 4
+    },
+    "153": {
+      "api_id": 153,
+      "api_name": "大鳳",
+      "api_slot_num": 4
+    },
+    "156": {
+      "api_id": 156,
+      "api_name": "大鳳",
+      "api_slot_num": 4
+    },
+    "157": {
+      "api_id": 157,
+      "api_name": "龍驤",
+      "api_slot_num": 4
+    },
+    "171": {
+      "api_id": 171,
+      "api_name": "Bismarck",
+      "api_slot_num": 4
+    },
+    "172": {
+      "api_id": 172,
+      "api_name": "Bismarck",
+      "api_slot_num": 4
+    },
+    "173": {
+      "api_id": 173,
+      "api_name": "Bismarck",
+      "api_slot_num": 4
+    },
+    "177": {
+      "api_id": 177,
+      "api_name": "Prinz Eugen",
+      "api_slot_num": 4
+    },
+    "178": {
+      "api_id": 178,
+      "api_name": "Bismarck",
+      "api_slot_num": 4
+    },
+    "187": {
+      "api_id": 187,
+      "api_name": "明石",
+      "api_slot_num": 4
+    },
+    "188": {
+      "api_id": 188,
+      "api_name": "利根",
+      "api_slot_num": 4
+    },
+    "189": {
+      "api_id": 189,
+      "api_name": "筑摩",
+      "api_slot_num": 4
+    },
+    "192": {
+      "api_id": 192,
+      "api_name": "那智",
+      "api_slot_num": 4
+    },
+    "193": {
+      "api_id": 193,
+      "api_name": "足柄",
+      "api_slot_num": 4
+    },
+    "194": {
+      "api_id": 194,
+      "api_name": "羽黒",
+      "api_slot_num": 4
+    },
+    "196": {
+      "api_id": 196,
+      "api_name": "飛龍",
+      "api_slot_num": 4
+    },
+    "197": {
+      "api_id": 197,
+      "api_name": "蒼龍",
+      "api_slot_num": 4
+    },
+    "209": {
+      "api_id": 209,
+      "api_name": "金剛",
+      "api_slot_num": 4
+    },
+    "210": {
+      "api_id": 210,
+      "api_name": "比叡",
+      "api_slot_num": 4
+    },
+    "211": {
+      "api_id": 211,
+      "api_name": "榛名",
+      "api_slot_num": 4
+    },
+    "212": {
+      "api_id": 212,
+      "api_name": "霧島",
+      "api_slot_num": 4
+    },
+    "262": {
+      "api_id": 262,
+      "api_name": "古鷹",
+      "api_slot_num": 4
+    },
+    "263": {
+      "api_id": 263,
+      "api_name": "加古",
+      "api_slot_num": 4
+    },
+    "264": {
+      "api_id": 264,
+      "api_name": "青葉",
+      "api_slot_num": 4
+    },
+    "265": {
+      "api_id": 265,
+      "api_name": "妙高",
+      "api_slot_num": 4
+    },
+    "266": {
+      "api_id": 266,
+      "api_name": "那智",
+      "api_slot_num": 4
+    },
+    "267": {
+      "api_id": 267,
+      "api_name": "足柄",
+      "api_slot_num": 4
+    },
+    "268": {
+      "api_id": 268,
+      "api_name": "羽黒",
+      "api_slot_num": 4
+    },
+    "269": {
+      "api_id": 269,
+      "api_name": "高雄",
+      "api_slot_num": 4
+    },
+    "270": {
+      "api_id": 270,
+      "api_name": "愛宕",
+      "api_slot_num": 4
+    },
+    "271": {
+      "api_id": 271,
+      "api_name": "摩耶",
+      "api_slot_num": 4
+    },
+    "272": {
+      "api_id": 272,
+      "api_name": "鳥海",
+      "api_slot_num": 4
+    },
+    "273": {
+      "api_id": 273,
+      "api_name": "利根",
+      "api_slot_num": 4
+    },
+    "274": {
+      "api_id": 274,
+      "api_name": "筑摩",
+      "api_slot_num": 4
+    },
+    "275": {
+      "api_id": 275,
+      "api_name": "長門",
+      "api_slot_num": 4
+    },
+    "276": {
+      "api_id": 276,
+      "api_name": "陸奥",
+      "api_slot_num": 4
+    },
+    "277": {
+      "api_id": 277,
+      "api_name": "赤城",
+      "api_slot_num": 4
+    },
+    "278": {
+      "api_id": 278,
+      "api_name": "加賀",
+      "api_slot_num": 4
+    },
+    "279": {
+      "api_id": 279,
+      "api_name": "蒼龍",
+      "api_slot_num": 4
+    },
+    "280": {
+      "api_id": 280,
+      "api_name": "飛龍",
+      "api_slot_num": 4
+    },
+    "281": {
+      "api_id": 281,
+      "api_name": "龍驤",
+      "api_slot_num": 4
+    },
+    "282": {
+      "api_id": 282,
+      "api_name": "祥鳳",
+      "api_slot_num": 4
+    },
+    "283": {
+      "api_id": 283,
+      "api_name": "飛鷹",
+      "api_slot_num": 4
+    },
+    "284": {
+      "api_id": 284,
+      "api_name": "隼鷹",
+      "api_slot_num": 4
+    },
+    "286": {
+      "api_id": 286,
+      "api_name": "扶桑",
+      "api_slot_num": 4
+    },
+    "287": {
+      "api_id": 287,
+      "api_name": "山城",
+      "api_slot_num": 4
+    },
+    "288": {
+      "api_id": 288,
+      "api_name": "翔鶴",
+      "api_slot_num": 4
+    },
+    "291": {
+      "api_id": 291,
+      "api_name": "千歳",
+      "api_slot_num": 4
+    },
+    "292": {
+      "api_id": 292,
+      "api_name": "千代田",
+      "api_slot_num": 4
+    },
+    "293": {
+      "api_id": 293,
+      "api_name": "夕張",
+      "api_slot_num": 4
+    },
+    "295": {
+      "api_id": 295,
+      "api_name": "衣笠",
+      "api_slot_num": 4
+    },
+    "296": {
+      "api_id": 296,
+      "api_name": "千歳",
+      "api_slot_num": 4
+    },
+    "297": {
+      "api_id": 297,
+      "api_name": "千代田",
+      "api_slot_num": 4
+    },
+    "318": {
+      "api_id": 318,
+      "api_name": "龍鳳",
+      "api_slot_num": 4
+    },
+    "319": {
+      "api_id": 319,
+      "api_name": "妙高",
+      "api_slot_num": 4
+    },
+    "321": {
+      "api_id": 321,
+      "api_name": "大淀",
+      "api_slot_num": 4
+    },
+    "331": {
+      "api_id": 331,
+      "api_name": "天城",
+      "api_slot_num": 4
+    },
+    "332": {
+      "api_id": 332,
+      "api_name": "葛城",
+      "api_slot_num": 4
+    },
+    "343": {
+      "api_id": 343,
+      "api_name": "香取",
+      "api_slot_num": 4
+    },
+    "353": {
+      "api_id": 353,
+      "api_name": "Graf Zeppelin",
+      "api_slot_num": 4
+    },
+    "356": {
+      "api_id": 356,
+      "api_name": "鹿島",
+      "api_slot_num": 4
+    },
+    "358": {
+      "api_id": 358,
+      "api_name": "Zara",
+      "api_slot_num": 4
+    },
+    "360": {
+      "api_id": 360,
+      "api_name": "Iowa",
+      "api_slot_num": 4
+    },
+    "361": {
+      "api_id": 361,
+      "api_name": "Pola",
+      "api_slot_num": 4
+    },
+    "364": {
+      "api_id": 364,
+      "api_name": "Warspite",
+      "api_slot_num": 4
+    },
+    "365": {
+      "api_id": 365,
+      "api_name": "Aquila",
+      "api_slot_num": 4
+    },
+    "372": {
+      "api_id": 372,
+      "api_name": "Commandant Teste",
+      "api_slot_num": 4
+    },
+    "380": {
+      "api_id": 380,
+      "api_name": "大鷹",
+      "api_slot_num": 4
+    },
+    "381": {
+      "api_id": 381,
+      "api_name": "神鷹",
+      "api_slot_num": 4
+    },
+    "382": {
+      "api_id": 382,
+      "api_name": "雲鷹",
+      "api_slot_num": 4
+    },
+    "392": {
+      "api_id": 392,
+      "api_name": "Richelieu",
+      "api_slot_num": 4
+    },
+    "393": {
+      "api_id": 393,
+      "api_name": "Ark Royal",
+      "api_slot_num": 4
+    },
+    "395": {
+      "api_id": 395,
+      "api_name": "Ташкент",
+      "api_slot_num": 4
+    },
+    "397": {
+      "api_id": 397,
+      "api_name": "Intrepid",
+      "api_slot_num": 4
+    },
+    "404": {
+      "api_id": 404,
+      "api_name": "雲龍",
+      "api_slot_num": 4
+    },
+    "406": {
+      "api_id": 406,
+      "api_name": "雲龍",
+      "api_slot_num": 4
+    },
+    "408": {
+      "api_id": 408,
+      "api_name": "隼鷹",
+      "api_slot_num": 4
+    },
+    "411": {
+      "api_id": 411,
+      "api_name": "扶桑",
+      "api_slot_num": 4
+    },
+    "412": {
+      "api_id": 412,
+      "api_name": "山城",
+      "api_slot_num": 4
+    },
+    "416": {
+      "api_id": 416,
+      "api_name": "古鷹",
+      "api_slot_num": 4
+    },
+    "417": {
+      "api_id": 417,
+      "api_name": "加古",
+      "api_slot_num": 4
+    },
+    "427": {
+      "api_id": 427,
+      "api_name": "鳥海",
+      "api_slot_num": 4
+    },
+    "428": {
+      "api_id": 428,
+      "api_name": "摩耶",
+      "api_slot_num": 4
+    },
+    "429": {
+      "api_id": 429,
+      "api_name": "天城",
+      "api_slot_num": 4
+    },
+    "430": {
+      "api_id": 430,
+      "api_name": "葛城",
+      "api_slot_num": 4
+    },
+    "433": {
+      "api_id": 433,
+      "api_name": "Saratoga",
+      "api_slot_num": 4
+    },
+    "438": {
+      "api_id": 438,
+      "api_name": "Saratoga",
+      "api_slot_num": 4
+    },
+    "439": {
+      "api_id": 439,
+      "api_name": "Warspite",
+      "api_slot_num": 4
+    },
+    "440": {
+      "api_id": 440,
+      "api_name": "Iowa",
+      "api_slot_num": 4
+    },
+    "441": {
+      "api_id": 441,
+      "api_name": "Littorio",
+      "api_slot_num": 4
+    },
+    "442": {
+      "api_id": 442,
+      "api_name": "Roma",
+      "api_slot_num": 4
+    },
+    "446": {
+      "api_id": 446,
+      "api_name": "Italia",
+      "api_slot_num": 4
+    },
+    "447": {
+      "api_id": 447,
+      "api_name": "Roma",
+      "api_slot_num": 4
+    },
+    "461": {
+      "api_id": 461,
+      "api_name": "翔鶴",
+      "api_slot_num": 4
+    },
+    "462": {
+      "api_id": 462,
+      "api_name": "瑞鶴",
+      "api_slot_num": 4
+    },
+    "466": {
+      "api_id": 466,
+      "api_name": "翔鶴",
+      "api_slot_num": 4
+    },
+    "467": {
+      "api_id": 467,
+      "api_name": "瑞鶴",
+      "api_slot_num": 4
+    },
+    "492": {
+      "api_id": 492,
+      "api_name": "Richelieu",
+      "api_slot_num": 4
+    },
+    "496": {
+      "api_id": 496,
+      "api_name": "Zara",
+      "api_slot_num": 4
+    },
+    "501": {
+      "api_id": 501,
+      "api_name": "最上",
+      "api_slot_num": 4
+    },
+    "502": {
+      "api_id": 502,
+      "api_name": "三隈",
+      "api_slot_num": 4
+    },
+    "503": {
+      "api_id": 503,
+      "api_name": "鈴谷",
+      "api_slot_num": 4
+    },
+    "504": {
+      "api_id": 504,
+      "api_name": "熊野",
+      "api_slot_num": 4
+    },
+    "506": {
+      "api_id": 506,
+      "api_name": "最上",
+      "api_slot_num": 4
+    },
+    "507": {
+      "api_id": 507,
+      "api_name": "三隈",
+      "api_slot_num": 4
+    },
+    "508": {
+      "api_id": 508,
+      "api_name": "鈴谷",
+      "api_slot_num": 4
+    },
+    "509": {
+      "api_id": 509,
+      "api_name": "熊野",
+      "api_slot_num": 4
+    },
+    "511": {
+      "api_id": 511,
+      "api_name": "Гангут",
+      "api_slot_num": 4
+    },
+    "512": {
+      "api_id": 512,
+      "api_name": "Октябрьская революция",
+      "api_slot_num": 4
+    },
+    "513": {
+      "api_id": 513,
+      "api_name": "Гангут",
+      "api_slot_num": 4
+    },
+    "515": {
+      "api_id": 515,
+      "api_name": "Ark Royal",
+      "api_slot_num": 4
+    },
+    "529": {
+      "api_id": 529,
+      "api_name": "大鷹",
+      "api_slot_num": 4
+    },
+    "536": {
+      "api_id": 536,
+      "api_name": "神鷹",
+      "api_slot_num": 4
+    },
+    "541": {
+      "api_id": 541,
+      "api_name": "長門",
+      "api_slot_num": 4
+    },
+    "545": {
+      "api_id": 545,
+      "api_name": "Saratoga",
+      "api_slot_num": 4
+    },
+    "546": {
+      "api_id": 546,
+      "api_name": "武蔵",
+      "api_slot_num": 5
+    },
+    "549": {
+      "api_id": 549,
+      "api_name": "Intrepid",
+      "api_slot_num": 4
+    },
+    "550": {
+      "api_id": 550,
+      "api_name": "Saratoga",
+      "api_slot_num": 4
+    },
+    "553": {
+      "api_id": 553,
+      "api_name": "伊勢",
+      "api_slot_num": 5
+    },
+    "554": {
+      "api_id": 554,
+      "api_name": "日向",
+      "api_slot_num": 5
+    },
+    "555": {
+      "api_id": 555,
+      "api_name": "瑞鳳",
+      "api_slot_num": 4
+    },
+    "560": {
+      "api_id": 560,
+      "api_name": "瑞鳳",
+      "api_slot_num": 4
+    },
+    "571": {
+      "api_id": 571,
+      "api_name": "Nelson",
+      "api_slot_num": 4
+    },
+    "572": {
+      "api_id": 572,
+      "api_name": "Rodney",
+      "api_slot_num": 4
+    },
+    "573": {
+      "api_id": 573,
+      "api_name": "陸奥",
+      "api_slot_num": 4
+    },
+    "576": {
+      "api_id": 576,
+      "api_name": "Nelson",
+      "api_slot_num": 4
+    },
+    "577": {
+      "api_id": 577,
+      "api_name": "Rodney",
+      "api_slot_num": 4
+    },
+    "579": {
+      "api_id": 579,
+      "api_name": "Gotland",
+      "api_slot_num": 4
+    },
+    "586": {
+      "api_id": 586,
+      "api_name": "日進",
+      "api_slot_num": 4
+    },
+    "591": {
+      "api_id": 591,
+      "api_name": "金剛",
+      "api_slot_num": 4
+    },
+    "592": {
+      "api_id": 592,
+      "api_name": "比叡",
+      "api_slot_num": 4
+    },
+    "593": {
+      "api_id": 593,
+      "api_name": "榛名",
+      "api_slot_num": 4
+    },
+    "594": {
+      "api_id": 594,
+      "api_name": "赤城",
+      "api_slot_num": 5
+    },
+    "599": {
+      "api_id": 599,
+      "api_name": "赤城",
+      "api_slot_num": 5
+    },
+    "600": {
+      "api_id": 600,
+      "api_name": "Houston",
+      "api_slot_num": 4
+    },
+    "601": {
+      "api_id": 601,
+      "api_name": "Colorado",
+      "api_slot_num": 4
+    },
+    "602": {
+      "api_id": 602,
+      "api_name": "South Dakota",
+      "api_slot_num": 4
+    },
+    "603": {
+      "api_id": 603,
+      "api_name": "Hornet",
+      "api_slot_num": 4
+    },
+    "610": {
+      "api_id": 610,
+      "api_name": "加賀",
+      "api_slot_num": 5
+    },
+    "620": {
+      "api_id": 620,
+      "api_name": "Helena",
+      "api_slot_num": 4
+    },
+    "622": {
+      "api_id": 622,
+      "api_name": "夕張",
+      "api_slot_num": 5
+    },
+    "623": {
+      "api_id": 623,
+      "api_name": "夕張",
+      "api_slot_num": 5
+    },
+    "624": {
+      "api_id": 624,
+      "api_name": "夕張",
+      "api_slot_num": 5
+    },
+    "626": {
+      "api_id": 626,
+      "api_name": "神州丸",
+      "api_slot_num": 4
+    },
+    "630": {
+      "api_id": 630,
+      "api_name": "Gotland",
+      "api_slot_num": 4
+    },
+    "646": {
+      "api_id": 646,
+      "api_name": "加賀",
+      "api_slot_num": 5
+    },
+    "654": {
+      "api_id": 654,
+      "api_name": "Washington",
+      "api_slot_num": 4
+    },
+    "698": {
+      "api_id": 698,
+      "api_name": "加賀",
+      "api_slot_num": 5
+    },
+    "911": {
+      "api_id": 911,
+      "api_name": "大和",
+      "api_slot_num": 5
+    },
+    "916": {
+      "api_id": 916,
+      "api_name": "大和",
+      "api_slot_num": 5
+    }
+  },
+  "improvableIds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    44,
+    45,
+    46,
+    47,
+    49,
+    50,
+    51,
+    52,
+    55,
+    58,
+    59,
+    60,
+    61,
+    63,
+    65,
+    66,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    76,
+    78,
+    79,
+    80,
+    81,
+    82,
+    84,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    95,
+    96,
+    98,
+    99,
+    102,
+    103,
+    104,
+    105,
+    106,
+    109,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    125,
+    128,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    139,
+    140,
+    141,
+    142,
+    145,
+    147,
+    149,
+    151,
+    152,
+    153,
+    154,
+    156,
+    157,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    174,
+    176,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    190,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    210,
+    211,
+    213,
+    215,
+    216,
+    217,
+    219,
+    220,
+    221,
+    222,
+    224,
+    226,
+    227,
+    228,
+    229,
+    231,
+    232,
+    234,
+    235,
+    236,
+    237,
+    238,
+    240,
+    242,
+    243,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    256,
+    260,
+    266,
+    267,
+    271,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
+    280,
+    281,
+    282,
+    283,
+    284,
+    285,
+    286,
+    287,
+    289,
+    290,
+    293,
+    294,
+    295,
+    296,
+    297,
+    298,
+    299,
+    300,
+    303,
+    304,
+    310,
+    313,
+    314,
+    315,
+    316,
+    317,
+    318,
+    322,
+    324,
+    325,
+    326,
+    327,
+    328,
+    330,
+    331,
+    332,
+    344,
+    346,
+    348,
+    356,
+    357,
+    365,
+    367,
+    368,
+    370,
+    371,
+    372,
+    379,
+    381,
+    382,
+    383,
+    385,
+    391,
+    392,
+    393,
+    395,
+    401,
+    403,
+    407,
+    408,
+    409,
+    410,
+    414,
+    419,
+    424,
+    425,
+    438,
+    440,
+    441,
+    442,
+    445,
+    446,
+    447,
+    450,
+    451,
+    452,
+    455,
+    457,
+    464,
+    470,
+    478,
+    483,
+    485,
+    486,
+    487,
+    488,
+    493,
+    500,
+    502,
+    507,
+    508,
+    511,
+    512,
+    517,
+    518,
+    520
+  ],
+  "translations": {
+    "zh-CN": {
+      "ソナー": "声纳",
+      "上陸用舟艇": "登陆艇",
+      "大型飛行艇": "大型飞艇",
+      "大型電探/レーダー(II)": "超大型电探/雷达",
+      "小型電探/レーダー": "小型电探/雷达",
+      "新型襲撃機": "新型袭击机",
+      "大口径主砲（II）": "超大口径主炮",
+      "噴式戦闘爆撃機": "喷气式战斗轰炸机",
+      "潜水艦装備": "潜艇装备",
+      "水上戦闘機": "水上战斗机",
+      "艦上偵察機": "舰载侦察机",
+      "艦載発煙装置": "舰载烟幕弹",
+      "水上艦要員": "水上舰要员",
+      "水上爆撃機": "水上轰炸机",
+      "大口径主砲": "大口径主炮",
+      "大型ソナー": "大型声纳",
+      "中口径高角主砲(對空強化)": "中口径高角主炮 (对空强化)",
+      "対潜哨戒機": "对潜哨戒机",
+      "艦上攻撃機(夜間)": "舰载鱼雷轰炸机（夜间）",
+      "小口径高角主砲": "小口径高角主炮",
+      "艦上戦闘機": "舰载战斗机",
+      "高角副砲(對空強化)": "高角副炮 (对空强化)",
+      "対空強化弾": "对空强化弹",
+      "水上偵察機": "水上侦察机",
+      "対空機銃": "对空机枪",
+      "戦闘糧食": "战斗粮食",
+      "大型陸上機": "大型陆上机",
+      "簡易輸送部材": "简易运输罐",
+      "補給物資": "补给物资",
+      "陸戦部隊": "陆战部队",
+      "追加装甲(中型)": "增设装甲 (中型)",
+      "特殊潜航艇": "微型潜艇",
+      "輸送機材": "运输材料",
+      "艦上偵察機（II）": "舰载侦察机 (II)",
+      "対地装備": "对地装备",
+      "照明弾": "照明弹",
+      "応急修理要員": "应急修理要员",
+      "オートジャイロ": "旋翼机",
+      "対艦強化弾": "对舰强化弹",
+      "大型電探/レーダー": "大型电探/雷达",
+      "追加装甲(大型)": "增设装甲 (大型)",
+      "魚雷": "鱼雷",
+      "艦上爆撃機": "舰载俯冲轰炸机",
+      "陸上哨戒機": "陆上哨戒机",
+      "航空要員": "航空要员",
+      "機関部強化": "引擎强化",
+      "司令部施設": "司令部设施",
+      "潜水艦魚雷": "潜艇专用鱼雷",
+      "艦艇修理施設": "舰艇修理设施",
+      "12cm単装砲": "12cm单装炮",
+      "12.7cm連装砲": "12.7cm连装炮",
+      "10cm連装高角砲": "10cm连装高角炮",
+      "14cm単装砲": "14cm单装炮",
+      "15.5cm三連装砲": "15.5cm三连装炮",
+      "20.3cm連装砲": "20.3cm连装炮",
+      "35.6cm連装砲": "35.6cm连装炮",
+      "41cm連装砲": "41cm连装炮",
+      "46cm三連装砲": "46cm三连装炮",
+      "12.7cm連装高角砲": "12.7cm连装高角炮",
+      "15.2cm単装砲": "15.2cm单装炮",
+      "15.5cm三連装副砲": "15.5cm三连装副炮",
+      "61cm三連装魚雷": "61cm三连装鱼雷",
+      "61cm四連装魚雷": "61cm四连装鱼雷",
+      "61cm四連装(酸素)魚雷": "61cm四连装（酸素）鱼雷",
+      "九七式艦攻": "九七式舰攻",
+      "九六式艦戦": "九六式舰战",
+      "零式艦戦21型": "零式舰战21型",
+      "零式艦戦52型": "零式舰战52型",
+      "試製烈風 後期型": "试制烈风 后期型",
+      "九九式艦爆": "九九式舰爆",
+      "零式水上偵察機": "零式水上侦察机",
+      "瑞雲": "瑞云",
+      "13号対空電探": "13号对空电探",
+      "22号対水上電探": "22号对水上电探",
+      "33号対水上電探": "33号对水上电探",
+      "21号対空電探": "21号对空电探",
+      "32号対水上電探": "32号对水上电探",
+      "42号対空電探": "42号对空电探",
+      "改良型艦本式タービン": "改良型舰船涡轮机",
+      "強化型艦本式缶": "强化型舰船锅炉",
+      "三式弾": "三式弹",
+      "九一式徹甲弾": "九一式穿甲弹",
+      "7.7mm機銃": "7.7mm机枪",
+      "12.7mm単装機銃": "12.7mm单装机枪",
+      "25mm連装機銃": "25mm连装机枪",
+      "25mm三連装機銃": "25mm三连装机枪",
+      "甲標的 甲型": "甲标的 甲型",
+      "応急修理女神": "应急修理女神",
+      "九四式爆雷投射機": "九四式爆雷投射机",
+      "三式爆雷投射機": "三式爆雷投射机",
+      "九三式水中聴音機": "九三式水中听音机",
+      "三式水中探信儀": "三式水中探信仪",
+      "12cm単装高角砲": "12cm单装高角炮",
+      "25mm単装機銃": "25mm单装机枪",
+      "20.3cm(3号)連装砲": "20.3cm（3号）连装炮",
+      "12cm30連装噴進砲": "12cm30连装喷进炮",
+      "烈風 一一型": "烈风 一一型",
+      "彩雲": "彩云",
+      "紫電改二": "紫电改二",
+      "震電改": "震电改",
+      "61cm五連装(酸素)魚雷": "61cm五连装（酸素）鱼雷",
+      "零式水上観測機": "零式水上观测机",
+      "零式艦戦62型(爆戦)": "零式舰战62型（爆战）",
+      "二式艦上偵察機": "二式舰上侦察机",
+      "試製晴嵐": "试制晴岚",
+      "12.7cm連装砲B型改二": "12.7cm连装炮B型改二",
+      "15.2cm連装砲": "15.2cm连装炮",
+      "8cm高角砲": "8cm高角炮",
+      "53cm艦首(酸素)魚雷": "53cm舰首（酸素）鱼雷",
+      "大発動艇": "大发动艇",
+      "カ号観測機": "KA号观测机",
+      "三式指揮連絡機(対潜)": "三式指挥联络机（对潜）",
+      "10cm連装高角砲(砲架)": "10cm连装高角炮（炮架）",
+      "増設バルジ(中型艦)": "增设防雷鼓包（中型舰）",
+      "増設バルジ(大型艦)": "增设防雷鼓包（大型舰）",
+      "ドラム缶(輸送用)": "鼓筒（运输用）",
+      "38cm連装砲": "38cm连装炮",
+      "15cm連装副砲": "15cm连装副炮",
+      "12.7cm単装砲": "12.7cm单装炮",
+      "瑞雲(六三四空)": "瑞云（六三四空）",
+      "瑞雲12型": "瑞云12型",
+      "瑞雲12型(六三四空)": "瑞云12型（六三四空）",
+      "九七式艦攻(九三一空)": "九七式舰攻（九三一空）",
+      "天山(九三一空)": "天山（九三一空）",
+      "2cm 四連装FlaK 38": "2cm四连装FlaK 38",
+      "新型高温高圧缶": "新型高温高压锅炉",
+      "22号対水上電探改四": "22号对水上电探改四",
+      "21号対空電探改": "21号对空电探改",
+      "20.3cm(2号)連装砲": "20.3cm（2号）连装炮",
+      "12.7cm連装高角砲(後期型)": "12.7cm连装高角炮（后期型）",
+      "毘式40mm連装機銃": "毗式40mm连装机枪",
+      "九七式艦攻(友永隊)": "九七式舰攻（友永队）",
+      "天山一二型(友永隊)": "天山一二型（友永队）",
+      "潜水艦53cm艦首魚雷(8門)": "潜艇53cm舰首鱼雷（8门）",
+      "零式艦戦21型(熟練)": "零式舰战21型（熟练）",
+      "九九式艦爆(熟練)": "九九式舰爆（熟练）",
+      "九七式艦攻(熟練)": "九七式舰攻（熟练）",
+      "九九式艦爆(江草隊)": "九九式舰爆（江草队）",
+      "彗星(江草隊)": "彗星（江草队）",
+      "九八式水上偵察機(夜偵)": "九八式水上侦察机（夜侦）",
+      "試製35.6cm三連装砲": "试制35.6cm三连装炮",
+      "35.6cm連装砲(ダズル迷彩)": "35.6cm连装炮（炫光迷彩）",
+      "試製41cm三連装砲": "试制41cm三连装炮",
+      "13号対空電探改": "13号对空电探改",
+      "艦隊司令部施設": "舰队司令部设施",
+      "熟練艦載機整備員": "熟练舰载机整备员",
+      "零戦52型丙(六〇一空)": "零式舰战52型丙（六〇一空）",
+      "烈風(六〇一空)": "烈风（六〇一空）",
+      "彗星(六〇一空)": "彗星（六〇一空）",
+      "天山(六〇一空)": "天山（六〇一空）",
+      "流星(六〇一空)": "流星（六〇一空）",
+      "38cm連装砲改": "38cm连装炮改",
+      "一式徹甲弾": "一式穿甲弹",
+      "試製46cm連装砲": "试制46cm连装炮",
+      "紫雲": "紫云",
+      "14cm連装砲": "14cm连装炮",
+      "10cm連装高角砲+高射装置": "10cm连装高角炮+94式高射装置",
+      "SKC34 20.3cm連装砲": "SKC34 20.3cm连装炮",
+      "FuMO25 レーダー": "FuMO25雷达",
+      "61cm三連装(酸素)魚雷": "61cm三连装（酸素）鱼雷",
+      "WG42 (Wurfgerät 42)": "WG42（Wurfgerät 42）",
+      "試製FaT仕様九五式酸素魚雷改": "试制FaT规格九五式酸素鱼雷改",
+      "試製51cm連装砲": "试制51cm连装炮",
+      "熟練見張員": "熟练瞭望员",
+      "12.7cm高角砲+高射装置": "12.7cm连装高角炮+94式高射装置",
+      "25mm三連装機銃 集中配備": "25mm三连装机枪 集中配备",
+      "零式水中聴音機": "零式水中听音机",
+      "381mm/50 三連装砲": "381mm/50 三连装炮",
+      "OTO 152mm三連装速射砲": "OTO 152mm三连装速射炮",
+      "90mm単装高角砲": "90mm单装高角炮",
+      "プリエーゼ式水中防御隔壁": "普列塞（Pugliese）水下防御舱壁",
+      "381mm/50 三連装砲改": "381mm/50 三连装炮改",
+      "15.2cm連装砲改": "15.2cm连装炮改",
+      "32号対水上電探改": "32号对水上电探改",
+      "15m二重測距儀+21号電探改二": "15m二重测距仪+21号电探改二",
+      "九七式艦攻(村田隊)": "九七式舰攻（村田队）",
+      "天山一二型(村田隊)": "天山一二型（村田队）",
+      "洋上補給": "洋上补给",
+      "120mm/50 連装砲": "120mm/50 连装炮",
+      "試製南山": "试制南山",
+      "四式水中聴音機": "四式水中听音机",
+      "秋刀魚の缶詰": "秋刀鱼罐头",
+      "試製景雲(艦偵型)": "试制景云（舰侦型）",
+      "零式艦戦52型(熟練)": "零式舰战52型（熟练）",
+      "零戦52型丙(付岩井小隊)": "零式舰战52型丙（附岩井小队）",
+      "零戦62型(爆戦/岩井隊)": "零式舰战62型（爆战/岩井队）",
+      "零戦21型(付岩本小隊)": "零式舰战21型（附岩本小队）",
+      "零戦52型甲(付岩本小隊)": "零式舰战52型甲（附岩本小队）",
+      "零式艦戦53型(岩本隊)": "零式舰战53型（岩本队）",
+      "10.5cm連装砲": "10.5cm连装炮",
+      "16inch三連装砲 Mk.7": "16inch三连装炮 Mk.7",
+      "203mm/53 連装砲": "203mm/53 连装炮",
+      "Ro.43水偵": "Ro.43水侦",
+      "Ro.44水上戦闘機": "Ro.44水上战斗机",
+      "二式水戦改": "二式水战改",
+      "大発動艇(八九式中戦車&陸戦隊)": "大发动艇（八九式中战车&陆战队）",
+      "九六式陸攻": "九六式陆攻",
+      "一式陸攻": "一式陆攻",
+      "一式陸攻(野中隊)": "一式陆攻（野中队）",
+      "5inch連装砲 Mk.28 mod.2": "5inch连装炮 Mk.28 mod.2",
+      "Bofors 40mm四連装機関砲": "博福斯（Bofors）40mm四连装机关炮",
+      "53cm連装魚雷": "53cm连装鱼雷",
+      "雷電": "雷电",
+      "三式戦 飛燕": "三式战 飞燕",
+      "三式戦 飛燕(飛行第244戦隊)": "三式战 飞燕（飞行第244战队）",
+      "試製61cm六連装(酸素)魚雷": "试制61cm六连装（酸素）鱼雷",
+      "一式陸攻 二二型甲": "一式陆攻 二二型甲",
+      "零式艦戦32型": "零式舰战32型",
+      "零式艦戦32型(熟練)": "零式舰战32型（熟练）",
+      "16inch三連装砲 Mk.7+GFCS": "16inch三连装炮 Mk.7+GFCS",
+      "三式戦 飛燕一型丁": "三式战 飞燕一型丁",
+      "一式陸攻 三四型": "一式陆攻 三四型",
+      "銀河": "银河",
+      "38.1cm Mk.I連装砲": "38.1cm Mk.I 连装炮",
+      "QF 2ポンド8連装ポンポン砲": "QF 2镑8连装砰砰炮",
+      "38.1cm Mk.I/N連装砲改": "38.1cm Mk.I/N 连装炮改",
+      "特大発動艇": "特大发动艇",
+      "噴式景雲改": "喷气式景云改",
+      "紫電一一型": "紫电一一型",
+      "紫電二一型 紫電改": "紫电二一型 紫电改",
+      "艦本新設計 増設バルジ(中型艦)": "舰本新设计 增设防雷鼓包（中型舰）",
+      "艦本新設計 増設バルジ(大型艦)": "舰本新设计 增设防雷鼓包（大型舰）",
+      "瑞雲(六三一空)": "瑞云（六三一空）",
+      "晴嵐(六三一空)": "晴岚（六三一空）",
+      "彩雲(輸送用分解済)": "彩云（运输用拆卸版）",
+      "潜水艦搭載電探&水防式望遠鏡": "潜艇搭载电探&水防式望远镜",
+      "潜水艦搭載電探&逆探(E27)": "潜艇搭载电探&逆探（E27）",
+      "彩雲(東カロリン空)": "彩云（东加罗林空）",
+      "後期型艦首魚雷(6門)": "后期型舰首鱼雷（6门）",
+      "熟練聴音員+後期型艦首魚雷(6門)": "熟练听音员+后期型舰首鱼雷（6门）",
+      "Ro.44水上戦闘機bis": "Ro.44水上战斗机bis",
+      "二式水戦改(熟練)": "二式水战改（熟练）",
+      "強風改": "强风改",
+      "四式戦 疾風": "四式战 疾风",
+      "零式艦戦63型(爆戦)": "零式舰战63型（爆战）",
+      "8cm高角砲改+増設機銃": "8cm高角炮改+增设机枪",
+      "一式戦 隼II型": "一式战 隼II型",
+      "一式戦 隼III型甲": "一式战 隼III型甲",
+      "一式戦 隼III型甲(54戦隊)": "一式战 隼III型甲（54战队）",
+      "爆装一式戦 隼III型改(65戦隊)": "爆装一式战 隼III型改（65战队）",
+      "一式戦 隼II型(64戦隊)": "一式战 隼II型（64战队）",
+      "九六式艦戦改": "九六式舰战改",
+      "12.7cm単装高角砲(後期型)": "12.7cm单装高角炮（后期型）",
+      "特大発動艇+戦車第11連隊": "特大发动艇+战车第11连队",
+      "30.5cm三連装砲": "30.5cm三连装炮",
+      "30.5cm三連装砲改": "30.5cm三连装炮改",
+      "15.5cm三連装副砲改": "15.5cm三连装副炮改",
+      "15.5cm三連装砲改": "15.5cm三连装炮改",
+      "41cm三連装砲改": "41cm三连装炮改",
+      "瑞雲(六三四空/熟練)": "瑞云（六三四空/熟练）",
+      "零式水上偵察機11型乙": "零式水上侦察机11型乙",
+      "零式水上偵察機11型乙(熟練)": "零式水上侦察机11型乙（熟练）",
+      "22号対水上電探改四(後期調整型)": "22号对水上电探改四（后期调整型）",
+      "戦闘糧食(特別なおにぎり)": "战斗粮食（特别饭团）",
+      "Swordfish": "剑鱼（Swordfish）",
+      "Swordfish Mk.II(熟練)": "剑鱼（Swordfish） Mk.II（熟练）",
+      "Swordfish Mk.III(熟練)": "剑鱼（Swordfish） Mk.III（熟练）",
+      "38cm四連装砲": "38cm四连装炮",
+      "38cm四連装砲改": "38cm四连装炮改",
+      "15.2cm三連装砲": "15.2cm三连装炮",
+      "Skua": "贼鸥（Skua）",
+      "Fulmar": "管鼻鹱（Fulmar）",
+      "Spitfire Mk.I": "喷火（Spitfire） Mk.I",
+      "Spitfire Mk.V": "喷火（Spitfire） Mk.V",
+      "Seafire Mk.III改": "海喷火（Seafire） Mk.III 改",
+      "Spitfire Mk.IX(熟練)": "喷火（Spitfire） Mk.IX（熟练）",
+      "夜間作戦航空要員": "夜间作战航空要员",
+      "夜間作戦航空要員+熟練甲板員": "夜间作战航空要员+熟练甲板员",
+      "紫電改(三四三空) 戦闘301": "紫电改（三四三空）战斗301",
+      "紫電改(三四三空) 戦闘701": "紫电改（三四三空）战斗701",
+      "紫電改(三四三空) 戦闘407": "紫电改（三四三空）战斗407",
+      "12.7cm連装砲C型改二": "12.7cm连装炮C型改二",
+      "12.7cm連装砲D型改二": "12.7cm连装炮D型改二",
+      "北方迷彩(+北方装備)": "北方迷彩（+北方装备）",
+      "試製東海": "试制东海",
+      "東海(九〇一空)": "东海（九〇一空）",
+      "紫電改四": "紫电改四",
+      "遊撃部隊 艦隊司令部": "游击部队 舰队司令部",
+      "彩雲(偵四)": "彩云（侦四）",
+      "12cm30連装噴進砲改二": "12cm30连装喷进炮改二",
+      "10cm連装高角砲改+増設機銃": "10cm连装高角炮改+增设机枪",
+      "46cm三連装砲改": "46cm三连装炮改",
+      "SK レーダー": "SK雷达",
+      "SK+SG レーダー": "SK+SG雷达",
+      "QF 4.7inch砲 Mk.XII改": "QF 4.7inch炮 Mk.XII改",
+      "51cm連装砲": "51cm连装炮",
+      "130mm B-13連装砲": "130mm B-13连装炮",
+      "533mm 三連装魚雷": "533mm三连装鱼雷",
+      "5inch単装砲 Mk.30": "5inch单装炮 Mk.30",
+      "61cm三連装(酸素)魚雷後期型": "61cm三连装（酸素）鱼雷后期型",
+      "61cm四連装(酸素)魚雷後期型": "61cm四连装（酸素）鱼雷后期型",
+      "三式爆雷投射機 集中配備": "三式爆雷投射机 集中配备",
+      "試製15cm9連装対潜噴進砲": "试制15cm9连装对潜喷进炮",
+      "35.6cm三連装砲改(ダズル迷彩仕様)": "35.6cm三连装炮改（炫光迷彩制式）",
+      "41cm三連装砲改二": "41cm三连装炮改二",
+      "彗星二二型(六三四空)": "彗星二二型（六三四空）",
+      "彗星二二型(六三四空/熟練)": "彗星二二型（六三四空/熟练）",
+      "12cm単装砲改二": "12cm单装炮改二",
+      "12.7cm連装砲A型改二": "12.7cm连装炮A型改二",
+      "12.7cm連装砲A型改三(戦時改修)+高射装置": "12.7cm连装炮A型改三（战时改修）+高射装置",
+      "12.7cm連装砲B型改四(戦時改修)+高射装置": "12.7cm连装炮B型改四（战时改修）+高射装置",
+      "12.7cm連装砲A型": "12.7cm连装炮A型",
+      "16inch Mk.I三連装砲": "16inch MK.I 三连装炮",
+      "16inch Mk.I三連装砲+AFCT改": "16inch MK.I 三连装炮+AFCT改",
+      "16inch Mk.I三連装砲改+FCR type284": "16inch MK.I 三连装炮改+FCR type284",
+      "20連装7inch UP Rocket Launchers": "20连装7inch UP火箭发射器",
+      "九七式艦攻(九三一空/熟練)": "九七式舰攻（九三一空/熟练）",
+      "Bofors 15.2cm連装砲 Model 1930": "博福斯（Bofors）15.2cm连装炮 Model 1930",
+      "S9 Osprey": "S9鹗（Osprey）",
+      "Ju87C改二(KMX搭載機)": "Ju87C改二（KMX搭载机）",
+      "Ju87C改二(KMX搭載機/熟練)": "Ju87C改二（KMX搭载机/熟练）",
+      "5inch単装砲 Mk.30改+GFCS Mk.37": "5inch单装炮 Mk.30改+GFCS Mk.37",
+      "甲標的 丙型": "甲标的 丙型",
+      "14cm連装砲改": "14cm连装炮改",
+      "二式陸上偵察機": "二式陆上侦察机",
+      "二式陸上偵察機(熟練)": "二式陆上侦察机（熟练）",
+      "5inch単装砲 Mk.30改": "5inch单装炮 Mk.30改",
+      "533mm五連装魚雷(初期型)": "533mm五连装鱼雷（初期型）",
+      "SG レーダー(初期型)": "SG雷达（初期型）",
+      "三式弾改": "三式弹改",
+      "41cm連装砲改二": "41cm连装炮改二",
+      "彗星一二型(六三四空/三号爆弾搭載機)": "彗星一二型（六三四空/三号爆弹搭载机）",
+      "彗星一二型(三一号光電管爆弾搭載機)": "彗星一二型（三一号光电管爆弹搭载机）",
+      "瑞雲改二(六三四空)": "瑞云改二（六三四空）",
+      "瑞雲改二(六三四空/熟練)": "瑞云改二（六三四空/熟练）",
+      "オ号観測機改": "Ｏ号观测机改",
+      "オ号観測機改二": "Ｏ号观测机改二",
+      "35.6cm連装砲改": "35.6cm连装炮改",
+      "35.6cm連装砲改二": "35.6cm连装炮改二",
+      "16inch Mk.I連装砲": "16inch Mk.I 连装炮",
+      "16inch Mk.V連装砲": "16inch Mk.V 连装炮",
+      "16inch Mk.VIII連装砲改": "16inch Mk.VIII 连装炮改",
+      "烈風改": "烈风改",
+      "烈風改(三五二空/熟練)": "烈风改（三五二空/熟练）",
+      "烈風改(試製艦載型)": "烈风改（试制舰战型）",
+      "烈風改二": "烈风改二",
+      "烈風改二(一航戦/熟練)": "烈风改二（一航战/熟练）",
+      "烈風改二戊型": "烈风改二戊型",
+      "烈風改二戊型(一航戦/熟練)": "烈风改二戊型（一航战/熟练）",
+      "152mm/55 三連装速射砲": "152mm/55 三连装速射炮",
+      "152mm/55 三連装速射砲改": "152mm/55 三连装速射炮改",
+      "流星改(一航戦)": "流星改（一航战）",
+      "流星改(一航戦/熟練)": "流星改（一航战/熟练）",
+      "九七式艦攻改 試製三号戊型(空六号電探改装備機)": "九七式舰攻改 试制三号戊型（空六号电探改装备机）",
+      "九七式艦攻改(熟練) 試製三号戊型(空六号電探改装備機)": "九七式舰攻改（熟练） 试制三号戊型（空六号电探改装备机）",
+      "二式12cm迫撃砲改": "二式12cm迫击炮改",
+      "二式12cm迫撃砲改 集中配備": "二式12cm迫击炮改 集中配备",
+      "艦載型 四式20cm対地噴進砲": "舰载型 四式20cm对地喷进炮",
+      "四式20cm対地噴進砲 集中配備": "四式20cm对地喷进炮 集中配备",
+      "試製 秋水": "试制 秋水",
+      "Fw190 A-5改(熟練)": "Fw190 A-5改（熟练）",
+      "8inch三連装砲 Mk.9": "8inch三连装炮 Mk.9",
+      "8inch三連装砲 Mk.9 mod.2": "8inch三连装炮 Mk.9 mod.2",
+      "5inch 単装高角砲群": "5inch单装高角炮群",
+      "6inch 連装速射砲 Mk.XXI": "6inch连装速射炮 Mk.XXI",
+      "Bofors 15cm連装速射砲 Mk.9 Model 1938": "博福斯（Bofors）15cm连装速射炮 Mk.9 Model 1938",
+      "Bofors 15cm連装速射砲 Mk.9改+単装速射砲 Mk.10改 Model 1938": "博福斯（Bofors）15cm连装速射炮 Mk.9改 + 单装速射炮 Mk.10改 Model 1938",
+      "5inch連装両用砲(集中配備)": "5inch连装两用炮（集中配备）",
+      "GFCS Mk.37+5inch連装両用砲(集中配備)": "GFCS Mk.37 + 5inch连装两用炮（集中配备）",
+      "甲標的 丁型改(蛟龍改)": "甲标的 丁型改（蛟龙改）",
+      "一式徹甲弾改": "一式穿甲弹改",
+      "12.7cm連装砲D型改三": "12.7cm连装炮D型改三",
+      "Swordfish(水上機型)": "剑鱼（Swordfish）（水上机型）",
+      "Swordfish Mk.III改(水上機型)": "剑鱼（Swordfish）Mk.III改（水上机型）",
+      "Swordfish Mk.III改(水上機型/熟練)": "剑鱼（Swordfish）Mk.III改（水上机型/熟练）",
+      "Swordfish Mk.II改(水偵型)": "剑鱼（Swordfish）Mk.II改（水侦型）",
+      "Fairey Seafox改": "海狐（Fairey Seafox）改",
+      "天山一二型甲改(空六号電探改装備機)": "天山一二型甲改（空六号电探改装备机）",
+      "天山一二型甲改(熟練/空六号電探改装備機)": "天山一二型甲改（熟练/空六号电探改装备机）",
+      "533mm五連装魚雷(後期型)": "533mm五连装鱼雷（后期型）",
+      "RUR-4A Weapon Alpha改": "RUR-4A Weapon Alpha 改",
+      "対潜短魚雷(試作初期型)": "对潜短鱼雷（试做初期型）",
+      "12.7cm単装高角砲改二": "12.7cm单装高角炮改二",
+      "12.7cm連装高角砲改二": "12.7cm连装高角炮改二",
+      "16inch三連装砲 Mk.6": "16inch三连装炮 Mk.6",
+      "12cm単装高角砲E型": "12cm单装高角炮E型",
+      "後期型53cm艦首魚雷(8門)": "后期型53cm舰首鱼雷（8门）",
+      "後期型潜水艦搭載電探&逆探": "后期型潜艇搭载电探&逆探",
+      "16inch三連装砲 Mk.6 mod.2": "16inch三连装炮 Mk.6 mod.2",
+      "6inch三連装速射砲 Mk.16": "6inch三连装速射炮 Mk.16",
+      "6inch三連装速射砲 Mk.16 mod.2": "6inch三连装速射炮 Mk.16 mod.2",
+      "銀河(江草隊)": "银河（江草队）",
+      "16inch三連装砲 Mk.6+GFCS": "16inch三连装炮 Mk.6+GFCS",
+      "九九式艦爆二二型": "九九式舰爆二二型",
+      "九九式艦爆二二型(熟練)": "九九式舰爆二二型（熟练）",
+      "120mm/50 連装砲 mod.1936": "120mm/50 连装炮 mod.1936",
+      "120mm/50 連装砲改 A.mod.1937": "120mm/50 连装炮改 A.mod.1937",
+      "現地改装12.7cm連装高角砲": "现地改装12.7cm连装高角炮",
+      "現地改装10cm連装高角砲": "现地改装10cm连装高角炮",
+      "6inch Mk.XXIII三連装砲": "6inch Mk.XXIII 三连装炮",
+      "533mm 三連装魚雷(53-39型)": "533mm三连装鱼雷（53-39型）",
+      "寒冷地装備&甲板要員": "寒冷地装备&甲板要员",
+      "四式重爆 飛龍": "四式重爆 飞龙",
+      "四式重爆 飛龍(熟練)": "四式重爆 飞龙（熟练）",
+      "15.2cm連装砲改二": "15.2cm连装炮改二",
+      "装甲艇(AB艇)": "装甲艇（AB艇）",
+      "武装大発": "武装大发",
+      "21号対空電探改二": "21号对空电探改二",
+      "42号対空電探改二": "42号对空电探改二",
+      "水雷戦隊 熟練見張員": "水雷战队 熟练瞭望员",
+      "精鋭水雷戦隊 司令部": "精锐水雷战队 司令部",
+      "SOC Seagull": "SOC 海鸥（Seagull）",
+      "SO3C Seamew改": "SO3C 海鸥（Seamew）改",
+      "零式艦戦21型(台南空)": "零式舰战21型（台南空）",
+      "零式艦戦32型(台南空)": "零式舰战32型（台南空）",
+      "零式艦戦22型(251空)": "零式舰战22型（251空）",
+      "FR-1 Fireball": "FR-1 火球（Fireball）",
+      "Fulmar(戦闘偵察/熟練)": "管鼻鹱（Fulmar）（战斗侦察/熟练）",
+      "Barracuda Mk.II": "梭鱼（Barracuda） Mk.II",
+      "Barracuda Mk.III": "梭鱼（Barracuda） Mk.III",
+      "305mm/46 連装砲": "305mm/46 连装炮",
+      "305mm/46 三連装砲": "305mm/46 三连装炮",
+      "320mm/44 連装砲": "320mm/44 连装炮",
+      "320mm/44 三連装砲": "320mm/44 三连装炮",
+      "65mm/64 単装速射砲改": "65mm/64 单装速射炮改",
+      "SM.79 bis(熟練)": "SM.79 bis（熟练）",
+      "Corsair Mk.II": "海盗（Corsair） Mk.II",
+      "Corsair Mk.II(Ace)": "海盗（Corsair） Mk.II（Ace）",
+      "大発動艇(II号戦車/北アフリカ仕様)": "大发动艇（II号战车/北非制式）",
+      "試製 陣風": "试制阵风",
+      "三式水中探信儀改": "三式水中探信仪改",
+      "Hedgehog(初期型)": "刺猬（Hedgehog）",
+      "21inch艦首魚雷発射管6門(初期型)": "21inch舰首鱼雷发射管6门（初期型）",
+      "21inch艦首魚雷発射管6門(後期型)": "21inch舰首鱼雷发射管6门（后期型）",
+      "潜水艦後部魚雷発射管4門(初期型)": "潜艇后部鱼雷发射管4门（初期型）",
+      "潜水艦後部魚雷発射管4門(後期型)": "潜艇后部鱼雷发射管4门（后期型）",
+      "四式重爆 飛龍+イ号一型甲 誘導弾": "四式重爆 飞龙 + Ｉ号一型甲 诱导弹",
+      "二式複戦 屠龍": "二式复战 屠龙",
+      "二式複戦 屠龍 丙型": "二式复战 屠龙 丙型",
+      "零式艦戦64型(複座KMX搭載機)": "零式舰战64型（复座KMX搭载机）",
+      "特大発動艇+一式砲戦車": "特大发动艇+一式炮战车",
+      "13号対空電探改(後期型)": "13号对空电探改（后期型）",
+      "三式指揮連絡機改": "三式指挥联络机改",
+      "キ96": "Ki-96",
+      "キ102乙": "Ki-102乙",
+      "キ102乙改+イ号一型乙 誘導弾": "Ki-102乙改 + Ｉ号一型乙 诱导弹",
+      "試製 長12.7cm連装砲A型改四": "试制 长12.7cm连装炮A型改四",
+      "SG レーダー(後期型)": "SG雷达（后期型）",
+      "後期型艦首魚雷(4門)": "后期型舰首鱼雷（4门）",
+      "後期型電探&逆探+シュノーケル装備": "后期型电探&逆探+浮潜装备",
+      "15m二重測距儀改+21号電探改二+熟練射撃指揮所": "15m二重测距仪改+21号电探改二+熟练射击指挥所",
+      "熟練聴音員+後期型艦首魚雷(4門)": "熟练听音员+后期型舰首鱼雷（4门）",
+      "15.5cm三連装副砲改二": "15.5cm三连装副炮改二",
+      "10cm連装高角砲群 集中配備": "10cm连装高角炮群 集中配备",
+      "試製51cm三連装砲": "试制51cm三连装炮",
+      "流星改(熟練)": "流星改（熟练）",
+      "5inch連装砲(副砲配置) 集中配備": "5inch连装炮（副炮配置）集中配备",
+      "38cm四連装砲改 deux": "38cm四连装炮改 deux",
+      "零式水上偵察機11型乙改(夜偵)": "零式水上侦察机11型乙改（夜侦）",
+      "12.7cm連装砲C型改三": "12.7cm连装炮C型改三",
+      "Loire 130M": "卢瓦尔（Loire）130M",
+      "Mk.32 対潜魚雷(Mk.2落射機)": "Mk.32 对潜鱼雷（Mk.2落射机）",
+      "F4U-2 Night Corsair": "F4U-2 夜海盗（Night Corsair）",
+      "熟練甲板要員": "熟练甲板要员",
+      "熟練甲板要員+航空整備員": "熟练甲板要员+航空整备员",
+      "Mosquito FB Mk.VI": "蚊式（Mosquito）FB Mk.VI",
+      "Mosquito PR Mk.IV": "蚊式（Mosquito）PR Mk.IV",
+      "Mosquito TR Mk.33": "蚊式（Mosquito）TR Mk.33",
+      "特大発動艇+Ⅲ号戦車(北アフリカ仕様)": "特大发动艇+Ⅲ号战车（北非制式）",
+      "三式弾改二": "三式弹改二",
+      "四式重爆 飛龍(熟練)+イ号一型甲 誘導弾": "四式重爆 飞龙（熟练）＋Ｉ号一型甲 诱导弹",
+      "強風改二": "强风改二",
+      "零式艦戦64型(制空戦闘機仕様)": "零式舰战64型（制空战斗机制式）",
+      "零式艦戦64型(熟練爆戦)": "零式舰战64型（熟练爆战）",
+      "一式戦 隼II型改(20戦隊)": "一式战 隼II型改（20战队）",
+      "試製 夜間瑞雲(攻撃装備)": "试制 夜间瑞云（攻击装备）",
+      "一式戦 隼III型改(熟練/20戦隊)": "一式战 隼III型改（熟练/20战队)",
+      "零戦52型丙(八幡部隊)": "零战52型丙（八幡部队）",
+      "一式陸攻(八幡部隊)": "一式陆攻（八幡部队）",
+      "特大発動艇+チハ": "特大发动艇+中三",
+      "特大発動艇+チハ改": "特大发动艇+中三改",
+      "陸軍歩兵部隊": "陆军步兵部队",
+      "九七式中戦車(チハ)": "九七式中战车（中三）",
+      "九七式中戦車 新砲塔(チハ改)": "九七式中战车 新炮塔（中三改）",
+      "陸軍歩兵部隊+チハ改": "陆军步兵部队+中三改",
+      "発煙装置(煙幕)": "发烟装置（烟幕）",
+      "発煙装置改(煙幕)": "发烟装置改（烟幕）",
+      "35.6cm連装砲改三(ダズル迷彩仕様)": "35.6cm连装炮改三（炫光迷彩制式）",
+      "35.6cm連装砲改四": "35.6cm连装炮改四",
+      "銀河(熟練)": "银河（熟练）",
+      "25mm対空機銃増備": "25mm对空机枪增备",
+      "電探装備マスト(13号改+22号電探改四)": "电探装备桅（13号改+22号电探改四）",
+      "14inch/45 連装砲": "14inch/45 连装炮",
+      "14inch/45 三連装砲": "14inch/45 三连装炮",
+      "12cm単装高角砲E型改": "12cm单装高角炮E型改",
+      "Walrus": "海象（Walrus）",
+      "21inch艦首魚雷発射管4門(初期型)": "21inch舰首鱼雷发射管4门（初期型）",
+      "21inch艦首魚雷発射管4門(後期型)": "21inch舰首鱼雷发射管4门（后期型）",
+      "阻塞気球": "阻塞气球",
+      "特大発動艇+Ⅲ号戦車J型": "特大发动艇+Ⅲ号战车J型",
+      "Sea Otter": "海獭（Sea Otter）",
+      "逆探(E27)+22号対水上電探改四(後期調整型)": "逆探（E27）+22号对水上电探改四（后期调整型）",
+      "14cm連装砲改二": "14cm连装炮改二",
+      "SJレーダー+潜水艦司令塔装備": "SJ雷达+潜艇司令塔装备",
+      "試製20.3cm(4号)連装砲": "试制20.3cm（4号）连装炮",
+      "紫雲(熟練)": "紫云（熟练）",
+      "零式小型水上機": "零式小型水上机",
+      "零式小型水上機(熟練)": "零式小型水上机（熟练）",
+      "12cm単装高角砲+25mm機銃増備": "12cm单装高角炮+25mm机枪增备",
+      "飛鷹": "飞鹰",
+      "伊勢": "伊势",
+      "長門": "长门",
+      "陸奥": "陆奥",
+      "加賀": "加贺",
+      "蒼龍": "苍龙",
+      "飛龍": "飞龙",
+      "隼鷹": "隼鹰",
+      "翔鶴": "翔鹤",
+      "瑞鶴": "瑞鹤",
+      "瑞鳳": "瑞凤",
+      "鈴谷": "铃谷",
+      "武蔵": "武藏",
+      "金剛": "金刚",
+      "比叡": "比睿",
+      "霧島": "雾岛",
+      "大鳳": "大凤",
+      "龍驤": "龙骧",
+      "Bismarck": "俾斯麦",
+      "Prinz Eugen": "欧根亲王",
+      "羽黒": "羽黑",
+      "古鷹": "古鹰",
+      "青葉": "青叶",
+      "愛宕": "爱宕",
+      "鳥海": "鸟海",
+      "祥鳳": "祥凤",
+      "千歳": "千岁",
+      "夕張": "夕张",
+      "龍鳳": "龙凤",
+      "Graf Zeppelin": "齐柏林伯爵",
+      "鹿島": "鹿岛",
+      "Zara": "扎拉",
+      "Iowa": "衣阿华",
+      "Pola": "波拉",
+      "Warspite": "厌战",
+      "Aquila": "天鹰",
+      "Commandant Teste": "塔斯特司令官",
+      "大鷹": "大鹰",
+      "神鷹": "神鹰",
+      "雲鷹": "云鹰",
+      "Richelieu": "黎塞留",
+      "Ark Royal": "皇家方舟",
+      "Ташкент": "塔什干",
+      "Intrepid": "无畏",
+      "雲龍": "云龙",
+      "Saratoga": "萨拉托加",
+      "Littorio": "利托里奥",
+      "Roma": "罗马",
+      "Italia": "意大利",
+      "Гангут": "甘古特",
+      "Октябрьская революция": "十月革命",
+      "Nelson": "纳尔逊",
+      "Rodney": "罗德尼",
+      "Gotland": "哥特兰",
+      "日進": "日进",
+      "Houston": "休斯顿",
+      "Colorado": "科罗拉多",
+      "South Dakota": "南达科他",
+      "Hornet": "大黄蜂",
+      "Helena": "海伦娜",
+      "Washington": "华盛顿"
+    },
+    "en-US": {
+      "ソナー": "Sonar",
+      "上陸用舟艇": "Landing Craft",
+      "大型飛行艇": "Large Flying Boat",
+      "大型電探/レーダー(II)": "Large Radar (II)",
+      "小型電探/レーダー": "Small Radar",
+      "新型襲撃機": "New Land-Based Attacker",
+      "大口径主砲（II）": "Large Caliber Main Gun (II)",
+      "噴式戦闘爆撃機": "Jet-powered Fighter-Bomber",
+      "潜水艦装備": "Submarine Equipment",
+      "水上戦闘機": "Seaplane Fighter",
+      "艦上偵察機": "Carrier-based Reconn",
+      "艦載発煙装置": "Smoke",
+      "水上艦要員": "Surface Ship Personnel",
+      "水上爆撃機": "Seaplane Bomber",
+      "大口径主砲": "Large Caliber Main Gun",
+      "大型ソナー": "Large Sonar",
+      "中口径高角主砲(對空強化)": "Medium Caliber Main Gun (HA, AA)",
+      "対潜哨戒機": "Anti-submarine Patrol Aircraft",
+      "艦上攻撃機(夜間)": "Carrier-based Torpedo Bomber (Night)",
+      "小口径高角主砲": "Small Caliber Main Gun (HA)",
+      "艦上戦闘機": "Carrier-based Fighter",
+      "高角副砲(對空強化)": "Secondary Gun (HA, AA)",
+      "対空強化弾": "Anti-Aircraft Shell",
+      "水上偵察機": "Reconnaissance Seaplane",
+      "対空機銃": "Anti-Aircraft Gun",
+      "戦闘糧食": "Combat Ration",
+      "大型陸上機": "Large Land-based Aircraft",
+      "簡易輸送部材": "Supply Transport Container",
+      "補給物資": "Supplies",
+      "陸戦部隊": "Landing Forces",
+      "追加装甲(中型)": "Extra Armor (Medium)",
+      "大型探照灯": "Large Searchlight",
+      "特殊潜航艇": "Midget Submarine",
+      "輸送機材": "Transportation Material",
+      "艦上偵察機（II）": "Carrier-based Reconn (II)",
+      "対地装備": "Anti-Ground Equipment",
+      "爆雷": "Depth Charge",
+      "照明弾": "Star Shell",
+      "応急修理要員": "Damage Control Personnel",
+      "オートジャイロ": "Autogyro",
+      "対艦強化弾": "Armor Piercing Shell",
+      "大型電探/レーダー": "Large Radar",
+      "追加装甲(大型)": "Extra Armor (Large)",
+      "魚雷": "Torpedo",
+      "特型内火艇": "Special Amphibious Tank",
+      "艦上爆撃機": "Carrier-based Dive Bomber",
+      "高射装置": "Anti-Aircraft Fire Director",
+      "航空要員": "Aviation Personnel",
+      "機関部強化": "Engine Improvement",
+      "司令部施設": "Command Facility",
+      "潜水艦魚雷": "Submarine Torpedo",
+      "艦艇修理施設": "Ship Repair Facility",
+      "探照灯": "Searchlight",
+      "改良型艦本式タービン": "Improved Kanhon Type Turbine",
+      "大発動艇": "Daihatsu Landing Craft",
+      "プリエーゼ式水中防御隔壁": "Pugliese Underwater Protection Bulkhead",
+      "大発動艇(八九式中戦車&陸戦隊)": "Daihatsu Landing Craft (Type 89 Medium Tank & Landing Force)",
+      "Bofors 40mm四連装機関砲": "Bofors 40mm Quadruple Autocannon Mount",
+      "特大発動艇": "Toku Daihatsu Landing Craft",
+      "特大発動艇+戦車第11連隊": "Toku Daihatsu Landing Craft + 11th Tank Regiment",
+      "Seafire Mk.III改": "Seafire Mk.III Kai",
+      "Spitfire Mk.IX(熟練)": "Spitfire Mk.IX (Skilled)",
+      "Ташкент": "Tashkent",
+      "神州丸": "Shinshū Maru"
+    }
+  }
+}
